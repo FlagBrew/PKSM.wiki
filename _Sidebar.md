@@ -10,5 +10,6 @@
 - Script Injector
 - Bag Editor
 ### Other
+- Configuration
 - Troubleshooting
 - [FAQs](https://github.com/FlagBrew/PKSM/wiki/FAQs)
