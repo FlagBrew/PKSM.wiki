@@ -1,9 +1,10 @@
 - [Getting Started](https://github.com/FlagBrew/PKSM/wiki/Getting-Started)
-- Basic Usage
+
+### Basic Usage
   - [Loading your save](https://github.com/FlagBrew/PKSM/wiki/Loading-your-Save)
   - Navigating the menus
   - Saving your changes
-- Features
+### Features
   - Storage
   - Editor
   - Event Injector
