@@ -1,6 +1,6 @@
 - [Getting Started](https://github.com/FlagBrew/PKSM/wiki/Getting-Started)
 - Basic Usage
-  - Loading a save
+  - [Loading your save](https://github.com/FlagBrew/PKSM/wiki/Loading-a-Save)
   - Navigating the menus
   - Saving your changes
 - Features
