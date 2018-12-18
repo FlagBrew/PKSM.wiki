@@ -14,7 +14,7 @@ As of 6.0.0 the following games are supported
   - Pokemon Ultra Sun, Ultra Moon 
 
 ## Are flash carts supported?
-No, and they will **never** be supported
+No, and they will **never** be supported. This is due to programmatical restrictions, not lack of effort
 
 ## Will you add support for the virtual console games?
 There are currently no plans to support the virtual console games
