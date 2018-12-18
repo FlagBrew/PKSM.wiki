@@ -1,4 +1,3 @@
-# Loading your save file
 The first screen you'll see after launching PKSM, will look similar to the following
 
 ![PKSM Main Menu](https://i.imgur.com/8DDtgXv.png)
