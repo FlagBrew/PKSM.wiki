@@ -14,6 +14,15 @@ You'll probably have a few options which will include
 - \<Save File Name Here\> (These will be save files from Checkpoint)
 
 You can press B to back out of the game, or you can choose a save file by moving your selection to the save you wish to modify followed by pressing A
+
+It's also possible to load save files for games you currently don't have installed on/inserted in on your 3DS/2DS.
+
+To do this, simply press the Y button when selecting a game to bring up the absent game save menu.
+
+![Absent games save screen](https://i.imgur.com/DKitFPn.png)
+
+This works the same way as the normal saves screen.
+
 ***
 Once you select a save file, it will be backed up and then you'll be brought to the main menu
 
