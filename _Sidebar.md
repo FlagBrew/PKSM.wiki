@@ -12,4 +12,5 @@
 ### Other
 - Configuration
 - Troubleshooting
+- Script Development
 - [FAQs](https://github.com/FlagBrew/PKSM/wiki/FAQs)
