@@ -4,13 +4,13 @@
 - [Navigating the Menus](https://github.com/FlagBrew/PKSM/wiki/Navigating-the-Menus)
 - [Saving your Changes](https://github.com/FlagBrew/PKSM/wiki/Saving-your-Changes)
 ### Features
-- Storage
-- Editor
-- Event Injector
-- Script Injector
-- Bag Editor
+- [Storage](https://github.com/FlagBrew/PKSM/wiki/Storage)
+- [Editor](https://github.com/FlagBrew/PKSM/wiki/Editor)
+- [Event Injector](https://github.com/FlagBrew/PKSM/wiki/Event-Injector)
+- [Script Injector](https://github.com/FlagBrew/PKSM/wiki/Script-Injector)
+- [Bag Editor](https://github.com/FlagBrew/PKSM/wiki/Bag-Editor)
 ### Other
-- Configuration
-- Troubleshooting
+- [Configuration](https://github.com/FlagBrew/PKSM/wiki/Configuration)
+- [Troubleshooting](https://github.com/FlagBrew/PKSM/wiki/Troubleshooting)
 - Script Development
 - [FAQs](https://github.com/FlagBrew/PKSM/wiki/FAQs)
