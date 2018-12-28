@@ -36,7 +36,11 @@ The bottom screen allows you to begin modifying information, right off the bat o
 - Nickname
 - Friendship level
 
-There are also 4 additional buttons on the screen that take you to different parts of the editor.
+There are also 3 additional buttons on the screen that take you to different parts of the editor.
+
+To return to this screen after entering a different part of the editor, press B
+
+***
 
 # Stats
 The stats screen changes the bottom screen while keeping the top screen from the previous editor screen (except when changing hidden power, as it will change to list the hidden power you wish to select)
@@ -52,8 +56,6 @@ The bottom screen while in stats editing mode allows you to change the following
   - Speed
 - Hidden Power (note depending on your stats above, it will determine your hidden power, by changing your hidden power, you also change the IV)
 
-You can press B to return to the previous screen
-
 # Moves
 As before, the top screen remains the same (except when selecting a move, similar to selecting a hidden power)
 
@@ -61,4 +63,16 @@ The bottom screen allows you to change the following
 - Current known moves
 - Relearn moves
 
-As before press B to return to the previous screen
+# Hex editor
+The hex editor's button is located in the top right corner of the bottom screen, pressing it will open up a screen that looks completely different from the previous two screens.
+
+# Top Screen
+The top screen shows the byte that is current selected, as well as what it's purpose is. If a byte is grayed out/disabled, it means you are not able to modify that byte.
+
+You navigate the top screen by using the dpad, and if a byte is enabled for editing, you can modify it using the bottom screen.
+
+(Due to how broad the hex editor is, it will receive it's own tutorial page in the future)
+
+***
+
+Once you have finished making your changes, make sure to press the Save button the main editor screen, if you attempt to exit without saving, the editor will prompt you if you wish to exit without saving your changes, if you press A then the changes will be disregarded, pressing B will return you to the editor's screen where you'll be able to press the "Save" button to save your changes.
