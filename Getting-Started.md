@@ -14,11 +14,11 @@ It will automatically install PKSM for you to the home menu.
 
 ## Option 2: Manual
 + Step 1, grabbing the latest release:
-  + To begin, you need to grab the latest release, you can grab it [here](https://github.com/FlagBrew/PKSM/releases). 
-  + You'll want to download the "PKSM.cia" file and copy it to your SD card.
+  + To begin, you need to get PKSM's latest release [here](https://github.com/FlagBrew/PKSM/releases/latest). 
+  + You'll want to download the `PKSM.cia` file and copy it to your SD card (anywhere is fine).
 + Step 2, installation:
-  + After the file has been copied to your SD card, put it back into your device and boot up FBI (if you followed the CFW install guide you'll have FBI installed), from there select the SD option, and browse to the location of the "PKSM.cia" file. 
-  + Once you have found it, press A on it, and then press A on "install and delete CIA", followed by pressing A once again to install and then delete the cia file.
-  + Once the installation is finished press A to back out of the screen and then press B until you get to the main menu, and press start to exit.
+  + After the file has been copied to your SD card, put it back into your device and boot up FBI (if you followed the CFW install guide you'll have FBI installed). From there select the SD option, and browse to the location of the `PKSM.cia` file. 
+  + Once you have found it, press `A` on it, and then press `A` on `Install and delete CIA`, followed by pressing `A` once again to install and then delete the cia file.
+  + Once the installation is finished press `A` to back out of the screen and then press `B` until you get to the main menu, and press `START` to exit.
 
 PKSM should now be installed on your device and ready to use!
