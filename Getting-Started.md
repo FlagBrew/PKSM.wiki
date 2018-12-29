@@ -1,27 +1,24 @@
 # Before you begin
-To use PKSM, you need to have custom firmware installed on your 3DS. If you're not sure how to do this, [click here](https://3ds.hacks.guide/) for the guide.
+To use PKSM you need to have *Custom Firmware* installed on your 3DS. If you're not sure how to do this, [click here](https://3ds.hacks.guide/) for the guide.
 
-Please note launching via *hax entrypoints is not supported, this is due to limitations and as of 6.0 we are completely dropping support for launching via this method.
+Please note launching via *hax entrypoints is not supported, this is due to limitations and as of 6.0.0 we are completely dropping support for launching via this method.
 
-***
+---
 
-There are two options to installing PKSM
-# Option 1: QR Code
-If you have [Qraken](https://github.com/FlagBrew/QRaken/releases) installed you can simply scan the QR Code on the PKSM releases page found [here](https://github.com/FlagBrew/PKSM/releases).
+There are two options to install PKSM.
 
-It will automatically install PKSM for you.
-***
-# Option 2: Manual
-## Step 1, grabbing the latest release
-To begin, you need to grab the latest release, you can grab it [here](https://github.com/FlagBrew/PKSM/releases).
+## Option 1: QR Code
+If you have [Qraken](https://github.com/FlagBrew/QRaken/releases/latest) installed you can simply scan the QR Code on the PKSM [releases page](https://github.com/FlagBrew/PKSM/releases/latest).
 
-You'll want to download the "PKSM.cia" file and copy it to your SD card.
+It will automatically install PKSM for you to the home menu.
 
-## Step 2, installing
-After the file has been copied to your SD card, put it back into your device and boot up FBI (if you followed the CFW install guide you'll have FBI installed), from there select the SD option, and browse to the location of the "PKSM.cia" file. 
+## Option 2: Manual
++ Step 1, grabbing the latest release:
+  + To begin, you need to grab the latest release, you can grab it [here](https://github.com/FlagBrew/PKSM/releases). 
+  + You'll want to download the "PKSM.cia" file and copy it to your SD card.
++ Step 2, installation:
+  + After the file has been copied to your SD card, put it back into your device and boot up FBI (if you followed the CFW install guide you'll have FBI installed), from there select the SD option, and browse to the location of the "PKSM.cia" file. 
+  + Once you have found it, press A on it, and then press A on "install and delete CIA", followed by pressing A once again to install and then delete the cia file.
+  + Once the installation is finished press A to back out of the screen and then press B until you get to the main menu, and press start to exit.
 
-Once you have found it, press A on it, and then press A on "install and delete CIA", followed by pressing A once again to install and then delete the cia file.
-
-Once the installation is finished press A to back out of the screen and then press B until you get to the main menu, and press start to exit.
-***
 PKSM should now be installed on your device and ready to use!
