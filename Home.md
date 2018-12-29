@@ -1,7 +1,5 @@
 Hello there, and welcome to the PKSM Wiki!
 
-We're currently in the process of setting up the Wiki/Documentation for PKSM Rewrite. As a result, this pages will be updated quite a bit over the next while, and information/screenshots are subject to change.
+You'll find every kind of useful information about PKSM inside of this page, so keep reading!
 
-We hope you enjoy using PKSM and look forward to releasing PKSM 6.0 when it is ready.
-
-Thank you.
+Thank you for using PKSM.
