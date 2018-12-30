@@ -1,6 +1,6 @@
 The first screen you'll see after launching PKSM, will look similar to the following
 
-![PKSM Main Menu](https://i.imgur.com/8DDtgXv.png)
+<div style="text-align:center"><img src ="https://i.imgur.com/SF2VvXr.png" /></div>
 
 Of course, your screen may look different based on what games you have on your console.
 
