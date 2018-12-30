@@ -1,9 +1,11 @@
-The storage feature of PKSM allows you to store Pokemon from generations 4 to 7 on your 3DS/2DS.
+The storage feature of PKSM allows you to store Pokemon from generations 4 to 7 on your console.
+
+<p align="center"><img src="https://i.imgur.com/LKnAcHI.png" />
 
 You're able to move Pokemon into the storage from your save file and move any Pokemon (provided they're in the generation of the game) back to the save file.
 
-By default you're given 150 boxes for storage (you can change this amount in the configuration)
+By default you're given 150 boxes for storage (you can change this amount in the configuration).
 
-In the storage you can move Pokemon around, you can clone them, you can release them, you can view info about them (such as their moves) and you can dump them to file.
+Among the vast amount of operations you can do, you can move Pokemon around, clone them, release them, view info about them (such as their moves) and dump them to your SD card.
 
-You also have the ability to rename boxes.
+You're allowed to change your box names by tapping or clicking `A` on the box name bar. Any change made to the storage box names will be stored into PKSM's archive in the `extdata` (or into the sd card if you chose so from the configurations).
