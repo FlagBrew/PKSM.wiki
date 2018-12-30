@@ -3,16 +3,18 @@ To use PKSM you need to have *Custom Firmware* installed on your 3DS. If you're 
 
 Please note launching via *hax entrypoints is not supported, this is due to limitations and as of 6.0.0 we are completely dropping support for launching via this method.
 
----
+## Installation
 
 There are two options to install PKSM.
 
-## Option 1: QR Code
+### Option 1: QR Code
+
 If you have [Qraken](https://github.com/FlagBrew/QRaken/releases/latest) installed you can simply scan the QR Code on the PKSM [releases page](https://github.com/FlagBrew/PKSM/releases/latest).
 
 It will automatically install PKSM for you to the home menu.
 
-## Option 2: Manual
+### Option 2: manual
+
 + Step 1, grabbing the latest release:
   + To begin, you need to get PKSM's latest release [here](https://github.com/FlagBrew/PKSM/releases/latest). 
   + You'll want to download the `PKSM.cia` file and copy it to your SD card (anywhere is fine).
