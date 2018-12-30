@@ -91,6 +91,14 @@ The top screen shows the byte that is current selected, as well as what it's pur
 
 You navigate the top screen by using the d-pad, and if a byte is enabled for editing, you can modify it using the bottom screen.
 
+## QR Code scanner
+
+You can generate a Pokemon to your boxes scanning a QR Code that is generated from PKHeX.
+
+<p align="center"><img src="https://i.imgur.com/KPMIoHa.png" /></p>
+
+Pressing `L` + `R` will enable the QR Scanner. Hovering the camera onto the QR code will do the trick.
+
 ## Saving your changes
 
 Once you have finished making your changes, make sure to press the `SAVE` button int the main editor screen.
