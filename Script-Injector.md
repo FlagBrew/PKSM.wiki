@@ -15,6 +15,14 @@ You're also allowed to provide your own scripts and place them into the SD card 
 
 These are notes and details that may be useful to know about scripts that couldn't be summarized to fit in scripts' names.
 
+### picoC scripts
+- `all games` **PKX Injector**: Allows you to inject PKX files from `/3ds/PKSM/inject` into your save's PC
+    - **LGPE saves**: only PB7 files are supported
+    - **non-LGPE saves**: PK4, PK5, PK6, and PK7 are supported
+- `USUM, SM, ORAS, XY` **Save Language**: this is just all the old "Set save language" scripts rolled up into one
+- `USUM, SM, ORAS, XY` **Vivillon**: this is just all the old "Set Vivillon" scripts rolled up into one
+- `PT, DP` **Trophy Garden**: Allows you to manipulate the daily visitors to Mr. Backlot's Trophy Garden on Route 212
+
 ### Mass Inject Scripts
 - All mass injection scripts target the first slot of Box 1 to start injecting the collection. If you're worried about losing some of your Pokémon, make sure to clear out enough of your in-game boxes to make room
     - **Living Dex**
@@ -119,6 +127,7 @@ These codes fill all the settlement's slots in your game with predefined residen
 | Scientist Marie     | -     | Front | Back  |
 
 ### Other Scripts
+- `USUM, SM, ORAS, XY` **Renew Wondercard**: Allows you to reclaim an already injected (and claimed) Wondercard. Currently only available for slots 1-3
 - `SM, USUM` **Shop 6 Tent Bonus**: set which bonus is active from the tent shop located in slot 6 (requires a tent shop to be in that slot)
 - `USUM` **Set 100 hatched eggs**: set the number of hatched eggs to 100 so that you can just talk to the stats judge to unlock IV checking in the PC
 - `USUM` **Set Sun/Moon time**: sets the in-game time of day, to allow access to time limited events (only available during day/night)
