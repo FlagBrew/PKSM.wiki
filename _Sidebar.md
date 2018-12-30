@@ -1,13 +1,13 @@
 ### Basic Usage
-- [Getting started](https://github.com/FlagBrew/PKSM/wiki/Getting-started)
-- [Loading your save](https://github.com/FlagBrew/PKSM/wiki/Loading-your-save)
-- [Navigating the nenus](https://github.com/FlagBrew/PKSM/wiki/Navigating-the-menus)
-- [Saving your changes](https://github.com/FlagBrew/PKSM/wiki/Saving-your-changes)
+- [Getting Started](https://github.com/FlagBrew/PKSM/wiki/Getting-Started)
+- [Loading your save](https://github.com/FlagBrew/PKSM/wiki/Loading-your-Save)
+- [Navigating the Menus](https://github.com/FlagBrew/PKSM/wiki/Navigating-the-Menus)
+- [Saving your Changes](https://github.com/FlagBrew/PKSM/wiki/Saving-your-Changes)
 ### Features
 - [Storage](https://github.com/FlagBrew/PKSM/wiki/Storage)
 - [Editor](https://github.com/FlagBrew/PKSM/wiki/Editor)
 - [Event Injector](https://github.com/FlagBrew/PKSM/wiki/Event-Injector)
-- [Scripts](https://github.com/FlagBrew/PKSM/wiki/Script-Injector)
+- [Script Injector](https://github.com/FlagBrew/PKSM/wiki/Script-Injector)
 - [Bag Editor](https://github.com/FlagBrew/PKSM/wiki/Bag-Editor)
 ### Other
 - [Configuration](https://github.com/FlagBrew/PKSM/wiki/Configuration)
