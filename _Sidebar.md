@@ -11,6 +11,5 @@
 - [Bag Editor](https://github.com/FlagBrew/PKSM/wiki/Bag-Editor)
 ### Other
 - [Configuration](https://github.com/FlagBrew/PKSM/wiki/Configuration)
-- [Troubleshooting](https://github.com/FlagBrew/PKSM/wiki/Troubleshooting)
 - Script Development
 - [FAQs](https://github.com/FlagBrew/PKSM/wiki/FAQs)
