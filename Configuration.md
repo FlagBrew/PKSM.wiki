@@ -1,12 +1,21 @@
-The configuration screen (aka Settings) allows you to modify certain behaviors of PKSM, this screen is only navigable by the touch screen except to exit, which can be done by pressing `B`
+The configuration screen (aka Settings) allows you to modify certain behaviors of PKSM.
 
-Each screen has it's own settings
+This screen is only navigable by the touch screen except to exit, which can be done by pressing `B`.
 
-# Screen 1: Language
-This screen is used to set the language of PKSM, to change the language tap the box next to the language you wish to use.
+Each screen has it's own settings:
 
-# Screen 2: PKSM Defaults
-On this screen, you are able to configure the default settings for some fields when you generate new Pokemon
+### Screen 1: Language
+
+<p align="center"><img src="https://i.imgur.com/rnxIuAU.png" /></p>
+
+This screen is used to set the language of PKSM.
+
+To change the language tap the box next to the language you wish to use.
+
+### Screen 2: PKSM Defaults
+
+On this screen, you are able to configure the default settings for some fields when you generate new Pokemon.
+
 
 The fields can you set are as followed
 
