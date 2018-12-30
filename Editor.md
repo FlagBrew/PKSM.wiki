@@ -1,12 +1,17 @@
-The editor is a powerful tool, it allows you to not only edit existing Pokemon, but also allows you to generate new ones as well.
+The editor is a powerful tool: it allows you to not only edit existing Pokemon, but also allows you to generate new ones as well.
 
-# Editing an existing Pokemon
-To begin, move your cursor over an existing Pokemon and press A on it
+<p align="center"><img src="https://i.imgur.com/MIkNCRO.png" /></p>
+
+## Editing an existing Pokemon
+
+To begin, move your cursor over an existing Pokemon and press `A` on it.
 
 This will bring you to another screen:
 
+<p align="center"><img src="https://i.imgur.com/1GQsSbl.png" /></p>
+
 ## Top screen
-The top screen displays the following information
+The top screen displays the following information:
 - Species Name
 - Gender
 - Level
@@ -22,14 +27,19 @@ The top screen displays the following information
 - Hidden Power type
 - HP, Attack, Defense, Special Attack, Special Defense and Speed stats
 - Moves known by the Pokemon
+
 ## Bottom screen
-The bottom screen allows you to begin modifying information, right off the bat on the screen you can modify the following
-- Species Type
+
+<p align="center"><img width="33%" src="https://i.imgur.com/2nePNbY.png" /> <img width="33%" src="https://i.imgur.com/nLSknIq.png" /> <img width="33%" src="https://i.imgur.com/Ps8sBEI.png" /></p>
+
+The bottom screen allows you to modify basically everything. Right off the bat on the screen you can modify the following:
+- Species
+- Ball
 - Gender
 - Level
 - Nature
-- Ability
-- Item held
+- Ability (will shuffle between the default abilities for the selected species)
+- Held item
 - Shiny status (is it shiny or not)
 - Pokerus status
 - OT
@@ -38,12 +48,13 @@ The bottom screen allows you to begin modifying information, right off the bat o
 
 There are also 3 additional buttons on the screen that take you to different parts of the editor.
 
-To return to this screen after entering a different part of the editor, press B
+To return to this screen after entering a different part of the editor, press `B`.
 
-***
+## Stats
 
-# Stats
-The stats screen changes the bottom screen while keeping the top screen from the previous editor screen (except when changing hidden power, as it will change to list the hidden power you wish to select)
+The stats screen changes the bottom screen while keeping the top screen from the previous editor screen (except when changing hidden power, as it will change to list the hidden power you wish to select).
+
+<p align="center"><img src="https://i.imgur.com/3afbaZJ.png" /></p>
 
 The bottom screen while in stats editing mode allows you to change the following
 
@@ -54,25 +65,34 @@ The bottom screen while in stats editing mode allows you to change the following
   - Special Attack
   - Special Defense
   - Speed
-- Hidden Power (note depending on your stats above, it will determine your hidden power, by changing your hidden power, you also change the IV)
+- Hidden Power (note: depending on your stats above, it will determine your hidden power. By changing your hidden power, you also change the IV value)
 
-# Moves
-As before, the top screen remains the same (except when selecting a move, similar to selecting a hidden power)
+## Moves
 
-The bottom screen allows you to change the following
+As before, the top screen remains the same (except when selecting a move, similar to selecting a hidden power).
+
+<p align="center"><img src="https://i.imgur.com/tVXct3M.png" /></p>
+
+The bottom screen allows you to change the following:
 - Current known moves
 - Relearn moves
 
-# Hex editor
+## Hex editor
+
 The hex editor's button is located in the top right corner of the bottom screen, pressing it will open up a screen that looks completely different from the previous two screens.
 
-# Top Screen
+### Top Screen
+
+<p align="center"><img src="https://i.imgur.com/2G7zbBH.png" /></p>
+
 The top screen shows the byte that is current selected, as well as what it's purpose is. If a byte is grayed out/disabled, it means you are not able to modify that byte.
 
-You navigate the top screen by using the dpad, and if a byte is enabled for editing, you can modify it using the bottom screen.
+**Please note**: you can unlock a more powerful and *advanced* hex editor mode by knowing its exact combination. We redirect you to look through the source code to find it out :)
 
-(Due to how broad the hex editor is, it will receive it's own tutorial page in the future)
+You navigate the top screen by using the d-pad, and if a byte is enabled for editing, you can modify it using the bottom screen.
 
-***
+## Saving your changes
 
-Once you have finished making your changes, make sure to press the Save button the main editor screen, if you attempt to exit without saving, the editor will prompt you if you wish to exit without saving your changes, if you press A then the changes will be disregarded, pressing B will return you to the editor's screen where you'll be able to press the "Save" button to save your changes.
+Once you have finished making your changes, make sure to press the `SAVE` button int the main editor screen.
+
+If you attempt to exit without saving, the editor will prompt you if you wish to exit without saving your changes. Pressing `A` will disregard your changes. Pressing `B` will return you to the editor's screen where you'll be able to press the `SAVE` button again to save your changes.
