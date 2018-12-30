@@ -1,6 +1,6 @@
 The storage feature of PKSM allows you to store Pokemon from generations 4 to 7 on your console.
 
-<p align="center"><img src="https://i.imgur.com/LKnAcHI.png" />
+<p align="center"><img src="https://i.imgur.com/LKnAcHI.png" /></p>
 
 You're able to move Pokemon into the storage from your save file and move any Pokemon (provided they're in the generation of the game) back to the save file.
 
