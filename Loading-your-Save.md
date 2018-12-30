@@ -1,6 +1,6 @@
 The first screen you'll see after launching PKSM will look similar to the following
 
-<p align="center"><img src="https://i.imgur.com/HeRfuyl.png" />
+<p align="center"><img src="https://i.imgur.com/HeRfuyl.png" /></p>
 
 Of course, your screen may look different based on what games you have on your console.
 
@@ -19,7 +19,7 @@ It's also possible to load save files for games you currently don't have install
 
 To do this, simply press the `Y` button when selecting a game to bring up the absent game save menu.
 
-<p align="center"><img src="https://i.imgur.com/GBcmuL9.png" />
+<p align="center"><img src="https://i.imgur.com/GBcmuL9.png" /></p>
 
 This works the same way as the normal saves screen.
 
@@ -35,7 +35,7 @@ nc <console ip address> 34567 < <save file>
 
 A client that is already setup to communicate with PKSM is [Checkpoint for Switch](https://github.com/FlagBrew/Checkpoint).
 
----
+### Entering the main menu
 
 Once you select a save file, it will be backed up basing on your configurations and then you'll be brought to the main menu.
 
