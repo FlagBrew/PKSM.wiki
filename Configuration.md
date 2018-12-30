@@ -41,3 +41,29 @@ On this screen, you're able to change miscellaneous functions
   - If you have music on your SD card located under /3ds/PKSM/songs it will play the songs in a random order, rather than playing it in order of title.
   - If you have no music on your SD card, this setting will not do anything.
   - This setting is turned **on** by default
+
+# Extra Saves
+There is no interface for this advanced feature. In order to make use of it, you will have to use [Checkpoint](https://github.com/FlagBrew/Checkpoint) to dump your configuration file.
+
+Once your configuration file has been dumped, open it in a text editor. You will see a blank JSON field called "extraSaves". Inside of that, you will need to put the "Checkpoint prefix" of your game. A Checkpoint prefix is what is appended to the game name in the backup folder. A 3DS game's prefix will be "0xXXXXX", with the X's replaced by hexadecimal digits. Pokémon X, for example, has the prefix of "0x0055D", whereas Ultra Sun has the prefix "0x01B50". A DS game's prefix will be a four-letter code. The final letter of the code does not matter, as long as it is 'E', 'S', 'K', 'J', 'I', 'D', 'F', or 'O'. The one I use for Platinum, for example, is "CPUE". Once you have created a blank JSON field with that name, create two JSON arrays named "files" and "folders". In the "files" array, you can put filesystem paths to save files. In the "folders" array, you can put filesystem paths to folders that follow the same general scheme as Checkpoint: a folder, with subfolders that hold the contents of the save. An example "extraSaves" field is provided below.
+```json
+"extraSaves": {
+  "CPUE": {
+    "files": [
+      "/roms/nds/POKEMON_PL.sav",
+      "/path/to/file.save"
+    ],
+    "folders": [
+      "/3ds/PKSM/backups/POKEMON PL",
+      "/path/to/folder"
+    ]
+  },
+  "0x0055D": {
+    "files": [
+    ],
+    "folders": [
+      "/3ds/PKSM/backups/0x0055D"
+    ]
+  }
+}
+```
