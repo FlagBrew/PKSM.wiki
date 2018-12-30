@@ -16,45 +16,58 @@ To change the language tap the box next to the language you wish to use.
 
 On this screen, you are able to configure the default settings for some fields when you generate new Pokemon.
 
+<p align="center"><img src="https://i.imgur.com/Jw6DchZ.png" /></p>
 
-The fields can you set are as followed
-
+The fields can you set are the following:
 - TID (Trainer ID)
 - SID (Secret ID)
 - OT (Original Trainer)
-- Nationality (country of Pokemon)
+- Nationality (country of Pokemon) (note: this cannot still be edited from the UI itself, so you need to do that manually)
 - Day (caught/hatched day)
 - Month (caught/hatched month)
 - Year (caught/hatched year)
 
-# Screen 3: Miscellaneous Settings
-On this screen, you're able to change miscellaneous functions
+### Screen 3: Miscellaneous Settings
 
-- Automatically backup on load
+On this screen, you're able to change miscellaneous functions.
+
+<p align="center"><img src="https://i.imgur.com/hMXEPR9.png" /></p>
+
+- Automatically backup on load:
   - This will back up your game's save file when you first load it into PKSM.
   - This will also back up PKSM's bank storage when you load the bank.
   - This setting is turned **on** by default.
-- Storage size
+- Storage size:
   - This allows you to specify how many boxes the PKSM bank should have
   - This defaults to **150** boxes.
-- Fix bad sectors on exit
+- Fix bad sectors on exit:
   - If there is a problem with your save file, PKSM will attempt to fix it upon saving
-  - This setting is turned **off** by default
-- Edit during transfers
+  - This setting is **completely disabled** by default for now.
+- Edit during transfers:
   - When transferring Pokemon from your bank to your game, PKSM will edit it to make sure that the Pokemon's information is compatible with the game.
-  - This setting is turned **off** by default 
-- Use Save info 
+  - This setting is turned **off** by default.
+  - **Note**: this setting is required to be true if you want to perform a bulk swap o Pokemon from a generation to another.
+- Use Save info:
   - Instead of using some information like the TID or SID from the defaults settings, PKSM will attempt you pull the information from your save file and use it for generating Pokemon.
-  - This setting is turned **off** by default
-- Randomize music
-  - If you have music on your SD card located under /3ds/PKSM/songs it will play the songs in a random order, rather than playing it in order of title.
+  - This setting is turned **off** by default.
+- Randomize music:
+  - If you have music on your SD card located under `sdmc:/3ds/PKSM/songs` it will play the songs in a random order, rather than playing it in order of title.
   - If you have no music on your SD card, this setting will not do anything.
-  - This setting is turned **on** by default
+  - This setting is turned **on** by default.
 
-# Extra Saves
+## Extra Saves
+
 There is no interface for this advanced feature. In order to make use of it, you will have to use [Checkpoint](https://github.com/FlagBrew/Checkpoint) to dump your configuration file.
 
-Once your configuration file has been dumped, open it in a text editor. You will see a blank JSON field called "extraSaves". Inside of that, you will need to put the "Checkpoint prefix" of your game. A Checkpoint prefix is what is appended to the game name in the backup folder. A 3DS game's prefix will be "0xXXXXX", with the X's replaced by hexadecimal digits. Pokémon X, for example, has the prefix of "0x0055D", whereas Ultra Sun has the prefix "0x01B50". A DS game's prefix will be a four-letter code. The final letter of the code does not matter, as long as it is 'E', 'S', 'K', 'J', 'I', 'D', 'F', or 'O'. The one I use for Platinum, for example, is "CPUE". Once you have created a blank JSON field with that name, create two JSON arrays named "files" and "folders". In the "files" array, you can put filesystem paths to save files. In the "folders" array, you can put filesystem paths to folders that follow the same general scheme as Checkpoint: a folder, with subfolders that hold the contents of the save. An example "extraSaves" field is provided below.
+Once your configuration file has been dumped, open it in a text editor.
+
+You will see a blank JSON field called `extraSaves`. Inside of that, you will need to put the *"Checkpoint prefix"* of your game. A Checkpoint prefix is what is appended to the game name in the backup folder. A 3DS game's prefix will be `0xXXXXX`, with the `X`'s replaced by hexadecimal digits. *Pokémon X*, for example, has the prefix of `0x0055D`, whereas Ultra Sun has the prefix `0x01B50`.
+
+A DS game's prefix will be a four-letter code. The final letter of the code does not matter, as long as it is 'E', 'S', 'K', 'J', 'I', 'D', 'F', or 'O'. The one I use for Platinum, for example, is `CPUE`.
+
+Once you have created a blank JSON field with that name, create two JSON arrays named `files` and `folders`. In the `files` array, you can put filesystem paths to save files. In the `folders` array, you can put filesystem paths to folders that follow the same general scheme as Checkpoint: a folder, with subfolders that hold the contents of the save. 
+
+An example `extraSaves` field is provided below.
 ```json
 "extraSaves": {
   "CPUE": {
