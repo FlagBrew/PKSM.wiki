@@ -14,4 +14,4 @@
 - [Scripts Development](https://github.com/FlagBrew/PKSM/wiki/Scripts-Development)
 - [FAQs](https://github.com/FlagBrew/PKSM/wiki/FAQs)
 - [Changelog](https://github.com/FlagBrew/PKSM/wiki/Changelog)
-
+- [Contacts](https://github.com/FlagBrew/PKSM/wiki/Contacts)
