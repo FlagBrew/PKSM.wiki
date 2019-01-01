@@ -89,3 +89,4 @@ An example `extraSaves` field is provided below.
   }
 }
 ```
+If you want an easier way of modifying your config.json for NDS games, use our extra save tool found [here](https://flagbrew.org/tools/extra_save)
