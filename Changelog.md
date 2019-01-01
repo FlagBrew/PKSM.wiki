@@ -1,3 +1,9 @@
+## 6.0.1
++ **Fix various offsets** used here and there in the application. This is **critical** and **updating** to this version against v6.0.0 **is strongly suggested**.
++ Fix party generation.
++ Fix transfer code from gen4 upwards.
++ Disable nature edit screen for Gen4, as it is linked to PID
+
 ## 6.0.0
 + **Game support has been extended to cover every functionality from Generation
   4 to LGPE**. This includes, among the others, *Storage*, *Editor* and
