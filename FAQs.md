@@ -12,6 +12,7 @@ As of 6.0.0 the following games are supported
 - Gen 7
   - Pokemon Sun, Moon
   - Pokemon Ultra Sun, Ultra Moon 
+  - Pokemon Let's Go Pikachu, Let's Go Eevee
 
 ### Are flash carts supported?
 No, and they will **never** be supported. This is due to programmatical restrictions, not lack of effort
