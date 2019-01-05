@@ -35,6 +35,8 @@ nc <console ip address> 34567 < <save file>
 
 A client that is already setup to communicate with PKSM is [Checkpoint for Switch](https://github.com/FlagBrew/Checkpoint).
 
+**Note**: in case PKSM loses connection with your client, the modified save file will be saved in `sdmc:/3ds/PKSM/backups/bridge` in case you still want to restore it manually.
+
 ### Entering the main menu
 
 Once you select a save file, it will be backed up basing on your configurations and then you'll be brought to the main menu.
