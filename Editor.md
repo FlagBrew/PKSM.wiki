@@ -91,6 +91,8 @@ The top screen shows the byte that is current selected, as well as what it's pur
 
 You navigate the top screen by using the d-pad, and if a byte is enabled for editing, you can modify it using the bottom screen.
 
+To change the selected byte value faster, you can hold `A` to increase the value and `X` to decrease it.
+
 ## QR Code scanner
 
 You can generate a Pokemon to your boxes scanning a QR Code that is generated from PKHeX.
