@@ -9,7 +9,7 @@ There are two options to install PKSM.
 
 ### Option 1: QR Code
 
-If you have [Qraken](https://github.com/FlagBrew/QRaken/releases/latest) installed you can simply scan the QR Code on the PKSM [releases page](https://github.com/FlagBrew/PKSM/releases/latest).
+If you have [Qraken](https://github.com/FlagBrew/QRaken/releases/latest) or [FBI](https://github.com/Steveice10/FBI) installed you can simply scan the QR Code on the PKSM [releases page](https://github.com/FlagBrew/PKSM/releases/latest).
 
 It will automatically install PKSM for you to the home menu.
 
