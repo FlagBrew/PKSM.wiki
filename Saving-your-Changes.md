@@ -6,4 +6,4 @@ This will bring up the following screen
 
 Pressing `A` will save the changes to the save file you selected earlier.
 
-**Caution**: Pressing `B` will return you to the save file selection screen and disregard any changes you've made to that save file.
+> **Caution**: Pressing `B` will return you to the save file selection screen and disregard any changes you've made to that save file.
