@@ -40,5 +40,3 @@ A client that is already setup to communicate with PKSM is [Checkpoint for Switc
 ### Entering the main menu
 
 Once you select a save file, it will be backed up basing on your configurations and then you'll be brought to the main menu.
-
-Now that you've loaded your save file, it's time to [navigate the menus](#).
