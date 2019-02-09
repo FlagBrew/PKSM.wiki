@@ -87,7 +87,7 @@ The hex editor's button is located in the top right corner of the bottom screen,
 
 The top screen shows the byte that is current selected, as well as what it's purpose is. If a byte is grayed out/disabled, it means you are not able to modify that byte.
 
-**Please note**: you can unlock a more powerful and *advanced* hex editor mode by knowing its exact combination. We redirect you to look through the source code to find it out :)
+> **Please note**: you can unlock a more powerful and *advanced* hex editor mode by knowing its exact combination. We redirect you to look through the source code to find it out :)
 
 You navigate the top screen by using the d-pad, and if a byte is enabled for editing, you can modify it using the bottom screen.
 
