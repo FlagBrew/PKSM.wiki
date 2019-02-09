@@ -148,20 +148,32 @@ int gui_menu_6x5(char* question, int options, char** labels, struct pkx* pokemon
 int gui_menu_20x2(char* question, int options, char** labels);
 void gui_keyboard(char* out, char* hint, int maxChars);
 void gui_numpad(int* out, char* hint, int maxDigits);
+int gui_boxes(int* fromStorage, int* box, int* slot);
+// sav and storage
 int sav_sbo();
 int sav_gbo();
 void sav_box_decrypt();
 void sav_box_encrypt();
+void sav_get_pkx(char* data, int box, int slot);
 void sav_inject_pkx(char* data, enum Generation type, int box, int slot);
 void sav_inject_ekx(char* data, enum Generation type, int box, int slot);
+void party_get_pkx(char* data, int slot);
+void bank_inject_pkx(char* data, enum Generation type, int box, int slot);
+// io
 char* current_directory();
 struct directory* read_directory(char* dir);
+// configurations
 char* cfg_default_ot();
 unsigned int cfg_default_tid();
 unsigned int cfg_default_sid();
 int cfg_default_day();
 int cfg_default_month();
 int cfg_default_year();
+// networking
+char* net_ip();
+int net_tcp_recv(char* buffer, int size, int* received);
+int net_tcp_send(char* ip, int port, char* buffer, int size);
+int net_udp_recv(char* buffer, int size, int* received);
 ```
 
 ## Differences From C90
