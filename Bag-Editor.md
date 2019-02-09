@@ -26,4 +26,4 @@ Tapping on an item and then tapping the same item again, will bring up the item 
 
 Just like before, pressing `B` will back you out of the item selection screen and not change the item.
 
-**Note**: you cannot modify Key Items
+> **Note**: you cannot modify Key Items and Z-Crystals.
