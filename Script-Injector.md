@@ -16,12 +16,13 @@ You're also allowed to provide your own scripts and place them into the SD card 
 These are notes and details that may be useful to know about scripts that couldn't be summarized to fit in scripts' names.
 
 ### picoC scripts
-- `all games` **PKX Injector**: Allows you to inject PKX files from `/3ds/PKSM/inject` into your save's PC
-    - **LGPE saves**: only PB7 files are supported
-    - **non-LGPE saves**: PK4, PK5, PK6, and PK7 are supported
-- `USUM, SM, ORAS, XY` **Save Language**: this is just all the old "Set save language" scripts rolled up into one
-- `USUM, SM, ORAS, XY` **Vivillon**: this is just all the old "Set Vivillon" scripts rolled up into one
-- `PT, DP` **Trophy Garden**: Allows you to manipulate the daily visitors to Mr. Backlot's Trophy Garden on Route 212
+- `all games` **servepkx server**: Allows you to inject PKX files from the local network.
+- `all games` **PKX Injector**: Allows you to inject PKX files from `/3ds/PKSM/inject` into your save's PC.
+    - **LGPE saves**: only PB7 files are supported.
+    - **non-LGPE saves**: PK4, PK5, PK6, and PK7 are supported.
+- `USUM, SM, ORAS, XY` **Save Language**: this is just all the old "Set save language" scripts rolled up into one.
+- `USUM, SM, ORAS, XY` **Vivillon**: this is just all the old "Set Vivillon" scripts rolled up into one.
+- `PT, DP` **Trophy Garden**: Allows you to manipulate the daily visitors to Mr. Backlot's Trophy Garden on Route 212.
 
 ### Mass Inject Scripts
 - All mass injection scripts target the first slot of Box 1 to start injecting the collection. If you're worried about losing some of your Pokémon, make sure to clear out enough of your in-game boxes to make room
