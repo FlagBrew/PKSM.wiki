@@ -40,9 +40,6 @@ On this screen, you're able to change miscellaneous functions.
 - Storage size:
   - This allows you to specify how many boxes the PKSM bank should have
   - This defaults to **150** boxes.
-- Fix bad sectors on exit:
-  - If there is a problem with your save file, PKSM will attempt to fix it upon saving
-  - This setting is **completely disabled** by default for now.
 - Edit during transfers:
   - When transferring Pokemon from your bank to your game, PKSM will edit it to make sure that the Pokemon's information is compatible with the game.
   - This setting is turned **off** by default.
