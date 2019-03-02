@@ -1,3 +1,33 @@
+## 6.1.1
++ Storage:  **implement multi pickup**. You're now able to use a three-way selector while in the Storage, like in the original games.
+  + The red selector is the default one, it lets you pickup a pokemon at a time.
+  + The blue selector lets you quickly swap pokemon locations.
+  + The green selector lets you multi-select arbitrary areas to pickup multiple pokemons at once and place them in different places with the same layout you selected them.
++ Storage: fix nickname handling during generation change.
++ Storage: added option to sort by shiny (thanks @PlasticJustice).
++ Storage: fix occasional crashes while cloning in the storage screen.
++ Editor: if the default generation date is 0, use current date when generating.
++ Editor: set OT gender when setting save info.
++ Editor: set nickname flag when a nickname is set.
++ Editor: add genderless icon and rework the gender changing feature.
+  + Note: PKSM doesn't check if you're giving a valid gender to what you're generating, so keep common sense when doing it.
++ Editor: allow Burmy form change.
+  + Note: this will require PKSM to download new spritesheets. An internet connection on your 3DS is suggested to easily update them.
++ Scripts: update to latest PKSM Scripts:
+  + Key System script for B2W2 (@SpiredMoth)
+  + Feebas Tile Finder for DPPt (@PlasticJustice)
+  + Honey Tree Manipulator for DPPt (@PlasticJustice)
+  + Munchlax Trees Checker for DPPt (@PlasticJustice)
+  + Mega Evolution Toggle for SMUSUM (@Gudf)
+  + All TMs (@SpiredMoth)
+  + Friend Safari unlocking for XY (@SpiredMoth)
++ Hex Editor: fix occasional crashes.
++ General: allow entering the QR Code scanner using the touch screen.
++ General: display Gen7 TID for Gen7+ games.
++ General: add Dutch and Korean translations and update them for most of the other languages (thanks @Rowcii, @felixlee0530, @BowFreak, @kuai18).
++ General: optimize text rendering functions to let the interface run smoother.
++ General: avoid PKSM crashing when bad configuration files are provided.
+
 ## 6.1.0
 + Storage: Fix backwards transfer when a pokemon has an invalid move, item,
   form, species, ball or ability.
