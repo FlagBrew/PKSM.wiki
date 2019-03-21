@@ -67,20 +67,11 @@ Once you have created a blank JSON field with that name, create two JSON arrays 
 An example `extraSaves` field is provided below.
 ```json
 "extraSaves": {
-  "CPUE": {
-    "files": [
+  "CPUE": [
       "/roms/nds/POKEMON_PL.sav",
       "/path/to/file.save"
-    ],
-    "folders": [
-      "/3ds/PKSM/backups/POKEMON PL",
-      "/path/to/folder"
-    ]
-  },
-  "0x0055D": {
-    "files": [
-    ],
-    "folders": [
+  ],
+  "0x0055D": [
       "/3ds/PKSM/backups/0x0055D"
     ]
   }
