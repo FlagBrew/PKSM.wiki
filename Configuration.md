@@ -54,7 +54,7 @@ On this screen, you're able to change miscellaneous functions.
 
 ## Extra Saves
 
-There is no interface for this advanced feature. In order to make use of it, you will have to use [Checkpoint](https://github.com/FlagBrew/Checkpoint) to dump your configuration file.
+There is no interface for this advanced feature. In order to make use of it, you will have to use [Checkpoint](https://github.com/FlagBrew/Checkpoint) (version 3.6.0 or later) to dump your configuration file.
 
 Once your configuration file has been dumped, open it in a text editor.
 
