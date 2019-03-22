@@ -72,7 +72,7 @@ An example `extraSaves` field is provided below.
       "/path/to/file.save"
   ],
   "0x0055D": [
-      "/3ds/PKSM/backups/0x0055D"
+      "/3ds/PKSM/backups/0x0055D/date/main"
     ]
   }
 }
