@@ -1,3 +1,31 @@
+## 6.2.0
++ Storage: Fix swapping multi-selected boxes and shrink the boxes when possible
++ Storage: Cursor now goes to the top-left of the multiselected box instead of moving the Pokemon to the cursor
++ Event Injector: Add wonder card filtering by language
++ Editor: Set origin game when setting save info
++ Scripts: Update to latest PKSM Scripts
+  + Fix dex scripts (@SpiredMoth)
+  + Update pkx-injector to match the API changes (@piepie62)
++ Scripts: New API (see [here](https://github.com/FlagBrew/PKSM-Scripts/blob/master/dev/picoC.md) for a lot of documentation)
++ Scripts: Make error screen more legible
++ Title screen: Sort by release instead of alphabetically
++ Title screen: Better dynamic cart detection
++ Bag screen: Slight redesign, courtesy of @Mike007899
++ General: Add missing form names
++ General: Update Chinese translations (thanks @kuai18)
++ General: Show the origin mark for Crystal
++ General: Show different-gender Pokemon sprites
+  + This will require a new spritesheet to be downloaded.
++ General: ACTUALLY avoid PKSM crashing when bad configuration files are provided.
++ General: Use the current box value to open to the same box you closed last time (storage and editor)
++ General: Actually use LGPE personal data instead of reusing SMUSUM personal data
++ General: Refactor code to make it more organized
++ General: Get rid of C++ I/O streams and use C FILEs, saving 300 KB
++ General: Read the bank at the start of the application instead of loading and unloading on demand
++ Configuration: Get rid of the folder ExtraSaves option. It caused too much confusion
+  + The configuration file will automatically be updated
+  + Anyone with folders configured will have those settings deleted. Sorry, but it's better than the alternative.
+
 ## 6.1.1
 + Storage:  **implement multi pickup**. You're now able to use a three-way selector while in the Storage, like in the original games.
   + The red selector is the default one, it lets you pickup a pokemon at a time.
