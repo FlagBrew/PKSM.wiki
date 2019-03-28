@@ -81,3 +81,7 @@ An example `extraSaves` field is provided below.
 ### Using an automatic extra saves editor
 
 If you want an easier way of modifying your config.json for NDS games, use our extra save tool found [**here**](https://flagbrew.org/tools/extra_saves).
+
+### Issues
+
+If you are having issues with the above, try using a tool such as https://jsonlint.com/ to validate that your JSON is correct. If it is, check to make certain that you have Checkpoint 3.6.0+.
