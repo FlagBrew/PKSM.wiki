@@ -56,6 +56,9 @@ On this screen, you're able to change miscellaneous functions.
 
 There is no interface for this advanced feature. In order to make use of it, you will have to use [Checkpoint](https://github.com/FlagBrew/Checkpoint) (version 3.6.0 or later) to dump your configuration file.
 
+### STOP
+If you don't know how to manipulate JSON files (or don't know what that means) and are just trying to add your TWiLightMenu++/TWLoader/DSiMenu++ saves, use [THIS TOOL](https://flagbrew.org/tools/extra_saves) instead of the following steps.
+
 Once your configuration file has been dumped, open it in a text editor.
 
 You will see a blank JSON field called `extraSaves`. Inside of that, you will need to put the *"Checkpoint prefix"* of your game. A Checkpoint prefix is what is appended to the game name in the backup folder. A 3DS game's prefix will be `0xXXXXX`, with the `X`'s replaced by hexadecimal digits. *Pokémon X*, for example, has the prefix of `0x0055D`, whereas Ultra Sun has the prefix `0x01B50`.
@@ -77,10 +80,6 @@ An example `extraSaves` field is provided below.
   }
 }
 ```
-
-### Using an automatic extra saves editor
-
-If you want an easier way of modifying your config.json for NDS games, use our extra save tool found [**here**](https://flagbrew.org/tools/extra_saves).
 
 ### Issues
 
