@@ -63,7 +63,7 @@ Once your configuration file has been dumped, open it in a text editor.
 
 You will see a blank JSON field called `extraSaves`. Inside of that, you will need to put the *"Checkpoint prefix"* of your game. A Checkpoint prefix is what is appended to the game name in the backup folder. A 3DS game's prefix will be `0xXXXXX`, with the `X`'s replaced by hexadecimal digits. *Pokémon X*, for example, has the prefix of `0x0055D`, whereas Ultra Sun has the prefix `0x01B50`.
 
-A DS game's prefix will be a four-letter code. The final letter of the code does not matter, as long as it is 'E', 'S', 'K', 'J', 'I', 'D', 'F', or 'O'. The one I use for Platinum, for example, is `CPUE`.
+A DS game's prefix will be a four-letter code. The final letter of the code does not matter, as long as it is 'E', 'S', 'K', 'J', 'I', 'D', 'F', or 'O'. The one used for Platinum in the example is `CPUE`.
 
 Once you have created a blank JSON field with that name, create two JSON arrays named `files` and `folders`. In the `files` array, you can put filesystem paths to save files. In the `folders` array, you can put filesystem paths to folders that follow the same general scheme as Checkpoint: a folder, with subfolders that hold the contents of the save. 
 
@@ -80,6 +80,20 @@ An example `extraSaves` field is provided below.
   }
 }
 ```
+
+### A full list of DS game prefixes:
+```
+ADA - Diamond
+APA - Pearl
+CPU - Platinum
+IPK - HeartGold
+IPG - SoulSilver
+IRB - Black
+IRA - White
+IRE - Black 2
+IRD - White 2
+```
+Remember, a fourth letter as detailed above is required to be at the end of these.
 
 ### Issues
 
