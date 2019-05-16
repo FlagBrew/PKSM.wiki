@@ -1,4 +1,4 @@
-### What games are supported?
+## What games are supported?
 As of 6.1.0 the following games are supported
 - Gen 4
    - Pokemon Diamond, Pearl, Platinum
@@ -14,14 +14,41 @@ As of 6.1.0 the following games are supported
   - Pokemon Ultra Sun, Ultra Moon 
   - Pokemon Let's Go Pikachu, Let's Go Eevee
 
-### Are flash carts supported?
+## Are flash carts supported?
 No, and they will **never** be supported. This is due to programmatical restrictions, not lack of effort
 
-### Will you add support for the virtual console games?
+## Will you add support for the virtual console games?
 There are currently no plans to support the virtual console games
 
 That being said, if someone wishes to contribute and add support via a pull-request we will consider merging it.
 
-### How do I add custom music?
+## How do I add custom music?
 Place your custom music tracks in MP3 format in `/3ds/PKSM/songs`. Relatively small file sizes are recommended, as are sampling frequency of 44100Hz and a bitrate of 96kbps.
 These are recommendations, not constraints; you can generally toss whatever you want in MP3 format in there and PKSM will do fairly well.
+
+## What backup folder corresponds to which game?
+For 3DS games, backup folders are in the format `0xXXXXXX`, where each X is a hexadecimal digit. These are shortened title IDs. The full list of title IDs PKSM can work with, and their corresponding game names is
+### 3DS IDs
+```
+0x0055D - X
+0x0055E - Y
+0x011C4 - OR
+0x011C5 - AS
+0x01648 - Sun
+0x0175E - Moon
+0x01B50 - Ultra Sun
+0x01B51 - Ultra Moon
+```
+DS games backup folders' names are in the format `XXXX`, where each X is a character. The first three letters are unique to each game, and the last is a language character, which can be one of 'E', 'S', 'K', 'J', 'I', 'D', 'F', or 'O'. The unique game codes are
+### DS IDs
+```
+ADA - Diamond
+APA - Pearl
+CPU - Platinum
+IPK - HeartGold
+IPG - SoulSilver
+IRB - Black
+IRA - White
+IRE - Black 2
+IRD - White 2
+```
