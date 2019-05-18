@@ -57,7 +57,7 @@ On this screen, you're able to change miscellaneous functions.
 There is no interface for this advanced feature. In order to make use of it, you will have to use [Checkpoint](https://github.com/FlagBrew/Checkpoint) (version 3.6.0 or later) to dump your configuration file.
 
 ### STOP
-If you don't know how to manipulate JSON files (or don't know what that means) and are just trying to add your TWiLightMenu++/TWLoader/DSiMenu++ saves, use [THIS TOOL](https://flagbrew.org/tools/extra_saves) instead of the following steps.
+If you don't know how to manipulate JSON files (or don't know what that means) and are just trying to add your TWiLightMenu++/TWLoader/DSiMenu++/forwarder/any save that is on the SD saves, use [THIS TOOL](https://flagbrew.org/tools/extra_saves) instead of the following steps.
 
 Once your configuration file has been dumped, open it in a text editor.
 
