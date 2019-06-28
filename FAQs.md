@@ -1,5 +1,5 @@
 ## What games are supported?
-As of 6.1.0 the following games are supported
+As of 6.2.1 the following games are supported
 - Gen 4
    - Pokemon Diamond, Pearl, Platinum
    - Pokemon Heart Gold, Soul Silver
