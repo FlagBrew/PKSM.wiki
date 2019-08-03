@@ -207,6 +207,15 @@ The return values of `sav_gbo` and `sav_sbo` point you the proper portion of the
 
 A value of `0` is returned if used on a Gen 5+ save, meaning they'll have no adverse effect on setting offsets on other games.
 
+#### Trainer information
+```c
+unsigned short sav_get_sid();
+unsigned short sav_get_tid();
+char* sav_get_ot_name();
+```
+The first two are used to get the TID and SID of the currently loaded save, in their 5-digit-max format.
+`sav_get_ot_name` returns a UTF-8 encoded string that you must free manually.
+
 #### Encryption and Decryption
 ```c
 void sav_box_decrypt();
@@ -246,6 +255,32 @@ Storing pkm data from a variable into the party, PC boxes, or PKSM bank
 - `box`: which box number the Pokémon should be injected into
 - `doTradeEdits`: boolean controlling whether PKSM applies appropriate trade logic (non-`0`) or not (`0`)
 
+```c
+int pkx_box_size(enum Generation gen);
+int pkx_party_size(enum Generation gen);
+```
+Gets the box or party size of a single Pokémon structure for the given format. Mainly meant for easy allocation of char arrays for storing Pokémon data
+
+```c
+void pkx_generate(char* data, int species);
+```
+This wipes the current data in the array, then initializes it with the default values that PKSM would provide if you were to generate the specified species from the GUI.
+
+```c
+void pkx_set_ot_name(char* data, enum Generation gen, char* name);
+void pkx_set_tid(char* data, enum Generation gen, unsigned short id);
+void pkx_set_sid(char* data, enum Generation gen, unsigned short id);
+void pkx_set_shiny(char* data, enum Generation gen, int shiny);
+void pkx_set_language(char* data, enum Generation gen, int lang);
+```
+These will set the specified values of the passed-in Pokémon data. The name passed for ot_name should be UTF-8 encoded.
+- `int shiny` is a boolean value
+
+```c
+int pkx_is_valid(char* data, enum Generation gen)
+```
+A boolean utility function to see Pokémon data (such as that received from `sav_get_pkx`) actually contains a Pokémon. If it does, as is indicated by either the species value or the encryption constant being nonzero, it returns 1, otherwise returning zero.
+
 ### IO Functions
 ```c
 char* current_directory();
@@ -269,8 +304,8 @@ char* cfg_default_ot();
 - You will have to use `utf8_to_utf16` (see [Text Functions](#text-functions) below) before writing the OT to a pkm or the save
 
 ```c
-unsigned int cfg_default_tid();
-unsigned int cfg_default_sid();
+unsigned short cfg_default_tid();
+unsigned short cfg_default_sid();
 ```
 Return 5-digit IDs
 
