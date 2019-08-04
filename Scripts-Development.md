@@ -267,14 +267,9 @@ void pkx_generate(char* data, int species);
 This wipes the current data in the array, then initializes it with the default values that PKSM would provide if you were to generate the specified species from the GUI.
 
 ```c
-void pkx_set_ot_name(char* data, enum Generation gen, char* name);
-void pkx_set_tid(char* data, enum Generation gen, unsigned short id);
-void pkx_set_sid(char* data, enum Generation gen, unsigned short id);
-void pkx_set_shiny(char* data, enum Generation gen, int shiny);
-void pkx_set_language(char* data, enum Generation gen, int lang);
+void pkx_set_value(char* data, enum Generation gen, enum PKX_Field field, ...);
 ```
-These will set the specified values of the passed-in Pokémon data. The name passed for ot_name should be UTF-8 encoded.
-- `int shiny` is a boolean value
+This is a variadic function. It can take arguments with differing types based on the PKX_Field passed in. See [Enums and Structs](#enums-and-structs) below for what arguments each PKX_Field requests.
 
 ```c
 int pkx_is_valid(char* data, enum Generation gen)
@@ -385,6 +380,26 @@ struct directory {
     char** files;
 };
 ```
+
+```c
+enum PKX_Field {
+    OT_NAME,
+    TID,
+    SID,
+    SHINY,
+    LANGUAGE,
+    MET_LOCATION,
+    MOVE,
+    BALL,
+    LEVEL,
+    GENDER,
+    ABILITY,
+    MAX_FIELD
+};
+```
+These are used with `pkx_set_value`. The requested arguments are normally single integers, with a few exceptions:
+- `OT_NAME`: Requests a single UTF-8 encoded, null terminated string
+- `MOVE`: Requests two integers. The first is the index of the move you wish to change (0-3), the second is the value that you wish to set it to.
 
 ## Tips
 - Avoid allocating arrays based a size stored in a variable (for instance `char buffer[size];`). Use something along the lines of `char* buffer = malloc(size);` instead and free the pointer after use.
