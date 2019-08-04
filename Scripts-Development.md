@@ -394,12 +394,28 @@ enum PKX_Field {
     LEVEL,
     GENDER,
     ABILITY,
-    MAX_FIELD
+    IV_HP,
+    IV_ATK,
+    IV_DEF,
+    IV_SPATK,
+    IV_SPDEF,
+    IV_SPEED,
+    NICKNAME,
+    ITEM,
+    POKERUS,
+    EGG_DAY,
+    EGG_MONTH,
+    EGG_YEAR,
+    MET_DAY,
+    MET_MONTH,
+    MET_YEAR
 };
 ```
 These are used with `pkx_set_value`. The requested arguments are normally single integers, with a few exceptions:
 - `OT_NAME`: Requests a single UTF-8 encoded, null terminated string
+- `NICKNAME`: Requests a single UTF-8 encoded, null terminated string
 - `MOVE`: Requests two integers. The first is the index of the move you wish to change (0-3), the second is the value that you wish to set it to.
+- `POKERUS`: Requests two integers. The first is the Pokérus strain, the second is the amount of days left before Pokérus is no longer spreadable
 
 ## Tips
 - Avoid allocating arrays based a size stored in a variable (for instance `char buffer[size];`). Use something along the lines of `char* buffer = malloc(size);` instead and free the pointer after use.
