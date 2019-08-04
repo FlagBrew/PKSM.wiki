@@ -408,7 +408,8 @@ enum PKX_Field {
     EGG_YEAR,
     MET_DAY,
     MET_MONTH,
-    MET_YEAR
+    MET_YEAR,
+    FORM
 };
 ```
 These are used with `pkx_set_value`. The requested arguments are normally single integers, with a few exceptions:
