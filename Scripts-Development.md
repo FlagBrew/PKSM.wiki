@@ -286,9 +286,12 @@ Returns the directory from which the script was called
 struct directory* read_directory(char* dir);
 ```
 For reading the files in directory `dir`. Returns a `directory` struct (see [Enums and Structs](#enums-and-structs) below for details)
-- The file names stored within must be manually freed
-- The file name array must be manually freed
-- The directory structure must be manually freed
+- To free the directory struct, use `delete_directory`
+
+```c
+void delete_directory(struct directory* dir);
+```
+Deletes a directory retrieved via `read_directory`
 
 ### Config Reading Functions
 All these functions return the values exactly as they appear in PKSM's `config.json`
