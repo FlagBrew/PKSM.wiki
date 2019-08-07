@@ -207,6 +207,11 @@ The return values of `sav_gbo` and `sav_sbo` point you the proper portion of the
 
 A value of `0` is returned if used on a Gen 5+ save, meaning they'll have no adverse effect on setting offsets on other games.
 
+```c
+int sav_get_pkx_slots();
+```
+This gets the amount of slots available in the box system for the current save. In all supported saves except LGPE, this will be a multiple of thirty.
+
 #### Trainer information
 ```c
 unsigned short sav_get_sid();
@@ -269,7 +274,21 @@ This wipes the current data in the array, then initializes it with the default v
 ```c
 void pkx_set_value(char* data, enum Generation gen, enum PKX_Field field, ...);
 ```
-This is a variadic function. It can take arguments with differing types based on the PKX_Field passed in. See [Enums and Structs](#enums-and-structs) below for what arguments each PKX_Field requests.
+This is a variadic function. It can take arguments with differing types based on the PKX_Field passed in. See [Enums and Structs](#enums-and-structs) below for what fields can be set. The requested arguments are normally single integers, with a few exceptions:
+- `OT_NAME`: Requests a single UTF-8 encoded, null terminated string
+- `NICKNAME`: Requests a single UTF-8 encoded, null terminated string
+- `MOVE`: Requests two integers. The first is the index of the move you wish to change (0-3), the second is the value that you wish to set it to.
+- `POKERUS`: Requests two integers. The first is the Pokérus strain, the second is the amount of days left before Pokérus is no longer spreadable
+
+```c
+unsigned int pkx_get_value(char* data, enum Generation gen, enum PKX_Field field, ...);
+```
+Another variadic function. This will get values out of a PKX_Field, returning the results as an unsigned integer, which, if not what you want already, can be casted to the correct type. See [Enums and Structs](#enums-and-structs) below for what fields can be retrieved.
+Most fields do not request an argument. Notable caveats and arguments are:
+- `OT_NAME`: Returns a UTF-8 encoded, null terminated string. This must be manually freed.
+- `NICKNAME`: Returns a UTF-8 encoded, null terminated string. This must be manually freed.
+- `POKERUS`: Returns both the strain and the amount of days left as a single byte. The high nybble is the strain, the low nybble is the amount of days left
+- `MOVE`: Requests a single integer argument and returns the corresponding move ID. Zero means no move is present in that move slot.
 
 ```c
 int pkx_is_valid(char* data, enum Generation gen)
@@ -281,6 +300,7 @@ A boolean utility function to see Pokémon data (such as that received from `sav
 char* current_directory();
 ```
 Returns the directory from which the script was called
+- This must be manually freed
 
 ```c
 struct directory* read_directory(char* dir);
@@ -299,7 +319,8 @@ All these functions return the values exactly as they appear in PKSM's `config.j
 char* cfg_default_ot();
 ```
 - Older generations have smaller OT name limits so depending on the contents of the default OT field and the generation(s) you're editing your script may have to trim the string to fit
-- You will have to use `utf8_to_utf16` (see [Text Functions](#text-functions) below) before writing the OT to a pkm or the save
+- You will have to use `utf8_to_utf16` (see [Text Functions](#text-functions) below) before writing the OT to a pkm or the save, unless using `pkx_set_value`. Note that Gen 4 text is not stored as UTF-16, so it is recommended that you use `pkx_set_value` there.
+- This must be manually freed
 
 ```c
 unsigned short cfg_default_tid();
@@ -319,6 +340,7 @@ int cfg_default_year();
 char* net_ip();
 ```
 Returns the IP address of your 3DS as a string
+- This string *SHOULD NOT* be freed
 
 ```c
 int net_udp_recv(char* buffer, int size, int* received);
@@ -345,6 +367,7 @@ Sends data to a compatible client on another device
 char* i18n_species(int species);
 ```
 Translates the National Dex number of a species into it's name in the user's language
+- This string ***SHOULD NOT*** be freed or edited! It is a direct pointer to where it is stored in PKSM, so freeing/editing it will result in terrible things happening
 
 ```c
 char* utf16_to_utf8(char* data);
@@ -415,11 +438,6 @@ enum PKX_Field {
     FORM
 };
 ```
-These are used with `pkx_set_value`. The requested arguments are normally single integers, with a few exceptions:
-- `OT_NAME`: Requests a single UTF-8 encoded, null terminated string
-- `NICKNAME`: Requests a single UTF-8 encoded, null terminated string
-- `MOVE`: Requests two integers. The first is the index of the move you wish to change (0-3), the second is the value that you wish to set it to.
-- `POKERUS`: Requests two integers. The first is the Pokérus strain, the second is the amount of days left before Pokérus is no longer spreadable
 
 ## Tips
 - Avoid allocating arrays based a size stored in a variable (for instance `char buffer[size];`). Use something along the lines of `char* buffer = malloc(size);` instead and free the pointer after use.
