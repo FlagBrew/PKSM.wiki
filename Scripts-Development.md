@@ -278,6 +278,8 @@ This is a variadic function. It can take arguments with differing types based on
 - `OT_NAME`: Requests a single UTF-8 encoded, null terminated string
 - `NICKNAME`: Requests a single UTF-8 encoded, null terminated string
 - `MOVE`: Requests two integers. The first is the index of the move you wish to change (0-3), the second is the value that you wish to set it to.
+- `PP`: Requests two integers. The first is the index of the move you want to change (0-3), the second is the value that you wish to set it to.
+- `PP_UPS`: Requests two integers. The first is the index of the move you want to change (0-3), the second is the value that you wish to set it to.
 - `POKERUS`: Requests two integers. The first is the Pokérus strain, the second is the amount of days left before Pokérus is no longer spreadable
 
 ```c
@@ -289,6 +291,8 @@ Most fields do not request an argument. Notable caveats and arguments are:
 - `NICKNAME`: Returns a UTF-8 encoded, null terminated string. This must be manually freed.
 - `POKERUS`: Returns both the strain and the amount of days left as a single byte. The high nybble is the strain, the low nybble is the amount of days left
 - `MOVE`: Requests a single integer argument and returns the corresponding move ID. Zero means no move is present in that move slot.
+- `PP`: Requests a single integer argument and returns the corresponding move's PP.
+- `PP_UPS`: Requests a single integer argument and returns the corresponding move's amount of PP Ups used.
 
 ```c
 int pkx_is_valid(char* data, enum Generation gen)
@@ -435,7 +439,25 @@ enum PKX_Field {
     MET_DAY,
     MET_MONTH,
     MET_YEAR,
-    FORM
+    FORM,
+    EV_HP,
+    EV_ATK,
+    EV_DEF,
+    EV_SPATK,
+    EV_SPDEF,
+    EV_SPEED,
+    SPECIES,
+    PID,
+    NATURE,
+    FATEFUL,
+    PP,
+    PP_UPS,
+    EGG,
+    NICKNAMED,
+    EGG_LOCATION,
+    MET_LEVEL,
+    OT_GENDER,
+    ORIGINAL_GAME
 };
 ```
 
