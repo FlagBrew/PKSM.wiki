@@ -208,6 +208,17 @@ The return values of `sav_gbo` and `sav_sbo` point you the proper portion of the
 A value of `0` is returned if used on a Gen 5+ save, meaning they'll have no adverse effect on setting offsets on other games.
 
 ```c
+int sav_get_value(enum SAV_Field field, ...);
+int sav_get_max(enum SAV_MaxField field, ...);
+```
+These are used to get values out of the currently loaded save. Most fields will not require even a second argument. See [Enums and Structs](#enums-and-structs) below for what fields are available. Notable caveats and arguments are:
+- `MAX_FORM`: Requires a species number as an argument
+- `SAV_OT_NAME`: Returns a UTF-8 formatted string that must be manually freed. Cast to `char*` to use it properly
+- `SAV_TID` and `SAV_SID`: Both return the 5-digit format
+- `SAV_ITEM`: Requires an `enum Pouch` and a slot number. Returns the item ID of the specified slot
+- `MAX_IN_POUCH`: Returns the maximum amount of items for the save. Requires an `enum Pouch`.
+
+```c
 int sav_get_pkx_slots();
 ```
 This gets the amount of slots available in the box system for the current save. In all supported saves except LGPE, this will be a multiple of thirty.
@@ -380,6 +391,17 @@ char* utf8_to_utf16(char* data);
 Converts strings between UTF8 (like OT is stored in config) and UTF16 (like OT is stored in save files)
 - returned strings must be manually freed
 
+```c
+unsigned short* string_to_gen_4(char* string);
+```
+Converts a UTF-8 terminated string to the map that Generation 4 games expect. The returned array must be manually freed
+- NOTE: Gen 4 games 0xFFFF terminate strings! If the returned value is longer than you need, you will need to place a 0xFFFF character in the place that a null terminator would normally go!
+
+```c
+int g4_strlen(unsigned short* string);
+```
+Returns the size of the passed-in G4 string, not including the null terminator
+
 ### Enums and Structs
 ```c
 enum Generation {
@@ -458,6 +480,41 @@ enum PKX_Field {
     MET_LEVEL,
     OT_GENDER,
     ORIGINAL_GAME
+};
+```
+
+```c
+enum SAV_MaxField {
+    MAX_SLOTS,
+    MAX_BOXES,
+    MAX_WONDER_CARDS,
+    MAX_SPECIES,
+    MAX_MOVE,
+    MAX_ITEM,
+    MAX_ABILITY,
+    MAX_BALL,
+    MAX_FORM,
+    MAX_IN_POUCH
+};
+```
+
+```c
+enum SAV_Field
+{
+    SAV_OT_NAME,
+    SAV_TID,
+    SAV_SID,
+    SAV_GENDER,
+    SAV_COUNTRY,
+    SAV_SUBREGION,
+    SAV_REGION,
+    SAV_LANGUAGE,
+    SAV_MONEY,
+    SAV_BP,
+    SAV_HOURS,
+    SAV_MINUTES,
+    SAV_SECONDS,
+    SAV_ITEM
 };
 ```
 
