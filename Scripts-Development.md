@@ -223,15 +223,6 @@ int sav_get_pkx_slots();
 ```
 This gets the amount of slots available in the box system for the current save. In all supported saves except LGPE, this will be a multiple of thirty.
 
-#### Trainer information
-```c
-unsigned short sav_get_sid();
-unsigned short sav_get_tid();
-char* sav_get_ot_name();
-```
-The first two are used to get the TID and SID of the currently loaded save, in their 5-digit-max format.
-`sav_get_ot_name` returns a UTF-8 encoded string that you must free manually.
-
 #### Encryption and Decryption
 ```c
 void sav_box_decrypt();
@@ -515,6 +506,21 @@ enum SAV_Field
     SAV_MINUTES,
     SAV_SECONDS,
     SAV_ITEM
+};
+```
+
+```c
+enum Pouch {
+    NormalItem,
+    KeyItem,
+    TM,
+    Mail,
+    Medicine,
+    Berry,
+    Ball,
+    Battle,
+    Candy,
+    ZCrystals
 };
 ```
 
