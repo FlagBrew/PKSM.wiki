@@ -218,6 +218,11 @@ These are used to get values out of the currently loaded save. Most fields will 
 - `SAV_ITEM`: Requires an `enum Pouch` and a slot number. Returns the item ID of the specified slot
 - `MAX_IN_POUCH`: Returns the maximum amount of items for the save. Requires an `enum Pouch`.
 
+```c
+void sav_set_string(char* string, unsigned int offset, unsigned int codepoints);
+```
+Used to write a UTF-8 string to an arbitrary offset in the save, and overwrites unnecessary bytes with 0. `codepoints` is the character limit, including the null terminator.
+
 #### Encryption and Decryption
 ```c
 void sav_box_decrypt();
