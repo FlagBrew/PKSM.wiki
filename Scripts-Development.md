@@ -218,11 +218,6 @@ These are used to get values out of the currently loaded save. Most fields will 
 - `SAV_ITEM`: Requires an `enum Pouch` and a slot number. Returns the item ID of the specified slot
 - `MAX_IN_POUCH`: Returns the maximum amount of items for the save. Requires an `enum Pouch`.
 
-```c
-int sav_get_pkx_slots();
-```
-This gets the amount of slots available in the box system for the current save. In all supported saves except LGPE, this will be a multiple of thirty.
-
 #### Encryption and Decryption
 ```c
 void sav_box_decrypt();
