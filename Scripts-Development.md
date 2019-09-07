@@ -165,7 +165,7 @@ int gui_menu_20x2(char* question, int options, char** labels);
 - `enum Generation generation`: Which generation of species info and sprites should be used in the display (some species have different forms in different generations, like Pikachu)
 
 ```c
-void gui_numpad(int* out, char* hint, int maxDigits);
+void gui_numpad(unsigned int* out, char* hint, int maxDigits);
 void gui_keyboard(char* out, char* hint, int maxChars);
 ```
 ![gui_numpad](https://i.imgur.com/5h4vjsd.png) ![gui_numpad hint](https://i.imgur.com/x1bPwMh.png)
