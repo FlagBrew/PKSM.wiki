@@ -170,6 +170,7 @@ void gui_keyboard(char* out, char* hint, int maxChars);
 ```
 ![gui_numpad](https://i.imgur.com/5h4vjsd.png) ![gui_numpad hint](https://i.imgur.com/x1bPwMh.png)
 ![gui_keyboard](https://i.imgur.com/JThRhQY.png)
+- `int maxChars`: The number of UTF-16 codepoints allowed to be input, including the null terminator. The data written to `out` is UTF-8 encoded
 
 Brings up the numpad/keyboard to allow user input.
 - `int* out`: pointer to an existing `int` variable to hold the user's input
