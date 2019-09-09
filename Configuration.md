@@ -54,47 +54,4 @@ On this screen, you're able to change miscellaneous functions.
 
 ## Extra Saves
 
-There is no interface for this advanced feature. In order to make use of it, you will have to use [Checkpoint](https://github.com/FlagBrew/Checkpoint) (version 3.6.0 or later) to dump your configuration file.
-
-### STOP
-If you don't know how to manipulate JSON files (or don't know what that means) and are just trying to add your TWiLightMenu++/TWLoader/DSiMenu++/forwarder/any save that is on the SD saves, use [THIS TOOL](https://flagbrew.org/tools/extra_saves) instead of the following steps.
-
-Once your configuration file has been dumped, open it in a text editor.
-
-You will see a blank JSON field called `extraSaves`. Inside of that, you will need to put the *"Checkpoint prefix"* of your game. A Checkpoint prefix is what is appended to the game name in the backup folder. A 3DS game's prefix will be `0xXXXXX`, with the `X`'s replaced by hexadecimal digits. *Pokémon X*, for example, has the prefix of `0x0055D`, whereas Ultra Sun has the prefix `0x01B50`.
-
-A DS game's prefix will be a four-letter code. The final letter of the code does not matter, as long as it is 'E', 'S', 'K', 'J', 'I', 'D', 'F', or 'O'. The one used for Platinum in the example is `CPUE`.
-
-Once you have created a blank JSON field with that name, create two JSON arrays named `files` and `folders`. In the `files` array, you can put filesystem paths to save files. In the `folders` array, you can put filesystem paths to folders that follow the same general scheme as Checkpoint: a folder, with subfolders that hold the contents of the save. 
-
-An example `extraSaves` field is provided below.
-```json
-"extraSaves": {
-  "CPUE": [
-      "/roms/nds/POKEMON_PL.sav",
-      "/path/to/file.save"
-  ],
-  "0x0055D": [
-      "/3ds/PKSM/backups/0x0055D/date/main"
-    ]
-  }
-}
-```
-
-### A full list of DS game prefixes:
-```
-ADA - Diamond
-APA - Pearl
-CPU - Platinum
-IPK - HeartGold
-IPG - SoulSilver
-IRB - Black
-IRA - White
-IRE - Black 2
-IRD - White 2
-```
-Remember, a fourth letter as detailed above is required to be at the end of these.
-
-### Issues
-
-If you are having issues with the above, try using a tool such as https://jsonlint.com/ to validate that your JSON is correct. If it is, check to make certain that you have Checkpoint 3.6.0+.
+Using the menu introduced in PKSM 7.0.0, it's possible to configure PKSM to edit a save from anywhere on the SD card.
