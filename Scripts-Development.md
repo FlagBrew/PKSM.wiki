@@ -220,9 +220,11 @@ These are used to get values out of the currently loaded save. Most fields will 
 - `MAX_IN_POUCH`: Returns the maximum amount of items for the save. Requires an `enum Pouch`.
 
 ```c
+char* sav_get_string(unsigned int offset, unsigned int codepoints);
 void sav_set_string(char* string, unsigned int offset, unsigned int codepoints);
 ```
-Used to write a UTF-8 string to an arbitrary offset in the save, and overwrites unnecessary bytes with 0. `codepoints` is the character limit, including the null terminator.
+`sav_get_string`: Used to get a UTF-8 encoded string from an arbitrary offset in the save, stopping at the null terminator. `codepoints` is the character limit, including the null terminator. This string must be manually freed.
+`sav_set_string`: Used to write a UTF-8 string to an arbitrary offset in the save, and overwrites unnecessary bytes with 0. `codepoints` is the character limit, including the null terminator.
 
 #### Encryption and Decryption
 ```c
