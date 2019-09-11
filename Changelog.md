@@ -1,3 +1,62 @@
+## 7.0.1
+Bugs fixed:
++ Accidentally showing the wrong game name in ExtraSaves config for ORAS
++ Not counting Pokémon with encryption constant 0 as valid
++ Creating a new storage group would instantly error
++ Storage group name character limit being too long, causing error 0xE0E046C7
++ Not saving changes to storage box names if no Pokémon were edited
++ Setting the max length Pokémon name for generations 6 and 7 cut off the last character
+
+
+## 7.0.0
++ **GPSS, a cloud-based Pokémon sharing service!** Easily upload your Pokémon to share with any other PKSM user.
+  + Think the GTS, except you don't have to get/give anything in return and you can't be sniped.
+  + *Note:* Once a month all Pokémon currently on the GPSS are checked for their monthly download count and are deleted if it's 0.
+  + You can *browse* the GPSS from within PKSM or your [web browser](https://flagbrew.org/gpss).
+  + You can also upload Pokémon from your PC.
+  + This is the only planned `servepkx` replacement.
++ **Cloud-based legalization!** (replacement for `serveLegality`)
++ **Add new `Misc` section to the editor** which adds met location editing.
++ **Add instructions**: In many places PKSM now has simple built-in instructions that can be viewed by pressing `Select`.
++ **Add multiple font support**
+  + Shows Pokémon-specific characters
+  + Shows Korean characters on non-Korean consoles
++ **Auto updater!** Thanks to @joel16 for the CIA updating code
+  + You can disable the updater in the settings menu
++ **Update scripts**: thanks to @PKMWM1 for contributing another large batch of scripts.
+  + There are also new additions to the PicoC scripting API, for those interested in developing scripts. See the [wiki](https://github.com/FlagBrew/PKSM/wiki/Scripts-Development) for more info.
+  + A collaboration between @piepie62 and @FM1337 has also resulted in a script sending utility and a script receiving script! These can be used for easy script development during the debugging stage
++ **Emergency Mode editor**: if you have a Pokémon stuck in storage and it is untransferable to any game, talk to @piepie62 on the FlagBrew Discord for a walkthrough on how to use it (it is pretty dangerous, which is why the way to access it is unreleased).
++ **Multi bank**: You can now organize your collection into multiple banks, similar to Pokémon Bank's box groups.
+  + Yes, it is possible to pick Pokémon up from one bank and place them into another without temporarily storing them in the save
++ **Multi clone**: You can now clone multiple Pokémon at once, without going through a tedious workaround.
++ **Filtering in Storage**
+  + You can filter by species, form, and moves in the storage screen! More filter options to follow in later releases...
++ **Show save info on main menu**: The top screen of the main menu now shows some basic info pulled from the save:
+  + OT
+  + TID/SID
+  + badges/stamps
+  + Wondercards
+  + National Dex seen and owned counts
++ **Remove default music**: Music player is still there, but you'll have to provide your own music.
++ **Second bank backup**
++ Add setting to show all automatically generated backups
++ Redesign main menu
++ Show typing in the editor
++ Fix bug if 3ds folder doesn't exist
++ Disallow home button in scripts as it can cause issues
++ Add a screen to configure Extra Saves
+
+## 6.2.1
++ General: Fixed bug where a new install wouldn't be able to create ExtData
++ Scripts: Add/update new scripts (@SpiredMoth)
+  + Quick hatch
+  + DPPt Great Marsh
+  + All TMs has LGPE support
+  + DPPt Honey Tree Manipulator
++ Scripts: Fix possible display glitch
++ Editor: Tweak the EV editing logic (@SadisticMystic)
+
 ## 6.2.0
 + Storage: Fix swapping multi-selected boxes and shrink the boxes when possible
 + Storage: Cursor now goes to the top-left of the multiselected box instead of moving the Pokemon to the cursor
