@@ -144,8 +144,8 @@ Header inclusion
 > All `char*` arguments for showing text to the user can contain newlines (`\n`), but sometimes it is not advised. When in doubt, test it to see if things look okay.
 
 ```c
-int gui_choice(char* lineOne, char* lineTwo);
-void gui_warn(char* lineOne, char* lineTwo);
+int gui_choice(char* message);
+void gui_warn(char* warning);
 ```
 ![gui_choice](https://i.imgur.com/vPrM81g.png) ![gui_warn](https://i.imgur.com/fsB2uE1.png)
 
