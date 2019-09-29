@@ -130,7 +130,7 @@ Header inclusion
 
 ### Arguments passed to `main`
 - `argv`
-    - `argv[0]` pointer to save data, converted to int, passed as text
+    - `argv[0]` pointer to save data
     - `argv[1]` save data length (int passed as text)
     - `argv[2]` save's game version (game's index number as found in a Pokémon's *source game* field)
         - DP = 10, Pt = 12, HGSS = 7
