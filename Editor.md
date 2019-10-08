@@ -8,16 +8,17 @@ To begin, move your cursor over an existing Pokemon and press `A` on it.
 
 This will bring you to another screen:
 
-<p align="center"><img src="https://i.imgur.com/1GQsSbl.png" /></p>
+<p align="center"><img src="https://i.imgur.com/GSqTTZT.png" /></p>
 
 ## Top screen
 The top screen displays the following information:
 - Species Name
 - Gender
 - Level
+- Pokerus status (A purple PKRS icon will appear if it has it, and a purple face if it is cured)
+- Type
 - Nickname
 - OT (Original Trainer)
-- Pokerus status (does it have Pokerus or not)
 - Nature
 - Ability
 - Item held
@@ -76,6 +77,28 @@ As before, the top screen remains the same (except when selecting a move, simila
 The bottom screen allows you to change the following:
 - Current known moves
 - Relearn moves
+
+## Misc
+
+As before, the top screen remains the same (except when selecting a game or location, similar to selecting a move or hidden power).
+
+There are two modes of the Misc editor: OT/Met Data mode, and CT/Egg Data mode. You can switch between the two modes by clicking the button with the opposite mode's name.
+
+<p align="center"><img width="45%" src="https://i.imgur.com/TIpTKR2.png" /> <img width="45%" src="https://i.imgur.com/y87zSiP.png" /></p>
+
+The bottom screen allows you to change the following:
+- Met Level
+- Met or Egg Day
+- Met or Egg Month
+- Met or Egg Year
+- Met or Egg Location
+- Origin Game
+- Enjoyment
+- Fullness
+- OT or CT Affection
+
+Furthermore, pressing Y or touching the wireless symbol in the lower-left hand corner allows you to connect to FlagBrew's legality checking server. This server will check the legality of the Pokémon, and PKSM will display anything that may be wrong with it. This does require an Internet connection.
+- Note: the legality checking uses PKHeX's checking method. If PKHeX and PKSM's legality analyses differ, report it on the FlagBrew Discord, that way we can fix it
 
 ## Hex editor
 

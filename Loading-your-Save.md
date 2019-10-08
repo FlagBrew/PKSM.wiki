@@ -1,6 +1,6 @@
 The first screen you'll see after launching PKSM will look similar to the following
 
-<p align="center"><img src="https://i.imgur.com/HeRfuyl.png" /></p>
+<p align="center"><img src="https://i.imgur.com/mHzg0G2.png" /></p>
 
 Of course, your screen may look different based on what games you have on your console.
 
@@ -19,7 +19,7 @@ It's also possible to load save files for games you currently don't have install
 
 To do this, simply press the `Y` button when selecting a game to bring up the absent game save menu.
 
-<p align="center"><img src="https://i.imgur.com/GBcmuL9.png" /></p>
+<p align="center"><img src="https://i.imgur.com/Kouq6ko.png" /></p>
 
 This works the same way as the normal saves screen.
 

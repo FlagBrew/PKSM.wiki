@@ -1,6 +1,6 @@
 The bag editor is a brand new addition to PKSM starting with 6.0.0. It allows, as you probably already figured out, to modify the items in your bag.
 
-<p align="center"><img src="https://i.imgur.com/0g7O9y7.png" /></p>
+<p align="center"><img src="https://i.imgur.com/f3HbIYO.png" /></p>
 
 ## Navigating the screen
 
