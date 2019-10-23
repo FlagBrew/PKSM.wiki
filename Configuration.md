@@ -45,7 +45,7 @@ On this screen, you're able to change miscellaneous functions.
   - **Note**: this setting is required to be true if you want to perform a bulk swap of Pokemon from a generation to another.
 - Enable backup injection:
   - When saving a edits made to an SD save and the game is inserted or installed, provides an option to copy the save over the save in the cartridge/installed title
-  - This setting is turned **on** by default
+  - This setting is turned **off** by default
 - Use Save info:
   - Instead of using some information like the TID or SID from the defaults settings, PKSM will attempt you pull the information from your save file and use it for generating Pokemon.
   - This setting is turned **off** by default.
