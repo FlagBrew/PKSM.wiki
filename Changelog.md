@@ -1,3 +1,64 @@
+## 8.0.2
+- Now loads and converts the old bank.bin format properly
+- A couple missing translation strings were added, so now they should display properly
+- The legalization button now waits for you to take your finger/stylus off the screen so you don't accidentally press it after checking legality
+- GPSS downloading via code works again
+- An error in converting old banks that caused crashes was fixed
+- Added extra error checking
+- Prevented the addition of more than 6 Pokémon to a group upload, causing hilarious visual bugs
+- Fixed moving empty slots in green cursor mode causing crashes
+- Fixed box swap bringing up "endless" error messages
+- Fixed box swap erroring on swapping empty slots
+- Fixed BW/B2W2 mystery gift errors
+- Fixed `inject.c` script crashing if `/3ds/PKSM/inject` doesn't exist or is empty
+- Fixed resizing of banks causing crashes when they were loaded
+
+## 8.0.1
+This is a bugfix release. It was brought to my attention that it was not actually possible to enter the group download screen by pressing Y. There are no other changes from the previous release.
+
+## 8.0.0
+- **Generation 8** (Sword and Shield) support has been added to core code. Sending a save over the network will allow you to edit it. However, no new sprites are included, so your Galarian Pokémon will be invisible.
+  - You will be able to send a Sword/Shield save file from your Switch running the next version of Checkpoint (time of writing this is 3.7.4, which will not work)
+- **GPSS groups**: "packages" of two to six Pokémon can be downloaded all at once
+  - Pressing Y in the GPSS viewer will take you to the GPSS group viewing screen.
+  - They are shown on the top screen in five rows, one group per row
+  - You can download a group by pressing A on any of the Pokémon in that group
+  - You can upload a group by pressing A on the Pokémon in your storage. Once you have 6 Pokémon selected, a prompt will pop up asking if you'd like to upload. You can also press X to bring this prompt up before selecting 6 Pokémon.
+- **Auto Legalization**: powered by @architdate's AutoLegality mod for PKHeX
+  - After checking the legality of a Pokémon, you can press the on-screen button to attempt to automatically fix those issues.
+  - Only works with an active Internet connection
+- **Self-updating Mystery Gift Database**: on startup, PKSM will automatically check with the FlagBrew website to see if there are new Wonder Cards to download
+  - This means that full application updates are no longer necessary to update the database
+- Storage is now accessible for both LGPE and SWSH saves
+  - Neither of these formats can be transferred to any other save type
+- DS game icons are now shown
+- Cart scanning should work more consistently
+- The wireless button on the game selection screen is now clickable without first selecting a game
+- Pokémon generated for X, Y, Omega Ruby, and Alpha Sapphire will not have legality issues referring to memories and geolocation by default
+- Generation four games will use UPPERCASE letters for their names, as the games would
+- Script APIs have changed. See [their wiki](https://github.com/FlagBrew/PKSM-Scripts/wiki) for specifics
+  - All scripts should have been updated to use the new APIs properly. As always, report issues encountered while running scripts on [the script repository](https://github.com/FlagBrew/PKSM-Scripts/issues)
+- The QR scanner now blocks going to the home menu
+  - If this were not the case, trying to exit the application from the home menu would freeze the 3DS
+- An error is shown if a scanned QR code does not match the expected format
+- The QR scanner follows updated PKHeX Wonder Card QR specifications
+- The app icon now bounces around the screen as an indicator that the application is working
+- A bunch of changes to GPSS retrieval code will make the viewing experience much more seamless when switching pages
+- Editing real-world location bytes is now allowed by default
+  - The meanings of the values will be shown on the bottom screen
+- Internal changes to remove music dependencies happened. Playback of MP3 files should still work properly (thanks to @Oreo639 for this!)
+- Fix Korean fourth-gen games not being detected properly
+- Fix problems in setting some long OT names and nicknames when generating
+- Fix displaying incorrect BP data for fifth-gen games
+- Fix setting abilities that changed when transferring upwards
+- Fix fifth-gen games showing the wrong amount of Wonder Cards in the main menu
+- Fix fifth-gen games having a corrupted Wonder Card in the first slot
+- Fix transferring from fifth-gen games to fourth-gen games messing with the nature
+- Fix duplication behavior when multiple Pokémon are selected
+- In several places, text would overlap other things. This should now be fixed.
+- Fix and improve translations
+- General code cleanup and optimization
+
 ## 7.0.1
 Bugs fixed:
 + Accidentally showing the wrong game name in ExtraSaves config for ORAS
