@@ -22,6 +22,10 @@ There are currently no plans to support the virtual console games
 
 That being said, if someone wishes to contribute and add support via a pull-request we will consider merging it.
 
+To give a little more detail on why there are no plans to add this, it has to due with the backwards compatibility, the data structure for Pokemon (such as the stats) had a major overhaul going from Generation 2 to 3 (hence why you could never officially trade between these games). It would involve writing a heavy amount of code that our main developer just doesn't have time for as of 2020.
+
+Again, if you'd like to help add in Generation 1 and 2 support, we encourage you to do so, and you can submit a pull-request once it is finished.
+
 ## How do I add custom music?
 Place your custom music tracks in MP3 format in `/3ds/PKSM/songs`. Relatively small file sizes are recommended, as are sampling frequency of 44100Hz and a bitrate of 96kbps.
 These are recommendations, not constraints; you can generally toss whatever you want in MP3 format in there and PKSM will do fairly well.
