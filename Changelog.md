@@ -1,3 +1,6 @@
+## 8.0.3
+Issues were brought up with functions that interfaced with [our website](https://flagbrew.org). Changes server-side to address these fixes have also resulted in client-side changes needing to be made, so this release makes them.
+
 ## 8.0.2
 - Now loads and converts the old bank.bin format properly
 - A couple missing translation strings were added, so now they should display properly
