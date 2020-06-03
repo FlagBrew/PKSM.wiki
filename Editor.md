@@ -1,131 +1,118 @@
-The editor is a powerful tool: it allows you to not only edit existing Pokemon, but also allows you to generate new ones as well.
+The Editor is a powerful tool: it allows you to not only edit existing Pokemon, but also allows you to generate new ones as well.
 
-<p align="center"><img src="https://i.imgur.com/MIkNCRO.png" /></p>
+<p align="center"><img src="./screenshots/editor-boxes.png" /></p>
+
+> Most screens in this section come with a bit of help that can be viewed by holding `Select`.
+
+## Generating a New Pokemon
+To create a new Pokémon, move your cursor over an empty slot of a box and press `A`. PKSM will ask you to choose a species.
+
+> Nothing made this way will be legal as-is. You will need to perform a bit of manual editing to at least give it proper moves, and most likely other things.
+
+### QR Code scanner
+You can also generate a Pokemon to your boxes scanning a QR Code that is generated from PKHeX.
+
+<p align="center"><img src="./screenshots/editor-qr.png" /></p>
+
+Pressing `L + R` will enable the QR Scanner. Hovering the camera onto the QR code will do the trick. Whether scanning the QR creates a new Pokémon or replaces an existing one depends on if your cursor is hovering over an empty slot.
+
+> A couple notes about QRs:
+> - The generation of the QR *MUST* match the generation of your loaded save.
+> - Because of the 3DS's poor camera, larger QRs (like those for Generation 7 Pokémon) may take a few tries to scan
 
 ## Editing an existing Pokemon
+To edit an existing Pokémon, move your cursor over it and press `A`. This will bring up a screen that looks like this:
 
-To begin, move your cursor over an existing Pokemon and press `A` on it.
+<p align="center"><img src="./screenshots/editor.png" /></p>
 
-This will bring you to another screen:
+The top screen is basically just a summary of the Pokémon's details, like you'd see in-game (but it shows some values that the game hides). Most of the info is self-explanatory, but here's some clarification on a few that might not be clear:
 
-<p align="center"><img src="https://i.imgur.com/GSqTTZT.png" /></p>
+- **Generation symbol**: shows the generation of the game the Pokémon originally came from
+- **Gender**: the pink and blue symbols should be obvious, the green symbol means the Pokémon is genderless
+- **Pokerus status**: A purple `PKRS` icon will appear if it is infected, and a purple face if it is cured
+- **OT**: the Original Trainer's name
+- **ESV/TSV**: Egg Shiny Value/Trainer Shiny Value
+- **TID/SID**: Trainer ID/Secret ID
+- **CT/OT F.ship**: Current trainer/Original trainer friendship
+- **Stats**: The first column is the IVs, the second column is the EVs, and the third is the final stat.
 
-## Top screen
-The top screen displays the following information:
-- Species Name
-- Gender
-- Level
-- Pokerus status (A purple PKRS icon will appear if it has it, and a purple face if it is cured)
-- Type
-- Nickname
-- OT (Original Trainer)
-- Nature
-- Ability
-- Item held
-- ESV/TSV (Egg Shiny Value/Trainer Shiny Value)
-- TID/SID (Trainer ID/Secret ID)
-- CT/OT F.ship (Current trainer/Original trainer friendship)
-- Hidden Power type
-- HP, Attack, Defense, Special Attack, Special Defense and Speed stats
-- Moves known by the Pokemon
+The bottom screen is where you'll actually be making all your edits. From this first screen, you can edit the following:
 
-## Bottom screen
+- **Species** - tap the species name in the top-left to bring up the species choice menu on the top screen
+- **Ball** - tap the ball sprite to bring up the ball choice menu on the top screen (see screenshots below)
+- **Gender** - tap the gender symbol to cycle through the three gender options (Male > Female > Genderless > Male)
+- **Form** - tap the Pokémon sprite to bring up the form choice menu on the top screen
+- **Level** - tap the plus to increase, minus to decrease, or the number to set it directly
+- **Nature** - tap the `≡` to bring up the nature choice menu on the top screen (see screenshots below)
+- **Ability**  - tap the `≡` to cycle through the Pokémon's natural abilities
+- **Held item** - tap the `≡` to bring up the item choice menu on the top screen (see screenshots below)
+- **Shiny status** - tap the `≡` to toggle the Pokémon's shiny status
+- **Pokerus status** - tap the `≡` to toggle the Pokémon's Pokérus status between infected and not infected
+- **OT** - tap the `≡` to bring up the keyboard to type in a new value
+- **Nickname** - tap the `≡` to bring up the keyboard to type in a new value
+- **Friendship level** - tap the plus to increase, minus to decrease, or the number to set it directly
 
-<p align="center"><img width="33%" src="https://i.imgur.com/2nePNbY.png" /> <img width="33%" src="https://i.imgur.com/nLSknIq.png" /> <img width="33%" src="https://i.imgur.com/Ps8sBEI.png" /></p>
+<p align="center"><img width="33%" src="./screenshots/editor-ball.png" /> <img width="33%" src="./screenshots/editor-nature.png" /> <img width="33%" src="./screenshots/editor-item.png" /></p>
 
-The bottom screen allows you to modify basically everything. Right off the bat on the screen you can modify the following:
-- Species
-- Ball
-- Gender
-- Level
-- Nature
-- Ability (will shuffle between the default abilities for the selected species)
-- Held item
-- Shiny status (is it shiny or not)
-- Pokerus status
-- OT
-- Nickname
-- Friendship level
+There are also 6 additional buttons on the screen. Some of them will take you to another screen in the editor, which are explained in more detail in their own sections below. To return to this screen after entering a different part of the editor, press `B`.
 
-There are also 3 additional buttons on the screen that take you to different parts of the editor.
+While the buttons in the bottom-right are pretty easy to understand, the ones in the upper-right might not be:
 
-To return to this screen after entering a different part of the editor, press `B`.
+- **Set OT Info**: The *orange button* with a person and an arrow is a shortcut way to set the Pokémon's OT info (name, TID, SID, and gender) to match the save you have loaded.
+- **Hex Editor**: Tapping the button that looks like a *block of purple numbers* will take you to the hex editor, an advanced (and less user-friendly) view of the Pokémon, where you can edit anything about it. There's enough going on here that there's a separate page specifically about the [hex editor](./Hex-Editor.md) that explains things in better detail (hopefully).
 
 ## Stats
+Pressing the `Stats` button only changes the bottom screen. It shows essentially the same as the stat summary as the top screen, but you can interact with the IVs and EVs columns to change the values.
 
-The stats screen changes the bottom screen while keeping the top screen from the previous editor screen (except when changing hidden power, as it will change to list the hidden power you wish to select).
+<p align="center"><img src="./screenshots/editor-stats.png" /></p>
 
-<p align="center"><img src="https://i.imgur.com/3afbaZJ.png" /></p>
+As with the Level on the previous screen, the plus buttons increase the value, the minus buttons decrease it, and tapping on the value itself brings up a number pad for you to input exactly the value you want (within the acceptable range).
 
-The bottom screen while in stats editing mode allows you to change the following
+Below the stats is a Hidden Power type editor. Tapping the `≡` will bring up the type selection menu on the top screen.
 
-- IV/EV
-  - HP
-  - Attack
-  - Defense
-  - Special Attack
-  - Special Defense
-  - Speed
-- Hidden Power (note: depending on your stats above, it will determine your hidden power. By changing your hidden power, you also change the IV value)
+> **Be warned**: changing the type will likely change your IVs a bit, due to IVs being what decides Hidden Power's type (see [Bulbapedia's page](https://bulbapedia.bulbagarden.net/wiki/Hidden_Power_(move)/Calculation) on the topic for an explanation).
 
 ## Moves
+Pressing the `Moves` button changes the bottom screen to show two sets of move lists--one for the Pokémon's current moves (top) and one for the Pokémon's set of relearnable moves (bottom). Pressing `A` brings up the move selection menu on the top screen, as seen in this screenshot.
 
-As before, the top screen remains the same (except when selecting a move, similar to selecting a hidden power).
+<p align="center"><img src="./screenshots/editor-moves.png" /></p>
 
-<p align="center"><img src="https://i.imgur.com/tVXct3M.png" /></p>
-
-The bottom screen allows you to change the following:
-- Current known moves
-- Relearn moves
+> For generations below 6, you cannot interact with the Relearn Moves list because it didn't exist for those games.
 
 ## Misc
+Pressing the `Misc` button changes the bottom screen to look list various bits of met info.
 
-As before, the top screen remains the same (except when selecting a game or location, similar to selecting a move or hidden power).
+At first the info will be related to the OT (original trainer - the player who originally caught or hatched the Pokémon) but by pressing the `CT/Egg Data` button you can change it to info relating to the current trainer (CT) and egg info. Pressing `OT/Met Data` will return to the OT info.
 
-There are two modes of the Misc editor: OT/Met Data mode, and CT/Egg Data mode. You can switch between the two modes by clicking the button with the opposite mode's name.
-
-<p align="center"><img width="45%" src="https://i.imgur.com/TIpTKR2.png" /> <img width="45%" src="https://i.imgur.com/y87zSiP.png" /></p>
+<p align="center"><img width="45%" src="./screenshots/misc-met.png" /> <img width="45%" src="./screenshots/misc-egg.png" /></p>
 
 The bottom screen allows you to change the following:
-- Met Level
-- Met or Egg Day
-- Met or Egg Month
-- Met or Egg Year
-- Met or Egg Location
-- Origin Game
-- Enjoyment
-- Fullness
-- OT or CT Affection
+- **Met Level** - tap the plus to increase, minus to decrease, or the number to set it directly
+- **Met or Egg Day** - tap the `≡` to bring up the number pad to type in a new value
+- **Met or Egg Month** - tap the `≡` to bring up the number pad to type in a new value
+- **Met or Egg Year** - tap the `≡` to bring up the number pad to type in a new value
+- **Met or Egg Location** - tap the `≡` to bring up the location choice menu on the top screen
+- **Origin Game** - tap the `≡` to bring up the game choice menu on the top screen
+- **Enjoyment** - tap the plus to increase, minus to decrease, or the number to set it directly
+- **Fullness** - tap the plus to increase, minus to decrease, or the number to set it directly
+- **OT or CT Affection** - tap the plus to increase, minus to decrease, or the number to set it directly
 
-Furthermore, pressing Y or touching the wireless symbol in the lower-left hand corner allows you to connect to FlagBrew's legality checking server. This server will check the legality of the Pokémon, and PKSM will display anything that may be wrong with it. This does require an Internet connection.
-- Note: the legality checking uses PKHeX's checking method. If PKHeX and PKSM's legality analyses differ, report it on the FlagBrew Discord, that way we can fix it
+Tapping the wireless symbol in the bottom-left, or pressing `Y`, will trigger a legality check on your Pokémon.
 
-## Hex editor
+> **This legality check *requires* an active internet connection!**
 
-The hex editor's button is located in the top right corner of the bottom screen, pressing it will open up a screen that looks completely different from the previous two screens.
+When the check completes, a message will pop up on the bottom screen. If nothing could be found wrong with your Pokémon, the message will simply be `Legal!`. If your Pokémon fails the legality check, the response will tell you what is wrong. It will also include an extra button in the bottom-left that will send your Pokémon back to the server to ask it to try fixing the errors. Due to restrictions, legality fixing requires you to *manually* make sure the following are legal:
 
-### Top Screen
+- Ability
+- Item
+- Level
+- Moves
+- Nature
+- Shininess
 
-<p align="center"><img src="https://i.imgur.com/2G7zbBH.png" /></p>
-
-The top screen shows the byte that is current selected, as well as what it's purpose is. If a byte is grayed out/disabled, it means you are not able to modify that byte.
-
-> **Please note**: you can unlock a more powerful and *advanced* hex editor mode by knowing its exact combination. We redirect you to look through the source code to find it out :)
-
-You navigate the top screen by using the d-pad, and if a byte is enabled for editing, you can modify it using the bottom screen.
-
-To change the selected byte value faster, you can hold `A` to increase the value and `X` to decrease it.
-
-## QR Code scanner
-
-You can generate a Pokemon to your boxes scanning a QR Code that is generated from PKHeX.
-
-<p align="center"><img src="https://i.imgur.com/KPMIoHa.png" /></p>
-
-Pressing `L` + `R` will enable the QR Scanner. Hovering the camera onto the QR code will do the trick.
+> **Note**: the legality checking uses PKHeX's checking method. If PKHeX and PKSM's legality analyses differ, report it on the FlagBrew Discord so that we can fix it.
 
 ## Saving your changes
-
 Once you have finished making your changes, make sure to press the `SAVE` button int the main editor screen.
 
-If you attempt to exit without saving, the editor will prompt you if you wish to exit without saving your changes. Pressing `A` will disregard your changes. Pressing `B` will return you to the editor's screen where you'll be able to press the `SAVE` button again to save your changes.
+If you attempt to exit without saving, the editor will prompt you if you wish to exit without saving your changes. Pressing `A` will discard your changes. Pressing `B` will return you to the editor screen where you'll be able to press the `SAVE` button again to save your changes.

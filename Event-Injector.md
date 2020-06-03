@@ -1,6 +1,6 @@
 The event injector allows you to inject wondercards into your save file.
 
-<p align="center"><img src="https://i.imgur.com/fF46MtP.png" /></p>
+<p align="center"><img src="./screenshots/events-list.png" /></p>
 
 You can navigate the cards on the top screen by using the dpad (and if you want to quickly switch between pages, use the `L` and `R` buttons)
 
@@ -8,7 +8,7 @@ The buttons on the lower screen allow you to filter Wonder Cards by language. If
 
 Once you have found a card you wish to inject, press `A` to bring up the card, followed by pressing `START` to inject it.
 
-<p align="center"><img src="https://i.imgur.com/0VSTcgA.png" /></p>
+<p align="center"><img src="./screenshots/events-details.png" /></p>
 
 You have a couple options that you can enable or disable before scanning a wondercard:
 

@@ -1,6 +1,6 @@
 The bag editor is a brand new addition to PKSM starting with 6.0.0. It allows, as you probably already figured out, to modify the items in your bag.
 
-<p align="center"><img src="https://i.imgur.com/f3HbIYO.png" /></p>
+<p align="center"><img src="./screenshots/bag-editor.png" /></p>
 
 ## Navigating the screen
 
@@ -12,7 +12,7 @@ Using the `L` and `R` buttons, you can switch between the item category and the 
 
 You can move up and down with the d-pad, and moving `left` while on an item will decrease its amount; instead moving `right` will increase it.
 
-Pressing `A` will bring up the item selection screen, you can change the type of item by navigating with the dpad and pressing `A` on the item you wish to set for that slot. 
+Pressing `A` will bring up the item selection screen, you can change the type of item by navigating with the dpad and pressing `A` on the item you wish to set for that slot.
 
 Pressing `B` will back you out of the item selection screen and not change the item.
 
