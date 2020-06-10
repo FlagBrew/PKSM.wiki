@@ -46,7 +46,7 @@ The `Filter` button brings up a new screen with a few options for filtering your
 
 The way they work is pretty simple:
 
-1. tap the box next to the filter you want to activate
+1. tap the checkbox next to the filter you want to activate so that it is green
 2. select an option for the filter
 3. (optional) change the green plus/red minus next to the filter to pick whether the filter greys out those that *don't* (green plus) or *do* (red minus) match
 4. press `B` to apply the filter(s) and return to the box view
