@@ -46,7 +46,7 @@ The `Filter` button brings up a new screen with a few options for filtering your
 
 The way they work is pretty simple:
 
-1. tap the box next to the filter you want to activate
+1. tap the empty white checkbox next to the filter you want to activate so a check appears in it
 2. select an option for the filter
 3. (optional) change the green plus/red minus next to the filter to pick whether the filter greys out those that *don't* (green plus) or *do* (red minus) match
 4. press `B` to apply the filter(s) and return to the box view
@@ -71,11 +71,8 @@ The cursor in Storage functions has multiple modes, which are colored and behave
 - **Blue**: swaps the currently held Pokémon with the one in the slot underneath (if one of the two is empty this behaves like the red cursor)
 - **Green**: behaves similarly to the "group move" cursor in-game--first press of `A` starts the selection box, the second ends the box and picks up all Pokémon within the selection, and the third places the held group or swaps it with the matching group in the box under the cursor.
 
-### About Group Mode
-Group Mode (green cursor) mostly works the same as the others, but there are a couple of behaviors that are different;
-
-- **Clone**: Highlight the group as normal but press the "Clone" button *before* picking up the group.
-- **Release**: This is broken in v8.0.3--it will release whatever is in the single box slot under the cursor (beneath the group if one is being held) rather than the contents of the currently selected group.
+> ### About Group Mode Cloning
+> To clone a group, highlight the group as normal but press the "Clone" button *before* picking up the group.
 
 
 ## Limits on Moving Pokémon
