@@ -65,7 +65,9 @@ On this screen, you're able to change miscellaneous functions.
     - Enabling this settings makes PKSM check for application and Mystery Gift database updates each time you open it.
     - This setting is turned **on** by default.
 - Extra Saves:
-    - See the next section for information on this option
+    - See the [Extra Saves](#extra-saves) section below for information on this option
+- Title IDs
+    - ?
 
 ## Extra Saves
 Using the menu introduced in PKSM 7.0.0, it is possible to configure PKSM to edit a save from anywhere on the SD card. In order to do this, you must direct PKSM to the save file (not any possible ROM) using the file selector provided.

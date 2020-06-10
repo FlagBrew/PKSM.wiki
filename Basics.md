@@ -94,6 +94,15 @@ This works the same way as the normal saves screen.
 
 > If the save you want doesn't show up in the list, you can point PKSM to it by configuring [extra saves](./Settings.md#extra-saves)
 
+#### Virtual Console Games
+Starting with PKSM v9.0.0 you can configure custom title IDs representing Generation 3 Virtual Console Pokémon games installed on your 3DS. If you press `R` while on the game select screen the displayed games will change from 3DS Games to VC Games, allowing you to select a configured Generation 3 game and load its save for editing.
+
+<p align="center"><img src="./screenshots/game-select-vc.png" /></p>
+
+Pressing `L` will switch the game select screen from VC Games to 3DS Games.
+
+> There are currently no plans to add support for Generation 1 and 2 VC games--none of our team members are interested in working on it. If you really want them added, PKSM is an open-source program and we accept pull requests.
+
 #### Loading a Save Over a Network
 You can additionally receive a save file wirelessly by tapping the button on the bottom screen.
 
