@@ -60,7 +60,7 @@ The bouncing icon will eventually be replaced by a series of screens telling you
 ### Game Selection
 After PKSM has finished its loading sequence, you will end up on the following game selection screen. Yours may look different based on what games you have on your console.
 
-<p align="center"><img src="./screenshots/game-selection.png" /></p>
+<p align="center"><img src="./screenshots/game-select.png" /></p>
 
 |      Control       | Function                      |
 | :----------------: | ----------------------------- |
@@ -88,7 +88,7 @@ It is also possible to load save files for games you currently do not have insta
 
 To do this, simply press the `Y` button when selecting a game to bring up the absent game save menu.
 
-<p align="center"><img src="./screenshots/absent-games.png" /></p>
+<p align="center"><img src="./screenshots/game-select-absent.png" /></p>
 
 This works the same way as the normal saves screen.
 

@@ -1,5 +1,5 @@
 ## What games are supported?
-As of 8.0.0 the following games are supported
+As of 9.0.0 the following games are supported
 - Gen 3
     - Pokémon Ruby, Sapphire
     - Pokémon FireRed, LeafGreen
@@ -74,28 +74,49 @@ These are recommendations, not constraints; you can generally toss whatever you 
 ## What backup folder corresponds to which game?
 For DS and 3DS games (Generations 4 through 7), this table summarizes which backup folder for both PKSM and Checkpoint is for which game.
 
-| Game           | PKSM    | Checkpoint                     |
-| -------------- | ------- | ------------------------------ |
-| Diamond        | ADAX    | ADAX POKEMON D                 |
-| Pearl          | APAX    | APAX POKEMON P                 |
-| Platinum       | CPUX    | CPUX POKEMON PL                |
-| HeartGold      | IPKX    | IPKX POKEMON HG                |
-| SoulSilver     | IPGX    | IPGX POKEMON SS                |
-| Black          | IRBX    | IRBX POKEMON B                 |
-| White          | IRAX    | IRAX POKEMON W                 |
-| Black 2        | IREX    | IREX POKEMON B2                |
-| White 2        | IRDX    | IRDX POKEMON W2                |
-| X              | 0x0055D | 0x0055D Pokémon X              |
-| Y              | 0x0055E | 0x0055E Pokémon Y              |
-| Omega Ruby     | 0x011C4 | 0x011C4 Pokémon Omega Ruby     |
-| Alpha Sapphire | 0x011C5 | 0x011C5 Pokémon Alpha Sapphire |
-| Sun            | 0x01648 | 0x01648 Pokémon Sun            |
-| Moon           | 0x0175E | 0x0175E Pokémon Moon           |
-| Ultra Sun      | 0x01B50 | 0x01B50 Pokémon Ultra Sun      |
-| Ultra Moon     | 0x01B51 | 0x01B51 Pokémon Ultra Moon     |
+| Game           | PKSM      | Checkpoint                     |
+| -------------- | --------- | ------------------------------ |
+| Diamond        | ADAX      | ADAX POKEMON D                 |
+| Pearl          | APAX      | APAX POKEMON P                 |
+| Platinum       | CPUX      | CPUX POKEMON PL                |
+| HeartGold      | IPKX      | IPKX POKEMON HG                |
+| SoulSilver     | IPGX      | IPGX POKEMON SS                |
+| Black          | IRBX      | IRBX POKEMON B                 |
+| White          | IRAX      | IRAX POKEMON W                 |
+| Black 2        | IREX      | IREX POKEMON B2                |
+| White 2        | IRDX      | IRDX POKEMON W2                |
+| X              | 0x0055D   | 0x0055D Pokémon X              |
+| Y              | 0x0055E   | 0x0055E Pokémon Y              |
+| Omega Ruby     | 0x011C4   | 0x011C4 Pokémon Omega Ruby     |
+| Alpha Sapphire | 0x011C5   | 0x011C5 Pokémon Alpha Sapphire |
+| Sun            | 0x01648   | 0x01648 Pokémon Sun            |
+| Moon           | 0x0175E   | 0x0175E Pokémon Moon           |
+| Ultra Sun      | 0x01B50   | 0x01B50 Pokémon Ultra Sun      |
+| Ultra Moon     | 0x01B51   | 0x01B51 Pokémon Ultra Moon     |
 
 where `X` for DS games (Diamond/Pearl through Black 2/White 2) is one of `E`, `S`, `K`, `J`, `I`, `D`, `F`, or `O`.
 
 For backups of saves sent through the bridge function (i.e. from Switch Checkpoint to 3DS PKSM), you'll find the backups in `/3ds/PKSM/backups/bridge`.
 
-For titles configured through `Title IDs`, ...
+For titles configured through the `Title IDs` option in Settings, it is based on the title ID you configured for the game. This is better explained with an example:
+
+Let's say for "FireRed" you've configured the ID `0xABCDEFGHIJKLMNOP`. To get the backup folder name
+
+1. remove the last 2 digits
+    - in our example, this is `OP`, which would leave us with `0xABCDEFGHIJKLMN`
+2. take the last 5 digits
+    - our example would leave us with `JKLMN`
+3. add `0x` in front of those 5 digits
+    - our example gives us with `0xJKLMN`
+
+And that's it! So our backup folder for "FireRed" with the title ID `0xABCDEFGHIJKLMNOP` will be `0xJKLMN`.
+
+> If you set up any Generation 3 save files as Extra Saves *without* configuring a Title ID, the backups will be in a particular folder based on the game
+>
+> | Game      | PKSM    |
+> | --------- | ------- |
+> | Ruby      | 0x00001 |
+> | Sapphire  | 0x00002 |
+> | Emerald   | 0x00003 |
+> | FireRed   | 0x00004 |
+> | LeafGreen | 0x00005 |

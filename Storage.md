@@ -1,6 +1,9 @@
 The Storage section of PKSM allows you to move around your Pokémon from generations 4 through 8 between your loaded save and any banks (storage groups) you've made on your console.
 
-> Most screens in this section come with a bit of help that can be viewed by holding `Select`.
+> A couple notes:
+> - Most screens in this section come with a bit of help that can be viewed by holding `Select`.
+> - Gen 4+: You need to have received your starter before PKSM will let you use this in the save file.
+> - Gen 3: You need to have received the dex before PKSM can safely work with the save file.
 
 <p align="center"><img src="./screenshots/storage.png" /></p>
 
