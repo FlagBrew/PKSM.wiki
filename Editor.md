@@ -116,7 +116,7 @@ When the check completes, a message will pop up on the bottom screen. If nothing
 > **Note**: the legality checking uses PKHeX's checking method. If PKHeX and PKSM's legality analyses differ, report it on the FlagBrew Discord so that we can fix it.
 
 ### GPSS Mobile Integration
-Starting with v9.0.0 it is possible to connect PKSM on your 3DS to PKSM Mobile running on your Android device.
+Starting with v9.0.0 it is possible to connect PKSM on your 3DS to GPSS Mobile running on your Android device.
 
 <p align="center"><img src="./screenshots/editor-gpss-mobile.png" /></p>
 
