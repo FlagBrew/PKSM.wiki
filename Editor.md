@@ -2,7 +2,10 @@ The Editor is a powerful tool: it allows you to not only edit existing Pokemon, 
 
 <p align="center"><img src="./screenshots/editor-boxes.png" /></p>
 
-> Most screens in this section come with a bit of help that can be viewed by holding `Select`.
+> A couple notes:
+> - Most screens in this section come with a bit of help that can be viewed by holding `Select`.
+> - Gen 4+: You need to have received your starter before PKSM will let you use this in the save file.
+> - Gen 3: You need to have received the dex before PKSM can safely work with the save file.
 
 ## Generating a New Pokemon
 To create a new Pokémon, move your cursor over an empty slot of a box and press `A`. PKSM will ask you to choose a species.
@@ -111,6 +114,18 @@ When the check completes, a message will pop up on the bottom screen. If nothing
 - Shininess
 
 > **Note**: the legality checking uses PKHeX's checking method. If PKHeX and PKSM's legality analyses differ, report it on the FlagBrew Discord so that we can fix it.
+
+### GPSS Mobile Integration
+Starting with v9.0.0 it is possible to connect PKSM on your 3DS to PKSM Mobile running on your Android device.
+
+<p align="center"><img src="./screenshots/editor-gpss-mobile.png" /></p>
+
+When you tap the GPSS Mobile icon in the upper right of the Misc screen, a couple things will appear on the screen:
+
+- **QR code**: This is a special QR code that's meant to be scanned with GPSS Mobile. When scanned, GPSS Mobile will attempt to legalize the Pokémon and generate a QR of the result
+- **Scan legal QR**: this button brings up PKSM's QR scanner to scan the legalization result from GPSS Mobile
+- **Legalize Over Network**: Allows sending the loaded Pokémon over your local network (via socket communication) to be legalized on another device.
+
 
 ## Saving your changes
 Once you have finished making your changes, make sure to press the `SAVE` button int the main editor screen.

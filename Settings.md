@@ -10,27 +10,34 @@ This screen is used to set the language of PKSM.
 
 To change the language tap the box next to the language you wish to use.
 
-### Tab 2: PKSM Defaults
-
-On this screen, you are able to configure the default settings for some fields when you generate new Pokemon.
+### Tab 2: Defaults
+This tab lists a variety of default values for PKSM to use for certain operations.
 
 <p align="center"><img src="./screenshots/settings-defaults.png" /></p>
 
-The fields can you set are the following:
-- TID (Trainer ID)
-- SID (Secret ID)
-- OT (Original Trainer)
-- 3DS Region
-- Country
-- Subregion (State, province, or other subdivision of a country)
-- Day (caught/hatched day)
-- Month (caught/hatched month)
-- Year (caught/hatched year)
+`Day`, `Month`, and `Year` make up the date that PKSM will use when injecting Events into a save.
 
 > Tip: Setting any of the date defaults (Day, Month, Year) to 0 will make PKSM use that portion of the system's current date.
 
-### Tab 3: Miscellaneous Settings
+Starting with PKSM v9.0.0, each supported generation gets a "default template" which is used as the starting point when generating Pokémon from scratch. Tapping the `≡` next to a generation will bring up the Editor screen, where you can edit the template. Any Pokémon you generate will share everything with this template except the following:
 
+- Species
+- Form
+- Nickname
+- Ability
+- PID
+
+Additionally, if you have the Misc. setting `Use Save Info` turned on then the following will also be ignored and instead based on your loaded save:
+
+- OT Name
+- OT Gender
+- TID
+- SID
+- Origin game
+- Met location (will be set to the game's Route 1)
+
+
+### Tab 3: Miscellaneous Settings
 On this screen, you're able to change miscellaneous functions.
 
 <p align="center"><img src="./screenshots/settings-misc.png" /></p>
@@ -65,10 +72,12 @@ On this screen, you're able to change miscellaneous functions.
     - Enabling this settings makes PKSM check for application and Mystery Gift database updates each time you open it.
     - This setting is turned **on** by default.
 - Extra Saves:
-    - See the next section for information on this option
+    - See the [Extra Saves](#extra-saves) section below for information on this option
+- Title IDs
+    - See the [Title IDs](#title-ids) section below for information on this option
 
 ## Extra Saves
-Using the menu introduced in PKSM 7.0.0, it is possible to configure PKSM to edit a save from anywhere on the SD card. In order to do this, you must direct PKSM to the save file (not any possible ROM) using the file selector provided.
+Using the menu introduced in PKSM v7.0.0, it is possible to configure PKSM to edit a save from anywhere on the SD card. In order to do this, you must direct PKSM to the save file (not any possible ROM) using the file selector provided.
 
 Upon selecting this option you will be presented with a screen that looks similar to the game selection screen, where you choose which game you want to add/remove an extra save for.
 
@@ -87,3 +96,10 @@ Once you're done adding or removing extra saves, just back out to the Settings s
 To edit your extra save, pick the game on the game selection screen then select the save from the list of files.
 
 > When trying to load the save to edit, if the extra save's game is not the inserted cart or installed to the 3DS's Home Menu, press `Y` to bring up the Absent Games screen.
+
+## Title IDs
+Starting with v9.0.0 you can set custom title IDs for most supported games installed on your 3DS. Tapping the `≡` next to Title IDs will bring up the overlay you see below, allowing you to choose a game to set a custom title ID for.
+
+<p align="center"><img src="./screenshots/settings-title-ids.png" /></p>
+
+Once you select a game, a keyboard will pop up where you can type in the ID you want to set for the game. When you back out of Settings, PKSM will re-check your SD card for titles and saves and your configured title should show up on the game selection screen.

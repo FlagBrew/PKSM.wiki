@@ -21,21 +21,21 @@ While PKSM's normal editor screens allow you to change many things about your Po
 | Checksum                |    2     |                           0x06-0x07 |                           0x06-0x07 |               0x06-0x07 |               0x06-0x07 |              0x06-0x07 |
 | Original Trainer ID     |    0     |                           0x0C-0x0D |                           0x0C-0x0D |               0x0C-0x0D |               0x0C-0x0D |              0x0C-0x0D |
 | Original Trainer SID    |    0     |                           0x0E-0x0F |                           0x0E-0x0F |               0x0E-0x0F |               0x0E-0x0F |              0x0E-0x0F |
-| Experience              |   0/1    |                           0x10-0x13 |                           0x10-0x13 |             0x10-0x13\* |             0x10-0x13\* |            0x10-0x13\* |
+| Experience              |    0     |                           0x10-0x13 |                           0x10-0x13 |               0x10-0x13 |               0x10-0x13 |              0x10-0x13 |
 | Ability                 |    0     |                                0x15 |                                0x15 |                    0x14 |                    0x14 |                   0x14 |
 | markings                |    0     |                                0x16 |                                0x16 |                    0x2A |               0x16-0x17 |              0x16-0x17 |
-| Language                |   0/1    |                              0x17\* |                              0x17\* |                    0xE3 |                    0xE3 |                   0xE3 |
+| Language                |    0     |                                0x17 |                                0x17 |                    0xE3 |                    0xE3 |                   0xE3 |
 | Contest stats           |    0     |                           0x1E-0x23 |                           0x1E-0x23 |               0x24-0x29 |               0x24-0x29 |                        |
 | Ribbons                 |    0     | 0x24-0x27<br>0x3C-0x3F<br>0x60-0x63 | 0x24-0x27<br>0x3C-0x3F<br>0x60-0x63 |  0x30-0x36<br>0x38-0x39 |  0x30-0x36<br>0x38-0x39 |              0x30-0x36 |
 | move current PP         |    0     |                           0x30-0x33 |                           0x30-0x33 |               0x62-0x65 |               0x62-0x65 |              0x62-0x65 |
 | move PP Ups             |    0     |                           0x34-0x37 |                           0x34-0x37 |               0x66-0x69 |               0x66-0x69 |              0x66-0x69 |
 | "is egg" flag           |    0     |                                0x3B |                                0x3B |                    0x77 |                    0x77 |                   0x77 |
-| Fateful encounter flag  |   0/1    |                                0x40 |                                0x40 |                  0x1D\* |                  0x1D\* |                 0x1D\* |
+| Fateful encounter flag  |    0     |                                0x40 |                                0x40 |                    0x1D |                    0x1D |                   0x1D |
 | Shiny leaves (HGSS)     |    0     |                                0x41 |                                     |                         |                         |                        |
 | Egg location (Platinum) |    0     |                           0x44-0x45 |                                     |                         |                         |                        |
 | Met location (Platinum) |    0     |                           0x46-0x47 |                                     |                         |                         |                        |
 | OT gender               |    0     |                                0x84 |                                0x84 |                    0xDD |                    0xDD |                   0xDD |
-| Encounter type (G4)     |   0/1    |                                0x85 |                                0x85 |                  0xDE\* |                         |                        |
+| Encounter type (G4)     |    0     |                                0x85 |                                0x85 |                    0xDE |                         |                        |
 | HGSS Poké Ball          |    0     |                                0x86 |                                0x86 |                         |                         |                        |
 | Status Conditions       |    0     |                                0x88 |                                0x88 |               0xE8-0xEB |               0xE8-0xEB |              0xE8-0xEB |
 | Level                   |    0     |                                0x8C |                                0x8C |                    0xEC |                    0xEC |                   0xEC |
@@ -75,10 +75,8 @@ While PKSM's normal editor screens allow you to change many things about your Po
 | WEIGHT                  |    0     |                                     |                                     |                         |                         |                   0x3B |
 | CP                      |    1     |                                     |                                     |                         |                         |              0xFE-0xFF |
 
-\* - fields marked with an asterisk require the higher number from Lock Lv.
 
-
-You may have noticed that Generation 8 (SWSH) is not mentioned in the table above. This is because the Gen 8 hex editor is still a work in progress. All bytes are locked and labeled `Report this to FlagBrew`.
+You may have noticed that Generations 3 (RSEFRLG) and 8 (SWSH) are not mentioned in the table above. This is because those hex editors are still a work in progress. All their bytes are locked and labeled `Report this to FlagBrew`.
 
 
 ## Advanced Hex Editor

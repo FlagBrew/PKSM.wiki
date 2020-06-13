@@ -1,6 +1,9 @@
 The Storage section of PKSM allows you to move around your Pokémon from generations 4 through 8 between your loaded save and any banks (storage groups) you've made on your console.
 
-> Most screens in this section come with a bit of help that can be viewed by holding `Select`.
+> A couple notes:
+> - Most screens in this section come with a bit of help that can be viewed by holding `Select`.
+> - Gen 4+: You need to have received your starter before PKSM will let you use this in the save file.
+> - Gen 3: You need to have received the dex before PKSM can safely work with the save file.
 
 <p align="center"><img src="./screenshots/storage.png" /></p>
 
@@ -71,11 +74,8 @@ The cursor in Storage functions has multiple modes, which are colored and behave
 - **Blue**: swaps the currently held Pokémon with the one in the slot underneath (if one of the two is empty this behaves like the red cursor)
 - **Green**: behaves similarly to the "group move" cursor in-game--first press of `A` starts the selection box, the second ends the box and picks up all Pokémon within the selection, and the third places the held group or swaps it with the matching group in the box under the cursor.
 
-### About Group Mode
-Group Mode (green cursor) mostly works the same as the others, but there are a couple of behaviors that are different;
-
-- **Clone**: Highlight the group as normal but press the "Clone" button *before* picking up the group.
-- **Release**: This is broken in v8.0.3--it will release whatever is in the single box slot under the cursor (beneath the group if one is being held) rather than the contents of the currently selected group.
+> ### About Group Mode Cloning
+> To clone a group, highlight the group as normal but press the "Clone" button *before* picking up the group.
 
 
 ## Limits on Moving Pokémon
