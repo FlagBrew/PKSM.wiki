@@ -4,8 +4,7 @@ The Editor is a powerful tool: it allows you to not only edit existing Pokemon, 
 
 > A couple notes:
 > - Most screens in this section come with a bit of help that can be viewed by holding `Select`.
-> - Gen 4+: You need to have received your starter before PKSM will let you use this in the save file.
-> - Gen 3: You need to have received the dex before PKSM can safely work with the save file.
+> - You need to have received your starter before PKSM will let you use this in the save file.
 
 ## Generating a New Pokemon
 To create a new Pokémon, move your cursor over an empty slot of a box and press `A`. PKSM will ask you to choose a species.
