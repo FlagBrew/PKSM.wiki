@@ -27,7 +27,7 @@ LGPE saves can be accessed by bridging PKSM on 3DS to Checkpoint on Switch. SWSH
 No, and they will **never** be supported. This is due to programming restrictions, not lack of effort.
 
 ## Can I use PKSM on my TWiLight Menu saves?
-Yes, see the [extra saves](./Settings.md#extra-saves) section of Settings for how to set it up.
+Yes, see the [extra saves](./Settings#extra-saves) section of Settings for how to set it up.
 
 ## Will you add support for the Virtual Console games?
 As of v9.0.0 PKSM supports GBA VC injects.
