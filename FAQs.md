@@ -1,5 +1,5 @@
 ## What games are supported?
-As of 9.0.0 the following games are supported
+As of v9.2.0 the following games are supported
 - Gen 3
     - Pokémon Ruby, Sapphire
     - Pokémon FireRed, LeafGreen
@@ -19,15 +19,32 @@ As of 9.0.0 the following games are supported
     - Pokémon Ultra Sun, Ultra Moon
     - Pokémon Let's Go Pikachu, Let's Go Eevee
 - Gen 8
-    - Pokémon Sword, Shield
+    - Pokémon Sword, Shield (v1.2 only)
+
+Gen 3 games work either through emulators (via [Extra Saves](./Settings#extra-saves)) or through [VC injects](./GBA-Injection) (via [custom Title IDs](./Settings#title-ids)).
 
 LGPE saves can be accessed by bridging PKSM on 3DS to Checkpoint on Switch. SWSH saves can be accessed through the same bridging function, but the latest version of Checkpoint (v3.7.4 as of writing) needs an update to be able to send the saves.
+
+## Why does PKSM require CFW? Can't you make a version that works on *hax?
+PKSM has a requirement of custom firmware (CFW) for a few reasons:
+- On *hax, you can only access the save archive of the game you inject into, which makes extended-memory games screwy on o3DSes. It also makes the whole pretty title screen impossible to use.
+- The 3dsx has to be smaller than the `.code` of the game you're running the Homebrew Launcher for, which is a tall order for a ~10MB application like PKSM
+- We have no desire to maintain separate codebases for CFW and non-CFW versions of PKSM.
 
 ## Are flash carts supported?
 No, and they will **never** be supported. This is due to programming restrictions, not lack of effort.
 
 ## Can I use PKSM on my TWiLight Menu saves?
 Yes, see the [extra saves](./Settings#extra-saves) section of Settings for how to set it up.
+
+## I'm attempting to use a save that was used in an emulator at some point, and it won't load. What do I do?
+There is likely an extra 122 bytes at the end of your file. You can check this by right clicking it on a computer, and checking the size (it should be `524,288 bytes`). Back the file up, then delete the last 122 bytes using [a hex editor](https://mh-nexus.de/en/hxd/).
+
+## Does PKSM work with romhacks?
+PKSM is only designed to work with the official, unmodified games. If the romhack does not alter the standard save format then PKSM *might* work with saves from it. We will not be adding support for any romhacks.
+
+## Can I transfer mons from PKSM directly to Bank or Home?
+No. This would require direct interaction with Nintendo's servers, which would doubtlessly end in a Cease & Desist against PKSM (and possibly all of FlagBrew's other projects), which would then lead to the death of PKSM.
 
 ## Will you add support for the Virtual Console games?
 As of v9.0.0 PKSM supports GBA VC injects.
@@ -45,14 +62,25 @@ If your 3DS lacks an active internet connection, use another resource (like [Ser
 
 ## Why doesn't scanning this QR work?
 It depends on the type of QR you're trying to scan:
-- **GPSS**: QRs from the [GPSS](https://flagbrew.org/gpss) (or the gpss-logs channel of FlagBrew's Discord server) have to be scanned in the GPSS section of PKSM. This can be accessed by opening `Storage`, then selecting the wifi button on the bottom screen, then pressing `X`.
+- **GPSS**: QRs from the [GPSS](https://flagbrew.org/gpss) (or the `#gpss-logs` channel of FlagBrew's Discord server) have to be scanned in the GPSS section of PKSM. This can be accessed by opening `Storage`, then selecting the wifi button on the bottom screen, then pressing `X`.
 - **PKX/PB7**: Usually coming from PKHeX, these QR codes *must* be of the same generation as the currently loaded save. This scanner is accessed by opening `Editor`, then pressing `L + R`. *Please note*: PK7 files are very finicky due to their size, and as such may need multiple tries.
 - **Wonder Card**: These are scanned by opening `Events`, then pressing `L + R`.
+
+## Why doesn't ServePKX work? How can I send pokemon to PKSM from my PC now?
+ServePKX has been deprecated as of PKSM v6. There are three ways you can send pokemon to PKSM from PC now.
+1. (*Recommended*) Upload the pokemon to the GPSS using either through our Discord bot's `.gpsspost` command (should only be used in `#bot-channel`), or through architdate's [Auto Legality Plugin](https://github.com/architdate/PKHeX-Plugins) for PKHeX.
+2. Create a QR code from the pkx file using PKHeX. Then, scan the QR code by opening `Editor` and pressing `L + R`.
+3. Place the pkx files you want to add at `/3ds/PKSM/inject/` and run the universal `injector.c` script.
 
 ## An event is missing from the database. Can you add it?
 First off, PKSM's Event section does not currently support Generation 3, LGPE, or SWSH.
 
 If you're asking about another event, it is most likely already in the [collection](https://github.com/projectpokemon/EventsGallery) that is the source of our database. If you find the event there but not in PKSM, please [report it](https://github.com/FlagBrew/PKSM/issues) so we can update our bundling script.
+
+## How do I use Generation 3 wondercards?
+Generation 3 events do not exist as wondercards, outside of the unsupported (fake) WC3 format. There are two different methods for accessing Generation 3 events, depending on what they require.
+1. For any events that directly give you a pokemon, you will want to use the universal `injector.c` script by putting the `.pk3` file, found from [EventsGallery](https://github.com/ProjectPokemon/EventsGallery), at `/3ds/PKSM/inject/` and then running the script.
+2. For events that give you an item so you can get a pokemon (ex the Old Sea Map), you'll want to use the beta scripts pinned in the `#pksm-scripts-general` channel of [our Discord server](https://discord.gg/bGKEyfY). This can be done by putting the script at `/3ds/PKSM/scripts/universal/`, then running it in PKSM.
 
 ## All the sprites in PKSM have been changed. What went wrong?
 Nothing has gone wrong. I repeat -- **THIS IS *NOT* A BUG!** This is entirely expected under the right circumstances, and given the right amount of time this will go away on its own. If you're impatient, the cause is really simple and you can change *something* to return things to normal.

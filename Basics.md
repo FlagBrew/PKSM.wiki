@@ -92,7 +92,7 @@ To do this, simply press the `Y` button when selecting a game to bring up the ab
 
 This works the same way as the normal saves screen.
 
-> If the save you want doesn't show up in the list, you can point PKSM to it by configuring [extra saves](./Settings.md#extra-saves)
+> If the save you want doesn't show up in the list, you can point PKSM to it by configuring [extra saves](./Settings#extra-saves)
 
 #### Virtual Console Games
 Starting with PKSM v9.0.0 you can configure custom title IDs representing Generation 3 Virtual Console Pokémon games installed on your 3DS. If you press `R` while on the game select screen the displayed games will change from 3DS Games to VC Games, allowing you to select a configured Generation 3 game and load its save for editing.

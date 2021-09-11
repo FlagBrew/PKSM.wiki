@@ -29,7 +29,7 @@ Most of the buttons on the right side of the bottom screen should be easy to und
 
 The orange button above "View" is the "Swap Boxes" button, that exchanges the entire contents of the current bank box with the current save box.
 
-The last of the not-so-obvious buttons on the bottom screen is the wireless one in the bottom left. This button brings you to a screen that looks similar to the current one: the [GPSS](./GPSS.md).
+The last of the not-so-obvious buttons on the bottom screen is the wireless one in the bottom left. This button brings you to a screen that looks similar to the current one: the [GPSS](./GPSS).
 
 One other less visible function is a management staple: box naming. All you need to do is press `A` while hovering the cursor over the box name bar and a keyboard will pop up letting you input a new name of 1 to 20 characters in length.
 

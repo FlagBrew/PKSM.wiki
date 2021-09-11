@@ -61,7 +61,7 @@ There are also 6 additional buttons on the screen. Some of them will take you to
 While the buttons in the bottom-right are pretty easy to understand, the ones in the upper-right might not be:
 
 - **Set OT Info**: The *orange button* with a person and an arrow is a shortcut way to set the Pokémon's OT info (name, TID, SID, and gender) to match the save you have loaded.
-- **Hex Editor**: Tapping the button that looks like a *block of purple numbers* will take you to the hex editor, an advanced (and less user-friendly) view of the Pokémon, where you can edit anything about it. There's enough going on here that there's a separate page specifically about the [hex editor](./Hex-Editor.md) that explains things in better detail (hopefully).
+- **Hex Editor**: Tapping the button that looks like a *block of purple numbers* will take you to the hex editor, an advanced (and less user-friendly) view of the Pokémon, where you can edit anything about it. There's enough going on here that there's a separate page specifically about the [hex editor](./Hex-Editor) that explains things in better detail (hopefully).
 
 ## Stats
 Pressing the `Stats` button only changes the bottom screen. It shows essentially the same as the stat summary as the top screen, but you can interact with the IVs and EVs columns to change the values.
