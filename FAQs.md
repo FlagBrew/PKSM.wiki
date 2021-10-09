@@ -20,6 +20,7 @@ As of v9.2.0 the following games are supported
     - Pokémon Let's Go Pikachu, Let's Go Eevee
 - Gen 8
     - Pokémon Sword, Shield (v1.2 only)
+        - supported DLC: Isle of Armor
 
 Gen 3 games work either through emulators (via [Extra Saves](./Settings#extra-saves)) or through [VC injects](./GBA-Injection) (via [custom Title IDs](./Settings#title-ids)).
 
