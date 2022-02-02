@@ -10,5 +10,6 @@
 - [Settings](./Settings)
 ### Other
 - [FAQs](./FAQs)
+- [GBA Injection](./GBA-Injection)
 - [Changelog](./Changelog)
 - [Contacts](./Contacts)
