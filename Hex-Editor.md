@@ -76,11 +76,6 @@ While PKSM's normal editor screens allow you to change many things about your Po
 | Hyper Training              |    0     |           |                                     |                                     |                         |                    0xDE |
 | Dirt Type                   |    1     |           |                                     |                                     |                         |                    0xED |
 | Dirt Location               |    1     |           |                                     |                                     |                         |                    0xEE |
-| HEIGHT                      |    0     |           |                                     |                                     |                         |                         |
-| WEIGHT                      |    0     |           |                                     |                                     |                         |                         |
-| Awakened Stats              |    0     |           |                                     |                                     |                         |                         |
-| HEIGHT_ABSOLUTE             |    1     |           |                                     |                                     |                         |                         |
-| CP                          |    1     |           |                                     |                                     |                         |                         |
 </details>
 
 <details>
