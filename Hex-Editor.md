@@ -18,6 +18,7 @@ While PKSM's normal editor screens allow you to change many things about your Po
 
 <details>
 <summary>Generations 3 though 7 (RS through USUM)</summary>
+
 | Value                       | Lock Lv. |     Gen 3 |                               Gen 4 |                               Gen 5 |                   Gen 6 |                   Gen 7 |
 | --------------------------- | :------: | --------: | ----------------------------------: | ----------------------------------: | ----------------------: | ----------------------: |
 | PID                         |    0     | 0x00-0x03 |                           0x00-0x03 |                           0x00-0x03 |               0x18-0x1B |               0x18-0x1B |
