@@ -2,12 +2,11 @@ The Storage section of PKSM allows you to move around your Pokémon from generat
 
 > A couple notes:
 > - Most screens in this section come with a bit of help that can be viewed by holding `Select`.
-> - Gen 4+: You need to have received your starter before PKSM will let you use this in the save file.
-> - Gen 3: You need to have received the dex before PKSM can safely work with the save file.
+> - You need to have received your starter before PKSM will let you use this in the save file.
 
 <p align="center"><img src="./screenshots/storage.png" /></p>
 
-The top screen displays the contents of your currently loaded bank (storage) and a brief summary of the Pokémon under the cursor. The bottom screen shows the contents of your save's PC and a set of buttons for interacting with the focused Pokémon.
+The top screen displays the contents of your currently loaded bank (storage) and a brief summary of the Pokémon under the cursor. The bottom screen shows the contents of your save's PC and a set of buttons for interacting with the focused Pokémon or box.
 
 > #### Generation marks
 > The marks shown in the brief summary on the top screen represent the generation that the Pokémon was last in:
@@ -16,12 +15,13 @@ The top screen displays the contents of your currently loaded bank (storage) and
 > - `V` for Generation 5 (B/W/B2/W2)
 > - a *pentagon* for Generation 6 (X/Y/OR/AS)
 > - a *clover/cross* for Generation 7 (S/M/US/UM)
+> - a *GameBoy icon* for Generations 1 (R/G/B/Y) and 2 (G/S/C)
 > - ? for LGPE
 > - nothing for Generation 8 (SW/SH)
 
 Most of the buttons on the right side of the bottom screen should be easy to understand.
 
-- **View**: show more detailed info about the Pokémon under the cursor on the top screen
+- **View**: show more detailed info on the top screen about the Pokémon under the cursor
 - **Clear**: deletes every Pokémon in the box the cursor is over
 - **Release**: deletes (releases) the selected Pokémon
 - **Dump**: Writes the selected Pokémon to a `.pkx` file on your SD at `sdmc:/3ds/PKSM/dumps`
@@ -68,11 +68,11 @@ The `Storage Group` option opens a new screen where you can manage your banks.
 
 
 ## Cursor Mode
-The cursor in Storage functions has multiple modes, which are colored and behave like the cursor in the "Move Pokémon" or "Organize Boxes" modes in-game. Pressing `Y` will change the cursor mode and color, cycling from red to blue to green and back to red. Each mode slightly changes what pressing `A` does:
+The cursor used to navigate Storage has multiple modes, which are colored and behave like the cursor in the "Move Pokémon" or "Organize Boxes" modes in-game. Pressing `Y` will change the cursor mode and color, cycling from red to blue to green and back to red. Each mode slightly changes what pressing `A` does:
 
 - **Red**: picks up the Pokémon under the cursor or places the held Pokémon in an empty slot
 - **Blue**: swaps the currently held Pokémon with the one in the slot underneath (if one of the two is empty this behaves like the red cursor)
-- **Green**: behaves similarly to the "group move" cursor in-game--first press of `A` starts the selection box, the second ends the box and picks up all Pokémon within the selection, and the third places the held group or swaps it with the matching group in the box under the cursor.
+- **Green**: behaves similarly to the "group move" cursor in-game--first press of `A` starts the selection box, the second press ends the box and picks up all Pokémon within the selection, and the third press places the held group or swaps it with the matching group in the box under the cursor.
 
 > ### About Group Mode Cloning
 > To clone a group, highlight the group as normal but press the "Clone" button *before* picking up the group.

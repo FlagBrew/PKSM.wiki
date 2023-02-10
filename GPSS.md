@@ -46,6 +46,19 @@ Downloading works only slightly differently. When you confirm that you want to d
 ## Alternative Ways of Accessing the GPSS
 Aside from PKSM, there are 3 other primary ways of interacting with the GPSS: our **Discord server**, our **website**, and **PKHeX's Auto-Legality Plugin**. Each option has its own pros and cons in the form of features it does not share with the other methods.
 
+### Feature Comparison
+Each method of accessing the GPSS has its pros and cons in the form of features it is or is not capable of performing.
+
+| Feature           | PKSM | Discord | Website | PKHeX Plugin |
+| ----------------- | ---- | ------- | ------- | ------------ |
+| Upload (Single)   | yes  | yes     | no      | yes          |
+| Download (Single) | yes  | yes     | yes     | yes          |
+| Browse (Single)   | yes  | yes     | yes     | no           |
+| Upload (Group)    | yes  | no      | no      | ?            |
+| Download (Group)  | yes  | no      | yes     | ?            |
+| Browse (Group)    | yes  | no      | yes     | no           |
+
+
 ### Discord
 The [FlagBrew Discord server](https://discord.gg/bGKEyfY) has a channel dedicated to the GPSS - `#gpss-logs`. Every time someone uploads something to the GPSS, a bot creates a post containing its details. The channel is a way to see practically everything ever uploaded to the GPSS.
 

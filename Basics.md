@@ -50,7 +50,7 @@ When you boot PKSM you will be greeted by a loading screen, where you will see t
 The bouncing icon will eventually be replaced by a series of screens telling you that PKSM is doing the following:
 
 + **Checking for update**: checking if there is a newer version of PKSM available
-+ **Backing up extdata**: If newer version is found, PKSM backs up your current ExtData (where PKSM saves your settings and storage) as a precaution, in case you need to restore them
++ **Backing up extdata**: If a newer version is found, PKSM backs up your current ExtData (where PKSM saves your settings and storage) as a precaution, in case you need to restore them
 + **Checking for updated gift database**: check if there has been any changes to the Mystery Gift collection PKSM draws from
 + **Loading storage**: loading active storage group (bank)
 + **Scanning SD card**: Scanning for save files to list (game cart, digital titles, Checkpoint backups, configured extra saves)

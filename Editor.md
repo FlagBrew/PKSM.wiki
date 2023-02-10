@@ -127,6 +127,6 @@ When you tap the GPSS Mobile icon in the upper right of the Misc screen, a coupl
 
 
 ## Saving your changes
-Once you have finished making your changes, make sure to press the `SAVE` button int the main editor screen.
+Once you have finished making your changes, make sure to press the `SAVE` button in the main editor screen.
 
 If you attempt to exit without saving, the editor will prompt you if you wish to exit without saving your changes. Pressing `A` will discard your changes. Pressing `B` will return you to the editor screen where you'll be able to press the `SAVE` button again to save your changes.
