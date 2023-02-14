@@ -64,7 +64,7 @@ No. This would require direct interaction with Nintendo's servers, which would d
 As of v10.0.0 PKSM supports all VC injects.
 
 ## How can I check and legalize my pokemon?
-The info outlined in this entry is the majority of legality help we will provide here. Please do your own research using resources like [Serebii](https://serebii.net/), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page), or the [ProjectPokemon forums](https://projectpokemon.org/) or Discord instead.
+The info outlined in this entry is the majority of legality help we will provide here. Please do your own research using resources like [Serebii](https://serebii.net/), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page), or the [ProjectPokemon forums](https://projectpokemon.org/) or [Discord server](https://discord.gg/66PzPgD) instead.
 
 > Please note: All of these functions require an internet connection of some kind.
 
