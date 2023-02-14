@@ -1,12 +1,5 @@
 ## What games are supported?
-As of v10.0.0 the following games are supported
-- Gen 1
-  - Pokémon Red, Green
-  - Pokémon Blue
-  - Pokémon Yellow
-- Gen 2
-  - Pokémon Gold, Silver
-  - Pokémon Crystal
+As of v9.2.0 the following games are supported
 - Gen 3
     - Pokémon Ruby, Sapphire
     - Pokémon FireRed, LeafGreen
@@ -55,7 +48,11 @@ PKSM is only designed to work with the official, unmodified games. If the romhac
 No. This would require direct interaction with Nintendo's servers, which would doubtlessly end in a Cease & Desist against PKSM (and possibly all of FlagBrew's other projects), which would then lead to the death of PKSM.
 
 ## Will you add support for the Virtual Console games?
-As of v10.0.0 PKSM supports all VC injects.
+As of v9.0.0 PKSM supports GBA VC injects.
+
+There are currently no plans to support the Generation 1 and 2 Virtual Console games, but PKSM is an open-source project and you are more than welcome to work on their implementation yourself and submit a pull request.
+
+> To give a little more detail on why there are no plans to add this, it has to due with the backwards compatibility, the data structure for Pokemon (such as the stats) had a major overhaul going from Generation 2 to 3 (hence why you could never officially trade between these games). It would involve writing a heavy amount of code that our main developer just doesn't have time for as of 2020.
 
 ## My Pokémon isn't legal. What do I do?
 With an active internet connection you can use PKSM's legality checker to see what's wrong. Go to the **Edit Pokémon** screen, then go to the **Misc** screen. Click on the *wireless icon*. Congrats, you've accessed the legality checker.
