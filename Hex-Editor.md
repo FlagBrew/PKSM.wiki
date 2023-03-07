@@ -188,7 +188,7 @@ Bytes that are **locked** (greyed out) are like that for a reason: it is usually
 It is possible to unlock them (see screenshots below), but you will **not** be told *how* to unlock them. If you really want to know how, we insist you figure it out yourself and direct you to read through PKSM's code.
 
 <p align="center">
-<img src="./screenshots/hex-locked.png" /><br />
-<img src="./screenshots/hex-unlocked-part.png" /><br />
-<img src="./screenshots/hex-unlocked-full.png" />
+<img width="33%" src="./screenshots/hex-locked.png" />
+<img width="33%" src="./screenshots/hex-unlocked-part.png" />
+<img width="33%" src="./screenshots/hex-unlocked-full.png" />
 </p>

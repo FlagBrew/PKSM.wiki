@@ -1,4 +1,4 @@
-The Storage section of PKSM allows you to move around your Pokémon from generations 4 through 8 between your loaded save and any banks (storage groups) you've made on your console.
+The Storage section of PKSM allows you to move around your Pokémon from generations 1 through 8 between your loaded save and any banks (storage groups) you've made on your console.
 
 > A couple notes:
 > - Most screens in this section come with a bit of help that can be viewed by holding `Select`.
@@ -45,7 +45,7 @@ Pressing `Start` brings up a sub-menu with a few extra options:
 ### Filter
 The `Filter` button brings up a new screen with a few options for filtering your collection.
 
-<p align="center"><img src="./screenshots/filter.png" /></p>
+<p align="center"><img src="./screenshots/storage-filter.png" /></p>
 
 The way they work is pretty simple:
 
@@ -59,7 +59,7 @@ For the `Species` filter, the left option controls the species and the right opt
 ### Storage Group
 The `Storage Group` option opens a new screen where you can manage your banks.
 
-<p align="center"><img src="./screenshots/manage-bank.png" /></p>
+<p align="center"><img src="./screenshots/storage-manage-bank.png" /></p>
 
 - **Create new storage group**: Scroll down to `New Bank #` and press `A`. The new bank will still be named `New Bank #` and only be 1 box, but those can be changed.
 - **Delete storage group**: Scroll to the bank you want to delete and press `Start`. A confirmation prompt will pop up asking if you're sure you want to delete the bank.

@@ -60,7 +60,7 @@ The bouncing icon will eventually be replaced by a series of screens telling you
 ### Game Selection
 After PKSM has finished its loading sequence, you will end up on the following game selection screen. Yours may look different based on what games you have on your console.
 
-<p align="center"><img src="./screenshots/game-select.png" /></p>
+<p align="center"><img src="./screenshots/basics-installed-3ds.png" /></p>
 
 |      Control       | Function                      |
 | :----------------: | ----------------------------- |
@@ -88,7 +88,11 @@ It is also possible to load save files for games you currently do not have insta
 
 To do this, simply press the `Y` button when selecting a game to bring up the absent game save menu.
 
-<p align="center"><img src="./screenshots/game-select-absent.png" /></p>
+<p align="center">
+<img width="33%" src="./screenshots/basics-absent-vc.png" />
+<img width="33%" src="./screenshots/basics-absent-ds3ds.png" />
+<img width="33%" src="./screenshots/basics-absent-switch.png" />
+</p>
 
 This works the same way as the normal saves screen.
 
@@ -97,7 +101,7 @@ This works the same way as the normal saves screen.
 #### Virtual Console Games
 As of v10.0.0 PKSM supports Virtual Console (VC) versions of all games from Generations 1 through 3.  Official VC copies of Generation 1 and Generation 2 games should be automatically recognized, but all others need to be configured through PKSM's [Title ID settings](./Settings#title-ids) first.
 
-<p align="center"><img src="./screenshots/game-select-vc.png" /></p>
+<p align="center"><img src="./screenshots/basics-installed-vc.png" /></p>
 
 If you press `R` while on the normal game select screen then the displayed games will change from 3DS Games to VC Games. Pressing `L` will switch the game select screen back to 3DS Games.
 
@@ -137,13 +141,13 @@ cat path/to/savefile | nc <console ip address> 34567
 **Note**: in case PKSM loses connection with your client when sending the save back, the modified save file will be saved in `sdmc:/3ds/PKSM/backups/bridge` in case you still want to restore it manually.
 
 > ### Sword and Shield Limitations
-> PKSM works with Sword and Shield (SWSH) saves, but only on saves from version 1.2.0 of SWSH (*Isle of Armor* DLC).
+> PKSM works with Sword and Shield (SWSH) saves, but only on saves from version 1.3 of SWSH (*Crown Tundra* DLC).  If you are still on an older version of SWSH and want to edit your save, you either need to update your game or you have to transfer your save to a PC and edit it with [PKHeX](https://projectpokemon.org/home/files/file/1-pkhex/).
 
 
 ### The Main Menu
 Once you select a save file, it will be backed up based on your configurations and then you will be brought to the main menu.
 
-<p align="center"><img src="./screenshots/main-menu.png" /></p>
+<p align="center"><img src="./screenshots/basics-main-menu.png" /></p>
 
 Navigating the main menu of PKSM is very simple. All you have to do is tap one of the buttons on the touch screen to choose what you wish to do.
 

@@ -26,8 +26,8 @@ As of v10.0.0 the following games are supported
     - Pokémon Ultra Sun, Ultra Moon
     - Pokémon Let's Go Pikachu, Let's Go Eevee
 - Gen 8
-    - Pokémon Sword, Shield (v1.2 only)
-        - supported DLC: Isle of Armor
+    - Pokémon Sword, Shield (v1.3 only)
+        - supported DLCs: Isle of Armor, Crown Tundra
 
 Gen 3 games work either through emulators (via [Extra Saves](./Settings#extra-saves)) or through [VC injects](./GBA-Injection) (via [custom Title IDs](./Settings#title-ids)).
 
@@ -61,7 +61,7 @@ PKSM is only designed to work with the official, unmodified games. If the romhac
 No. This would require direct interaction with Nintendo's servers, which would doubtlessly end in a Cease & Desist against PKSM (and possibly all of FlagBrew's other projects), which would then lead to the death of PKSM.
 
 ## Will you add support for the Virtual Console games?
-As of v10.0.0 PKSM supports all VC injects.
+As of v10.0.0 PKSM supports all official VC Generation 1 and 2 titles as well as [VC injects](./GBA-Injection) of the Generation 3 games.
 
 ## How can I check and legalize my pokemon?
 The info outlined in this entry is the majority of legality help we will provide here. Please do your own research using resources like [Serebii](https://serebii.net/), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page), or the [ProjectPokemon forums](https://projectpokemon.org/) or [Discord server](https://discord.gg/66PzPgD) instead.
