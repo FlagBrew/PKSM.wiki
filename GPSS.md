@@ -49,15 +49,15 @@ Aside from PKSM, there are 3 other primary ways of interacting with the GPSS: ou
 ### Feature Comparison
 Each method of accessing the GPSS has its pros and cons in the form of features it is or is not capable of performing.
 
-| Feature           | PKSM | Discord | Website | Android App | PKHeX Plugin |
-| ----------------- | ---- | ------- | ------- | ----------- | ------------ |
-| Upload (Single)   | yes  | yes     | no      | ?           | yes          |
-| Download (Single) | yes  | yes     | yes     | ?           | yes          |
-| Browse (Single)   | yes  | yes     | yes     | ?           | no           |
-| Upload (Group)    | yes  | no      | no      | ?           | ?            |
-| Download (Group)  | yes  | no      | yes     | ?           | ?            |
-| Browse (Group)    | yes  | no      | yes     | ?           | no           |
-| Filters           | no   | no      | yes     | ?           | ?            |
+| Feature           | PKSM | Discord | Website | PKHeX Plugin |
+| ----------------- | ---- | ------- | ------- | ------------ |
+| Upload (Single)   | yes  | yes     | no      | yes          |
+| Download (Single) | yes  | yes     | yes     | yes          |
+| Browse (Single)   | yes  | yes     | yes     | no           |
+| Upload (Group)    | yes  | no      | no      | ?            |
+| Download (Group)  | yes  | no      | yes     | ?            |
+| Browse (Group)    | yes  | no      | yes     | no           |
+| Filters           | no   | no      | yes     | ?            |
 
 
 ### Discord
