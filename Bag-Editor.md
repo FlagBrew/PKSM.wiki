@@ -20,7 +20,7 @@ Pressing `B` will back you out of the item selection screen and not change the i
 
 Pressing on the categories buttons on the screen will switch to the desired category, and pressing on the item button will switch you to that item.
 
-Tapping on the plus button will increase the item amount and tapping on the minus button will decrease it.
+Tapping on the plus button will increase the item amount and tapping on the minus button will decrease it. Tapping on the number will bring up a numeric input allowing you to quickly set the item's count to a specific value.
 
 Tapping on an item and then tapping the same item again, will bring up the item selection screen, where you will have to navigate using the d-pad and the `A` button to select the item you wish to set for that slot.
 
