@@ -21,6 +21,8 @@ This tab lists a variety of default values for PKSM to use for certain operation
 
 Starting with PKSM v9.0.0, each supported generation gets a "default template" which is used as the starting point when generating Pokémon from scratch. Tapping the `≡` next to a generation will bring up the Editor screen, where you can edit the template. Any Pokémon you generate will share everything with this template except the following:
 
+> **Warning**: Editing the template for a generation that does not match the loaded save is not recommended as it may allow otherwise impossible values to be selected.
+
 - Species
 - Form
 - Nickname
@@ -77,15 +79,19 @@ On this screen, you're able to change miscellaneous functions.
     - See the [Title IDs](#title-ids) section below for information on this option
 
 ## Extra Saves
-Using the menu introduced in PKSM v7.0.0, it is possible to configure PKSM to edit a save from anywhere on the SD card. In order to do this, you must direct PKSM to the save file (not any possible ROM) using the file selector provided.
+Using the menu introduced in PKSM v7.0.0, it is possible to configure PKSM to edit a save from anywhere on the SD card. In order to do this, you must direct PKSM to the save file (not the ROM) using the file selector provided.
 
 Upon selecting this option you will be presented with a screen that looks similar to the game selection screen, where you choose which game you want to add/remove an extra save for.
 
-<p align="center"><img src="./screenshots/extra-saves-groups.png" /></p>
+<p align="center">
+<img width="33%" src="./screenshots/settings-extra-saves-vc.png" />
+<img width="33%" src="./screenshots/settings-extra-saves-ds3ds.png" />
+<img width="33%" src="./screenshots/settings-extra-saves-switch.png" />
+</p>
 
 Once you have chosen a game you will see a screen similar to below
 
-<p align="center"><img src="./screenshots/extra-saves-game.png" /></p>
+<p align="center"><img src="./screenshots/settings-extra-saves-game.png" /></p>
 
 To configure a new extra save for PKSM to list, press `A`. This will bring up a list of the contents of your SD card. Just navigate to the save file and select it.
 

@@ -54,7 +54,11 @@ The bottom screen is where you'll actually be making all your edits. From this f
 - **Nickname** - tap the `≡` to bring up the keyboard to type in a new value
 - **Friendship level** - tap the plus to increase, minus to decrease, or the number to set it directly
 
-<p align="center"><img width="33%" src="./screenshots/editor-ball.png" /> <img width="33%" src="./screenshots/editor-nature.png" /> <img width="33%" src="./screenshots/editor-item.png" /></p>
+<p align="center">
+<img width="33%" src="./screenshots/editor-ball.png" />
+<img width="33%" src="./screenshots/editor-nature.png" />
+<img width="33%" src="./screenshots/editor-item.png" />
+</p>
 
 There are also 6 additional buttons on the screen. Some of them will take you to another screen in the editor, which are explained in more detail in their own sections below. To return to this screen after entering a different part of the editor, press `B`.
 
@@ -77,7 +81,11 @@ Below the stats is a Hidden Power type editor. Tapping the `≡` will bring up t
 ## Moves
 Pressing the `Moves` button changes the bottom screen to show two sets of move lists--one for the Pokémon's current moves (top) and one for the Pokémon's set of relearnable moves (bottom). Pressing `A` brings up the move selection menu on the top screen, as seen in this screenshot.
 
-<p align="center"><img src="./screenshots/editor-moves.png" /></p>
+<p align="center">
+<img width="33%" src="./screenshots/editor-moves-pre6.png" />
+<img width="33%" src="./screenshots/editor-moves-relearn.png" />
+<img width="33%" src="./screenshots/editor-moves-overlay.png" />
+</p>
 
 > For generations below 6, you cannot interact with the Relearn Moves list because it didn't exist for those games.
 
@@ -86,7 +94,10 @@ Pressing the `Misc` button changes the bottom screen to look list various bits o
 
 At first the info will be related to the OT (original trainer - the player who originally caught or hatched the Pokémon) but by pressing the `CT/Egg Data` button you can change it to info relating to the current trainer (CT) and egg info. Pressing `OT/Met Data` will return to the OT info.
 
-<p align="center"><img width="45%" src="./screenshots/misc-met.png" /> <img width="45%" src="./screenshots/misc-egg.png" /></p>
+<p align="center">
+<img width="45%" src="./screenshots/editor-misc-met.png" />
+<img width="45%" src="./screenshots/editor-misc-egg.png" />
+</p>
 
 The bottom screen allows you to change the following:
 - **Met Level** - tap the plus to increase, minus to decrease, or the number to set it directly
@@ -127,6 +138,6 @@ When you tap the GPSS Mobile icon in the upper right of the Misc screen, a coupl
 
 
 ## Saving your changes
-Once you have finished making your changes, make sure to press the `SAVE` button int the main editor screen.
+Once you have finished making your changes, make sure to press the `SAVE` button in the main editor screen.
 
 If you attempt to exit without saving, the editor will prompt you if you wish to exit without saving your changes. Pressing `A` will discard your changes. Pressing `B` will return you to the editor screen where you'll be able to press the `SAVE` button again to save your changes.

@@ -19,12 +19,18 @@ As of v9.2.0 the following games are supported
     - Pokémon Ultra Sun, Ultra Moon
     - Pokémon Let's Go Pikachu, Let's Go Eevee
 - Gen 8
-    - Pokémon Sword, Shield (v1.2 only)
-        - supported DLC: Isle of Armor
+    - Pokémon Sword, Shield (v1.3 only)
+        - supported DLCs: Isle of Armor, Crown Tundra
 
 Gen 3 games work either through emulators (via [Extra Saves](./Settings#extra-saves)) or through [VC injects](./GBA-Injection) (via [custom Title IDs](./Settings#title-ids)).
 
-LGPE saves can be accessed by bridging PKSM on 3DS to Checkpoint on Switch. SWSH saves can be accessed through the same bridging function, but the latest version of Checkpoint (v3.7.4 as of writing) needs an update to be able to send the saves.
+LGPE saves can be accessed by bridging PKSM on 3DS to Checkpoint on Switch. SWSH saves can be accessed through the same bridging function, but PKSM's support may be unstable due to SWSH version updates changing the sizes of save files.
+
+## Is PKSM available for the Switch?
+PKSM Switch development is in progress, but a large roadblock is the lack of a team UI/Asset Designer.
+You can track development progress by looking at [this project board](https://github.com/FlagBrew/PKSM/projects/7). If you would like to help with the development, please go to `#pksm-switch-dev` on our Discord server.
+
+Alternatively, for LGPE and SWSH, you can [bridge their saves](https://github.com/FlagBrew/PKSM/wiki/Basics#loading-a-save-over-a-network) from Checkpoint on Switch. Please note that SWSH support is unstable. SWSH, BDSP, and PLA all have trouble due to variablity in the save sizes for these games. There are currently no plans for SCVI support.
 
 ## Why does PKSM require CFW? Can't you make a version that works on *hax?
 PKSM has a requirement of custom firmware (CFW) for a few reasons:
@@ -48,28 +54,35 @@ PKSM is only designed to work with the official, unmodified games. If the romhac
 No. This would require direct interaction with Nintendo's servers, which would doubtlessly end in a Cease & Desist against PKSM (and possibly all of FlagBrew's other projects), which would then lead to the death of PKSM.
 
 ## Will you add support for the Virtual Console games?
-As of v9.0.0 PKSM supports GBA VC injects.
+As of v10.0.0 PKSM supports all official VC Generation 1 and 2 titles as well as [VC injects](./GBA-Injection) of the Generation 3 games.
 
-There are currently no plans to support the Generation 1 and 2 Virtual Console games, but PKSM is an open-source project and you are more than welcome to work on their implementation yourself and submit a pull request.
+## How can I check and legalize my pokemon?
+The info outlined in this entry is the majority of legality help we will provide here. Please do your own research using resources like [Serebii](https://serebii.net/), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Main_Page), or the [ProjectPokemon forums](https://projectpokemon.org/) or [Discord server](https://discord.gg/66PzPgD) instead.
 
-> To give a little more detail on why there are no plans to add this, it has to due with the backwards compatibility, the data structure for Pokemon (such as the stats) had a major overhaul going from Generation 2 to 3 (hence why you could never officially trade between these games). It would involve writing a heavy amount of code that our main developer just doesn't have time for as of 2020.
+> Please note: All of these functions require an internet connection of some kind.
 
-## My Pokémon isn't legal. What do I do?
-With an active internet connection you can use PKSM's legality checker to see what's wrong. Go to the **Edit Pokémon** screen, then go to the **Misc** screen. Click on the *wireless icon*. Congrats, you've accessed the legality checker.
+### How do I check if my pokemon is legal?
+While editing a Pokémon, go to the **Misc** screen and then either click on the *wireless icon* or press `Y`. You will then be shown a legality report describing if your Pokémon is legal, or what problems exist with it.
 
-> Please note: The legality checker requires a network connection. It cannot be handled on-3ds as it would destroy the 3ds.
+### How do I fix legality issues?
+Once you're on the legality report screen, click the button in the bottom left. The server will then attempt to legalize your Pokémon. This is not a guarantee, and requires a few properties to be legal already. If there's an illegal combination of the below properties, the server will not be able to legalize your Pokémon.
 
-If your 3DS lacks an active internet connection, use another resource (like [Serebii](https://serebii.net) or an in-game pokedex) to manually double-check that the moves, level, met location, etc. of your Pokémon are legal.
+- Ability
+- Item
+- Level
+- Moves
+- Nature
+- Shininess
 
 ## Why doesn't scanning this QR work?
 It depends on the type of QR you're trying to scan:
 - **GPSS**: QRs from the [GPSS](https://flagbrew.org/gpss) (or the `#gpss-logs` channel of FlagBrew's Discord server) have to be scanned in the GPSS section of PKSM. This can be accessed by opening `Storage`, then selecting the wifi button on the bottom screen, then pressing `X`.
-- **PKX/PB7**: Usually coming from PKHeX, these QR codes *must* be of the same generation as the currently loaded save. This scanner is accessed by opening `Editor`, then pressing `L + R`. *Please note*: PK7 files are very finicky due to their size, and as such may need multiple tries.
+- **PKX/PB7**: Usually coming from PKHeX, these QR codes *must* be of the same generation as the currently loaded save. This scanner is accessed by opening `Editor`, then pressing `L + R`. *Please note*: QRs of PK7 files are very finicky due to their size, and as such may need multiple tries.
 - **Wonder Card**: These are scanned by opening `Events`, then pressing `L + R`.
 
 ## Why doesn't ServePKX work? How can I send pokemon to PKSM from my PC now?
-ServePKX has been deprecated as of PKSM v6. There are three ways you can send pokemon to PKSM from PC now.
-1. (*Recommended*) Upload the pokemon to the GPSS using either through our Discord bot's `.gpsspost` command (should only be used in `#bot-channel`), or through architdate's [Auto Legality Plugin](https://github.com/architdate/PKHeX-Plugins) for PKHeX.
+ServePKX has been deprecated as of PKSM v6. There are three ways you can send Pokémon to PKSM from PC now.
+1. (*Recommended*) Upload the Pokémon to the GPSS using either through our Discord bot's `.gpsspost` command (should only be used in `#bot-channel`), or through architdate's [Auto Legality Plugin](https://github.com/architdate/PKHeX-Plugins) for PKHeX.
 2. Create a QR code from the pkx file using PKHeX. Then, scan the QR code by opening `Editor` and pressing `L + R`.
 3. Place the pkx files you want to add at `/3ds/PKSM/inject/` and run the universal `injector.c` script.
 
@@ -80,8 +93,8 @@ If you're asking about another event, it is most likely already in the [collecti
 
 ## How do I use Generation 3 wondercards?
 Generation 3 events do not exist as wondercards, outside of the unsupported (fake) WC3 format. There are two different methods for accessing Generation 3 events, depending on what they require.
-1. For any events that directly give you a pokemon, you will want to use the universal `injector.c` script by putting the `.pk3` file, found from [EventsGallery](https://github.com/ProjectPokemon/EventsGallery), at `/3ds/PKSM/inject/` and then running the script.
-2. For events that give you an item so you can get a pokemon (ex the Old Sea Map), you'll want to use the beta scripts pinned in the `#pksm-scripts-general` channel of [our Discord server](https://discord.gg/bGKEyfY). This can be done by putting the script at `/3ds/PKSM/scripts/universal/`, then running it in PKSM.
+1. For any events that directly give you a Pokémon, you will want to use the universal `injector.c` script by putting the `.pk3` file, found from [EventsGallery](https://github.com/ProjectPokemon/EventsGallery), at `/3ds/PKSM/inject/` and then running the script.
+2. For events that give you an item so you can get a Pokémon (ex the Old Sea Map), you'll want to use the beta scripts pinned in the `#pksm-scripts-general` channel of [our Discord server](https://discord.gg/bGKEyfY). This can be done by putting the script at `/3ds/PKSM/scripts/universal/`, then running it in PKSM.
 
 ## All the sprites in PKSM have been changed. What went wrong?
 Nothing has gone wrong. I repeat -- **THIS IS *NOT* A BUG!** This is entirely expected under the right circumstances, and given the right amount of time this will go away on its own. If you're impatient, the cause is really simple and you can change *something* to return things to normal.

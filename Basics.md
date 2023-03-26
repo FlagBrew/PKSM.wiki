@@ -50,7 +50,7 @@ When you boot PKSM you will be greeted by a loading screen, where you will see t
 The bouncing icon will eventually be replaced by a series of screens telling you that PKSM is doing the following:
 
 + **Checking for update**: checking if there is a newer version of PKSM available
-+ **Backing up extdata**: If newer version is found, PKSM backs up your current ExtData (where PKSM saves your settings and storage) as a precaution, in case you need to restore them
++ **Backing up extdata**: If a newer version is found, PKSM backs up your current ExtData (where PKSM saves your settings and storage) as a precaution, in case you need to restore them
 + **Checking for updated gift database**: check if there has been any changes to the Mystery Gift collection PKSM draws from
 + **Loading storage**: loading active storage group (bank)
 + **Scanning SD card**: Scanning for save files to list (game cart, digital titles, Checkpoint backups, configured extra saves)
@@ -60,7 +60,7 @@ The bouncing icon will eventually be replaced by a series of screens telling you
 ### Game Selection
 After PKSM has finished its loading sequence, you will end up on the following game selection screen. Yours may look different based on what games you have on your console.
 
-<p align="center"><img src="./screenshots/game-select.png" /></p>
+<p align="center"><img src="./screenshots/basics-installed-3ds.png" /></p>
 
 |      Control       | Function                      |
 | :----------------: | ----------------------------- |
@@ -88,20 +88,22 @@ It is also possible to load save files for games you currently do not have insta
 
 To do this, simply press the `Y` button when selecting a game to bring up the absent game save menu.
 
-<p align="center"><img src="./screenshots/game-select-absent.png" /></p>
+<p align="center">
+<img width="33%" src="./screenshots/basics-absent-vc.png" />
+<img width="33%" src="./screenshots/basics-absent-ds3ds.png" />
+<img width="33%" src="./screenshots/basics-absent-switch.png" />
+</p>
 
 This works the same way as the normal saves screen.
 
 > If the save you want doesn't show up in the list, you can point PKSM to it by configuring [extra saves](./Settings#extra-saves)
 
 #### Virtual Console Games
-Starting with PKSM v9.0.0 you can configure custom title IDs representing Generation 3 Virtual Console Pokémon games installed on your 3DS. If you press `R` while on the game select screen the displayed games will change from 3DS Games to VC Games, allowing you to select a configured Generation 3 game and load its save for editing.
+As of v10.0.0 PKSM supports Virtual Console (VC) versions of all games from Generations 1 through 3.  Official VC copies of Generation 1 and Generation 2 games should be automatically recognized, but all others need to be configured through PKSM's [Title ID settings](./Settings#title-ids) first.
 
-<p align="center"><img src="./screenshots/game-select-vc.png" /></p>
+<p align="center"><img src="./screenshots/basics-installed-vc.png" /></p>
 
-Pressing `L` will switch the game select screen from VC Games to 3DS Games.
-
-> There are currently no plans to add support for Generation 1 and 2 VC games--none of our team members are interested in working on it. If you really want them added, PKSM is an open-source program and we accept pull requests.
+If you press `R` while on the normal game select screen then the displayed games will change from 3DS Games to VC Games. Pressing `L` will switch the game select screen back to 3DS Games.
 
 #### Loading a Save Over a Network
 You can additionally receive a save file wirelessly by tapping the button on the bottom screen.
@@ -119,8 +121,11 @@ cat path/to/savefile | nc <console ip address> 34567
 >
 > 1. `Checkpoint` In configuration, change *PKSM bridge* to `true`
 > 2. restart Checkpoint
-> 3. move cursor over either **Pokémon: Let's Go, Pikachu!** or **Pokémon: Let's Go, Eevee!**
->     - As of Checkpoint v3.7.4, there is not yet support for using bridge mode on **Pokémon Sword** or **Pokémon Shield**
+> 3. move cursor over any of the following games:
+>     - **Pokémon: Let's Go, Pikachu!**
+>     - **Pokémon: Let's Go, Eevee!**
+>     - **Pokémon Sword**
+>     - **Pokémon Shield**
 > 4. hold `L + R` to change to bridge mode
 >     - You will know the mode changed when the *Backup* and *Restore* buttons change to *Send* and *Receive*
 > 5. `PKSM` press the **Wireless** button and note the IP address PKSM reports
@@ -136,15 +141,13 @@ cat path/to/savefile | nc <console ip address> 34567
 **Note**: in case PKSM loses connection with your client when sending the save back, the modified save file will be saved in `sdmc:/3ds/PKSM/backups/bridge` in case you still want to restore it manually.
 
 > ### Sword and Shield Limitations
-> PKSM works with Sword and Shield (SWSH) saves, but with a couple limitations:
-> - As of Checkpoint v3.7.4 (latest at time of writing), Checkpoint does not yet support using bridge mode to send SWSH saves
-> - Only saves from the latest version of SWSH (v1.1.0 at time of writing) can be edited
+> PKSM works with Sword and Shield (SWSH) saves, but only on saves from version 1.3 of SWSH (*Crown Tundra* DLC).  If you are still on an older version of SWSH and want to edit your save, you either need to update your game or you have to transfer your save to a PC and edit it with [PKHeX](https://projectpokemon.org/home/files/file/1-pkhex/).
 
 
 ### The Main Menu
 Once you select a save file, it will be backed up based on your configurations and then you will be brought to the main menu.
 
-<p align="center"><img src="./screenshots/main-menu.png" /></p>
+<p align="center"><img src="./screenshots/basics-main-menu.png" /></p>
 
 Navigating the main menu of PKSM is very simple. All you have to do is tap one of the buttons on the touch screen to choose what you wish to do.
 
