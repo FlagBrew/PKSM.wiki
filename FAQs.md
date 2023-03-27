@@ -48,8 +48,14 @@ PKSM has a requirement of custom firmware (CFW) for a few reasons:
 ## Are flash carts supported?
 No, and they will **never** be supported. This is due to programming restrictions, not lack of effort.
 
-## Can I use PKSM on my TWiLight Menu saves?
+## Why doesn't my game/save show up in PKSM?
+For official VC games in non-English languages PKSM may fail to automatically recognize them. You can still point PKSM to them by [configuring their Title ID](https://github.com/FlagBrew/wiki/Settings#title-ids) through PKSM's Settings.
+
+### Can I use PKSM on my TWiLight Menu saves?
 Yes, see the [extra saves](./Settings#extra-saves) section of Settings for how to set it up.
+
+### How can I get PKSM to work with my DS games installed using forwarders?
+You use the same *extra saves* feature mentioned for TWiLight Menu saves mentioned above.
 
 ## I'm attempting to use a save that was used in an emulator at some point, and it won't load. What do I do?
 There is likely an extra 122 bytes at the end of your file. You can check this by right clicking it on a computer, and checking the size (it should be `524,288 bytes`). Back the file up, then delete the last 122 bytes using [a hex editor](https://mh-nexus.de/en/hxd/).
