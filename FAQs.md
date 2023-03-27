@@ -1,5 +1,12 @@
 ## What games are supported?
-As of v9.2.0 the following games are supported
+As of v10.0.0 the following games are supported
+- Gen 1
+  - Pokémon Red, Green
+  - Pokémon Blue
+  - Pokémon Yellow
+- Gen 2
+  - Pokémon Gold, Silver
+  - Pokémon Crystal
 - Gen 3
     - Pokémon Ruby, Sapphire
     - Pokémon FireRed, LeafGreen
