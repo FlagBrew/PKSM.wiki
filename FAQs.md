@@ -52,10 +52,10 @@ No, and they will **never** be supported. This is due to programming restriction
 For official VC games in non-English languages PKSM may fail to automatically recognize them. You can still point PKSM to them by [configuring their Title ID](https://github.com/FlagBrew/wiki/Settings#title-ids) through PKSM's Settings.
 
 ### Can I use PKSM on my TWiLight Menu saves?
-Yes, see the [extra saves](./Settings#extra-saves) section of Settings for how to set it up.
+Yes, see the [Extra Saves](./Settings#extra-saves) section of Settings for how to set it up.
 
 ### How can I get PKSM to work with my DS games installed using forwarders?
-You use the same *extra saves* feature mentioned for TWiLight Menu saves mentioned above.
+You use the same *Extra Saves* feature mentioned for TWiLight Menu saves above.
 
 ## I'm attempting to use a save that was used in an emulator at some point, and it won't load. What do I do?
 There is likely an extra 122 bytes at the end of your file. You can check this by right clicking it on a computer, and checking the size (it should be `524,288 bytes`). Back the file up, then delete the last 122 bytes using [a hex editor](https://mh-nexus.de/en/hxd/).
@@ -107,9 +107,9 @@ If you're asking about another event, it is most likely already in the [collecti
 ## How do I use Generation 3 wondercards?
 Generation 3 events do not exist as wondercards, outside of the unsupported (fake) WC3 format. There are two different methods for accessing Generation 3 events, depending on what they require.
 1. For any events that directly give you a Pokémon, you will want to use the universal `injector.c` script by putting the `.pk3` file, found from [EventsGallery](https://github.com/ProjectPokemon/EventsGallery), at `/3ds/PKSM/inject/` and then running the script.
-2. For events that give you an item so you can get a Pokémon (ex the Old Sea Map), you'll want to use the beta scripts pinned in the `#pksm-scripts-general` channel of [our Discord server](https://discord.gg/bGKEyfY). This can be done by putting the script at `/3ds/PKSM/scripts/universal/`, then running it in PKSM.
+2. For events that give you an item so you can get a Pokémon (ex the Old Sea Map), you'll want to use the `RSEFrLg - Inject Tickets.c` found in the Universal scripts list.
 
-## All the sprites in PKSM have been changed. What went wrong?
+## All the sprites in PKSM are messed up. What went wrong?
 Nothing has gone wrong. I repeat -- **THIS IS *NOT* A BUG!** This is entirely expected under the right circumstances, and given the right amount of time this will go away on its own. If you're impatient, the cause is really simple and you can change *something* to return things to normal.
 
 <p align="center"><img src="./screenshots/faq-sprites.png"></p>
