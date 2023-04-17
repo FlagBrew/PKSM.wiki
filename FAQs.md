@@ -49,7 +49,7 @@ PKSM has a requirement of custom firmware (CFW) for a few reasons:
 No, and they will **never** be supported. This is due to programming restrictions, not lack of effort.
 
 ## Why doesn't my game/save show up in PKSM?
-For official VC games in non-English languages PKSM may fail to automatically recognize them. You can still point PKSM to them by [configuring their Title ID](https://github.com/FlagBrew/wiki/Settings#title-ids) through PKSM's Settings.
+For official VC games in non-English languages PKSM may fail to automatically recognize them. You can still point PKSM to them by [configuring their Title ID](./Settings#title-ids) through PKSM's Settings.
 
 ### Can I use PKSM on my TWiLight Menu saves?
 Yes, see the [Extra Saves](./Settings#extra-saves) section of Settings for how to set it up.
