@@ -17,7 +17,7 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
     - **B/W** -- Will ask whether to add the unavailable TM95 Snarl to bag.
     - **Sw/Sh** -- Will also add all TRs to bag, asking how many to add
 - `batch-edit.c`
-- `clear-dex-owned.c`
+- `clear-dex-owned.c` -- Clears the "Owned" flag for everything in the Pokédex (for when you want to re-catch stuff)
 - `Edit Trainer Info.c`
 - `generate-random-pkmn.c`
 - `GPSS Random Pokemon.c`
@@ -111,74 +111,46 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 <details>
 <summary>Diamond/Pearl (D/P)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Set max Underground Flags.pksm`
-- `Get all Pokewatch apps.pksm`
-- `Set max Game Corner coins.pksm`
-- `Fill Fashion Case.pksm`
-- `Give all ball seals 99x.pksm`
+- `daycare/Set 1,000,000 Exp gained.pksm`
+- `daycare/Set 1,640,000 Exp gained.pksm`
+- `daycare/Set 10,000 Exp gained.pksm`
+- `daycare/Set 100,000 Exp gained.pksm`
+- `daycare/Set 50,000 Exp gained.pksm`
+- `daycare/Set 500,000 Exp gained.pksm`
+- `dex/Complete.pksm`
+- `dex/Language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `dex/Sinnoh owned.pksm`
+- `dex/Sinnoh seen.pksm`
 - `illegal/Give all ball seals 99x.pksm`
-- `All Master Rank Contests Won.pksm`
-- `Lotto ID Number - 25643.pksm`
-- `Level Man - lvl 1.pksm`
-- `Level Man - Focus Sash.pksm`
-- `items/Give all items 99x.pksm`
 - `illegal/Give all items 99x.pksm`
-- `items/Give all medicines 99x.pksm`
+- `illegal/Give all pokeballs 99x.pksm`
+- `items/Battle items slot 1 x999.pksm`
+- `items/Berries slot 1 x999.pksm`
 - `items/Give all battle items 99x.pksm`
 - `items/Give all berries 99x.pksm`
+- `items/Give all items 99x.pksm`
+- `items/Give all medicines 99x.pksm`
 - `items/Give all pokeballs 99x.pksm`
-- `illegal/Give all pokeballs 99x.pksm`
 - `items/Items slot 1 - Heart Scale x999.pksm`
 - `items/Items slot 1 - Honey x999.pksm`
 - `items/Items slot 1 - Max Repel x999.pksm`
+- `items/Items slot 1 x999.pksm`
 - `items/Medicine slot 1 - PP Max x999.pksm`
 - `items/Medicine slot 1 - Rare Candy x999.pksm`
 - `items/Medicine slots 1-6 - stat vitamins x999.pksm`
-- `items/Items slot 1 x999.pksm`
 - `items/Medicines slot 1 x999.pksm`
-- `items/Battle items slot 1 x999.pksm`
-- `items/Berries slot 1 x999.pksm`
-- `items/TM&HM slot 1 x999.pksm`
 - `items/Pokeballs slot 1 x999.pksm`
-- `All Berries Watered.pksm`
-- `Berries - Floraroma Harvestable - 51.pksm`
-- `Berries - Floraroma Harvestable - 101.pksm`
-- `Berries - Eterna  Harvestable - 51.pksm`
-- `Berries - Eterna  Harvestable - 101.pksm`
-- `dex/Language entries.pksm`
-- `dex/Sinnoh seen.pksm`
-- `dex/Sinnoh owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
-- `dex/Complete.pksm`
-- `tower/Battle Tower Single - 14 Streak.pksm`
-- `tower/Battle Tower Single - 42 Streak.pksm`
-- `tower/Battle Tower Single - 98 Streak.pksm`
-- `tower/Battle Tower Double - 49 Streak.pksm`
-- `tower/Battle Tower Multi - 49 Streak.pksm`
-- `tower/Battle Tower Multi Link - 49 Streak.pksm`
-- `tower/Battle Tower Wi-Fi - 49 Streak.pksm`
-- `Battle Tower - Skip to Last Battle.pksm`
-- `Use 1st 3 Party PKMN.pksm`
+- `items/TM&HM slot 1 x999.pksm`
 - `poffin/Poffin 1 - Mild.pksm`
 - `poffin/Poffin 2 - Mild.pksm`
 - `poffin/Poffin 3 - Mild.pksm`
 - `poffin/Poffin 4 - Mild.pksm`
 - `poffin/Poffin 5 - Mild.pksm`
 - `poffin/Poffin 6 - Mild.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `reset/Set all legendaries battlable.pksm`
-- `reset/Set all legendaries disappeared.pksm`
-- `reset/All Legendaries.pksm`
 - `reset/Adamant Orb or Lustrous Orb.pksm`
+- `reset/All Legendaries.pksm`
 - `reset/Arceus & Regigigas & Cresselia.pksm`
 - `reset/Bebe's Eevee.pksm`
 - `reset/Darkrai.pksm`
@@ -188,286 +160,314 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `reset/Mild Poffin.pksm`
 - `reset/Palkia.pksm`
 - `reset/Riolu Egg.pksm`
+- `reset/Set all legendaries battlable.pksm`
+- `reset/Set all legendaries disappeared.pksm`
 - `reset/Shaymin.pksm`
 - `reset/Uxie, Azelf & Heatran.pksm`
+- `tower/Battle Tower Double - 49 Streak.pksm`
+- `tower/Battle Tower Multi - 49 Streak.pksm`
+- `tower/Battle Tower Multi Link - 49 Streak.pksm`
+- `tower/Battle Tower Single - 14 Streak.pksm`
+- `tower/Battle Tower Single - 42 Streak.pksm`
+- `tower/Battle Tower Single - 98 Streak.pksm`
+- `tower/Battle Tower Wi-Fi - 49 Streak.pksm`
+- `All Berries Watered.pksm`
+- `All Master Rank Contests Won.pksm`
+- `Battle Tower - Skip to Last Battle.pksm`
+- `Berries - Eterna  Harvestable - 101.pksm`
+- `Berries - Eterna  Harvestable - 51.pksm`
+- `Berries - Floraroma Harvestable - 101.pksm`
+- `Berries - Floraroma Harvestable - 51.pksm`
+- `Clear Mystery Gift data.pksm`
+- `Fill Fashion Case.pksm`
+- `Get all Pokewatch apps.pksm`
+- `Give all ball seals 99x.pksm`
+- `Level Man - Focus Sash.pksm`
+- `Level Man - lvl 1.pksm`
+- `Lotto ID Number - 25643.pksm`
+- `Set max Battle Points.pksm`
+- `Set max Game Corner coins.pksm`
+- `Set max money.pksm`
+- `Set max Underground Flags.pksm`
+- `Use 1st 3 Party PKMN.pksm`
 </details>
 
 <details>
 <summary>Platinum (Pt)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Set max Underground flags.pksm`
-- `Set max Game Corner coins.pksm`
-- `Get all Pokewatch apps.pksm`
-- `Fill Fashion Case.pksm`
-- `Give all ball seals 99x.pksm`
-- `illegal/Give all ball seals 99x.pksm`
-- `300K Steps.pksm`
-- `Lotto ID Number - 25643.pksm`
-- `All Master Rank Contests Won.pksm`
-- `Level Man - lvl 1.pksm`
-- `Level Man - Focus Sash.pksm`
-- `All Berries Watered.pksm`
-- `Berries - Floaroma Harvestable - 51.pksm`
-- `Berries - Floaroma Harvestable - 101.pksm`
-- `Berries - Eterna  Harvestable - 51.pksm`
-- `Berries - Eterna  Harvestable - 101.pksm`
-- `items/Give all items 99x.pksm`
-- `illegal/Give all items 99x.pksm`
-- `items/Give all medicines 99x.pksm`
-- `items/Give all battle items 99x.pksm`
-- `items/Give all berries 99x.pksm`
-- `items/Give all pokeballs 99x.pksm`
-- `illegal/Give all pokeballs 99x.pksm`
-- `items/Items slot 1 - Heart Scale x999.pksm`
-- `items/Items slot 1 - Honey x999.pksm`
-- `items/Items slot 1 - Max Repel x999.pksm`
-- `items/Items slots 1-4 - Shards x999.pksm`
-- `items/Medicine slot 1 - PP Max x999.pksm`
-- `items/Medicine slot 1 - Rare Candy x999.pksm`
-- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
-- `items/Items slot 1 x999.pksm`
-- `items/Medicines slot 1 x999.pksm`
-- `items/Battle items slot 1 x999.pksm`
-- `items/Berries slot 1 x999.pksm`
-- `items/TM&HM slot 1 x999.pksm`
-- `items/Pokeballs slot 1 x999.pksm`
-- `dex/language entries.pksm`
-- `dex/Sinnoh seen.pksm`
-- `dex/Sinnoh owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
+- `daycare/Set 1,000,000 Exp gained.pksm`
+- `daycare/Set 1,640,000 Exp gained.pksm`
+- `daycare/Set 10,000 Exp gained.pksm`
+- `daycare/Set 100,000 Exp gained.pksm`
+- `daycare/Set 50,000 Exp gained.pksm`
+- `daycare/Set 500,000 Exp gained.pksm`
 - `dex/Complete.pksm`
-- `frontier/Battle Castle Points Single x9999.pksm`
+- `dex/language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `dex/Sinnoh owned.pksm`
+- `dex/Sinnoh seen.pksm`
+- `frontier/Battle Arcade Double - 49 Streak.pksm`
+- `frontier/Battle Arcade Multi - 49 Streak.pksm`
+- `frontier/Battle Arcade Single - 14 Streak.pksm`
+- `frontier/Battle Arcade Single - 20 Streak.pksm`
+- `frontier/Battle Arcade Single - 42 Streak.pksm`
+- `frontier/Battle Arcade Single - 48 Streak.pksm`
+- `frontier/Battle Castle Double - 49 Streak.pksm`
+- `frontier/Battle Castle Multi - 49 Streak.pksm`
 - `frontier/Battle Castle Points Double x9999.pksm`
 - `frontier/Battle Castle Points Multi x9999.pksm`
-- `frontier/Battle Tower Single - 14 Streak.pksm`
-- `frontier/Battle Tower Single - 20 Streak.pksm`
-- `frontier/Battle Tower Single- 42 Streak.pksm`
-- `frontier/Battle Tower Single - 48 Streak.pksm`
-- `frontier/Battle Tower Single - 98 Streak.pksm`
-- `frontier/Battle Tower Doubles - 49 Streak.pksm`
-- `frontier/Battle Tower Multi - 49 Streak.pksm`
-- `frontier/Battle Tower Multi Link - 49 Streak.pksm`
-- `frontier/Battle Tower Wi-Fi - 49 Streak.pksm`
-- `frontier/Battle Factory Single Lv 50 Max Trades.pksm`
-- `frontier/Battle Factory Single Open Max Trades.pksm`
-- `frontier/Battle Factory Double Lv 50 Max Trades.pksm`
-- `frontier/Battle Factory Double Open Max Trades.pksm`
-- `frontier/Battle Factory Multi Lv 50 Max Trades.pksm`
-- `frontier/Battle Factory Multi Open Max Trades.pksm`
-- `frontier/Battle Factory Lv 50 - 14 Streak.pksm`
-- `frontier/Battle Factory Lv 50 - 20 Streak.pksm`
-- `frontier/Battle Factory Lv 50 - 42 Streak.pksm`
-- `frontier/Battle Factory Lv 50 - 48 Streak.pksm`
-- `frontier/Battle Factory Open - 14 Streak.pksm`
-- `frontier/Battle Factory Open - 20 Streak.pksm`
-- `frontier/Battle Factory Open - 42 Streak.pksm`
-- `frontier/Battle Factory Open - 48 Streak.pksm`
-- `frontier/Battle Factory Double Lv 50 - 49 Streak.pksm`
-- `frontier/Battle Factory Double Open - 49 Streak.pksm`
-- `frontier/Battle Factory Multi Lv 50 - 49 Streak.pksm`
-- `frontier/Battle Factory Multi Open - 49 Streak.pksm`
+- `frontier/Battle Castle Points Single x9999.pksm`
 - `frontier/Battle Castle Single - 14 Streak.pksm`
 - `frontier/Battle Castle Single - 20 Streak.pksm`
 - `frontier/Battle Castle Single - 42 Streak.pksm`
 - `frontier/Battle Castle Single - 48 Streak.pksm`
-- `frontier/Battle Castle Double - 49 Streak.pksm`
-- `frontier/Battle Castle Multi - 49 Streak.pksm`
-- `frontier/Battle Arcade Single - 14 Streak.pksm`
-- `frontier/Battle Arcade Single - 20 Streak.pksm`
-- `frontier/Battle Arcade Double - 49 Streak.pksm`
-- `frontier/Battle Arcade Multi - 49 Streak.pksm`
-- `frontier/Battle Arcade Single - 42 Streak.pksm`
-- `frontier/Battle Arcade Single - 48 Streak.pksm`
-- `frontier/Battle Tower - Skip to Last Battle.pksm`
 - `frontier/Battle F-A-C Skip to last battle.pksm`
+- `frontier/Battle Factory Double Lv 50 - 49 Streak.pksm`
+- `frontier/Battle Factory Double Lv 50 Max Trades.pksm`
+- `frontier/Battle Factory Double Open - 49 Streak.pksm`
+- `frontier/Battle Factory Double Open Max Trades.pksm`
+- `frontier/Battle Factory Lv 50 - 14 Streak.pksm`
+- `frontier/Battle Factory Lv 50 - 20 Streak.pksm`
+- `frontier/Battle Factory Lv 50 - 42 Streak.pksm`
+- `frontier/Battle Factory Lv 50 - 48 Streak.pksm`
+- `frontier/Battle Factory Multi Lv 50 - 49 Streak.pksm`
+- `frontier/Battle Factory Multi Lv 50 Max Trades.pksm`
+- `frontier/Battle Factory Multi Open - 49 Streak.pksm`
+- `frontier/Battle Factory Multi Open Max Trades.pksm`
+- `frontier/Battle Factory Open - 14 Streak.pksm`
+- `frontier/Battle Factory Open - 20 Streak.pksm`
+- `frontier/Battle Factory Open - 42 Streak.pksm`
+- `frontier/Battle Factory Open - 48 Streak.pksm`
+- `frontier/Battle Factory Single Lv 50 Max Trades.pksm`
+- `frontier/Battle Factory Single Open Max Trades.pksm`
 - `frontier/Battle Hall - Skip to Last Battle.pksm`
-- `frontier/Use 1st Party PKMN.pksm`
-- `frontier/Use 1st 3 Party PKMN.pksm`
-- `frontier/Battle Hall Single - 40 Streak.pksm`
-- `frontier/Battle Hall Single - 49 Streak.pksm`
+- `frontier/Battle Hall Double - 160 Streak.pksm`
+- `frontier/Battle Hall Double - 40 Streak.pksm`
+- `frontier/Battle Hall Multi - 160 Streak.pksm`
+- `frontier/Battle Hall Multi - 40 Streak.pksm`
 - `frontier/Battle Hall Single - 160 Streak.pksm`
 - `frontier/Battle Hall Single - 169 Streak.pksm`
-- `frontier/Battle Hall Double - 40 Streak.pksm`
-- `frontier/Battle Hall Double - 160 Streak.pksm`
-- `frontier/Battle Hall Multi - 40 Streak.pksm`
-- `frontier/Battle Hall Multi - 160 Streak.pksm`
+- `frontier/Battle Hall Single - 40 Streak.pksm`
+- `frontier/Battle Hall Single - 49 Streak.pksm`
+- `frontier/Battle Tower - Skip to Last Battle.pksm`
+- `frontier/Battle Tower Doubles - 49 Streak.pksm`
+- `frontier/Battle Tower Multi - 49 Streak.pksm`
+- `frontier/Battle Tower Multi Link - 49 Streak.pksm`
+- `frontier/Battle Tower Single - 14 Streak.pksm`
+- `frontier/Battle Tower Single - 20 Streak.pksm`
+- `frontier/Battle Tower Single - 48 Streak.pksm`
+- `frontier/Battle Tower Single - 98 Streak.pksm`
+- `frontier/Battle Tower Single- 42 Streak.pksm`
+- `frontier/Battle Tower Wi-Fi - 49 Streak.pksm`
+- `frontier/Use 1st 3 Party PKMN.pksm`
+- `frontier/Use 1st Party PKMN.pksm`
+- `illegal/Give all ball seals 99x.pksm`
+- `illegal/Give all items 99x.pksm`
+- `illegal/Give all pokeballs 99x.pksm`
+- `items/Battle items slot 1 x999.pksm`
+- `items/Berries slot 1 x999.pksm`
+- `items/Give all battle items 99x.pksm`
+- `items/Give all berries 99x.pksm`
+- `items/Give all items 99x.pksm`
+- `items/Give all medicines 99x.pksm`
+- `items/Give all pokeballs 99x.pksm`
+- `items/Items slot 1 - Heart Scale x999.pksm`
+- `items/Items slot 1 - Honey x999.pksm`
+- `items/Items slot 1 - Max Repel x999.pksm`
+- `items/Items slot 1 x999.pksm`
+- `items/Items slots 1-4 - Shards x999.pksm`
+- `items/Medicine slot 1 - PP Max x999.pksm`
+- `items/Medicine slot 1 - Rare Candy x999.pksm`
+- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
+- `items/Medicines slot 1 x999.pksm`
+- `items/Pokeballs slot 1 x999.pksm`
+- `items/TM&HM slot 1 x999.pksm`
 - `poffin/Poffin 1 - Mild.pksm`
 - `poffin/Poffin 2 - Mild.pksm`
 - `poffin/Poffin 3 - Mild.pksm`
 - `poffin/Poffin 4 - Mild.pksm`
 - `poffin/Poffin 5 - Mild.pksm`
 - `poffin/Poffin 6 - Mild.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `reset/Bebe's Eevee.pksm`
-- `reset/Riolu Egg.pksm`
-- `reset/Porygon.pksm`
-- `reset/Giratina.pksm`
-- `reset/Griseous Orb.pksm`
-- `reset/Dialga & Palkia.pksm`
+- `reset/5-Maid Challenge - 10 Turns.pksm`
 - `reset/Adamant and Lustrous Orb.pksm`
 - `reset/Arceus.pksm`
-- `reset/Mesprit.pksm`
-- `reset/Uxie & Azelf.pksm`
+- `reset/Battle Hall BP.pksm`
+- `reset/Bebe's Eevee.pksm`
 - `reset/Cresselia.pksm`
-- `reset/Heatran.pksm`
-- `reset/Regigigas.pksm`
-- `reset/Rotom.pksm`
 - `reset/Darkrai.pksm`
-- `reset/Shaymin.pksm`
+- `reset/Dialga & Palkia.pksm`
+- `reset/Giratina.pksm`
+- `reset/Griseous Orb.pksm`
+- `reset/Heatran.pksm`
+- `reset/Legendary Birds.pksm`
+- `reset/Mesprit.pksm`
+- `reset/Mild Poffin.pksm`
+- `reset/Porygon.pksm`
 - `reset/Regice.pksm`
+- `reset/Regigigas.pksm`
 - `reset/Regirock.pksm`
 - `reset/Registeel.pksm`
-- `reset/Legendary Birds.pksm`
+- `reset/Riolu Egg.pksm`
+- `reset/Rotom.pksm`
+- `reset/Shaymin.pksm`
 - `reset/Togepi Egg.pksm`
-- `reset/Mild Poffin.pksm`
-- `reset/Battle Hall BP.pksm`
-- `reset/5-Maid Challenge - 10 Turns.pksm`
+- `reset/Uxie & Azelf.pksm`
+- `300K Steps.pksm`
+- `All Berries Watered.pksm`
+- `All Master Rank Contests Won.pksm`
+- `Berries - Eterna  Harvestable - 101.pksm`
+- `Berries - Eterna  Harvestable - 51.pksm`
+- `Berries - Floaroma Harvestable - 101.pksm`
+- `Berries - Floaroma Harvestable - 51.pksm`
+- `Clear Mystery Gift data.pksm`
+- `Fill Fashion Case.pksm`
+- `Get all Pokewatch apps.pksm`
+- `Give all ball seals 99x.pksm`
+- `Level Man - Focus Sash.pksm`
+- `Level Man - lvl 1.pksm`
+- `Lotto ID Number - 25643.pksm`
+- `Set max Battle Points.pksm`
+- `Set max Game Corner coins.pksm`
+- `Set max money.pksm`
+- `Set max Underground flags.pksm`
 </details>
 
 <details>
 <summary>HeartGold/SoulSilver (HG/SS)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Max money held by mother.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Unlock all Pokewalker Courses.pksm`
-- `Max all Safari Zone object levels.pksm`
-- `Set max Game Corner coins.pksm`
-- `Fill Fashion Case.pksm`
-- `Give all ball seals 99x.pksm`
-- `illegal/Give all ball seals 99x.pksm`
-- `Max Pokeathlon Points.pksm`
-- `Water All Berries.pksm`
-- `Berry Pots Harvestable - 51.pksm`
-- `Berry Pots Harvestable - 101.pksm`
-- `Berry Pots Harvestable - 255.pksm`
-- `Unlock Pokeathelon Hall of Fame.pksm`
-- `Lotto ID Number - 37460.pksm`
-- `items/Give all items 99x.pksm`
-- `illegal/Give all items 99x.pksm`
-- `items/Give all medicines 99x.pksm`
-- `items/Give all battle items 99x.pksm`
-- `items/Give all berries 99x.pksm`
-- `items/Give all pokeballs 99x.pksm`
-- `illegal/Give all pokeballs 99x.pksm`
-- `items/Give all Apricorns 99x.pksm`
-- `items/Items slot 1 - Heart Scale x999.pksm`
-- `items/Items slot 1 - Max Repel x999.pksm`
-- `items/Medicine slot 1 - PP Max x999.pksm`
-- `items/Medicine slot 1 - Rare Candy x999.pksm`
-- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
-- `items/Items slot 1 x999.pksm`
-- `items/Medicines slot 1 x999.pksm`
-- `items/Battle items slot 1 x999.pksm`
-- `items/Berries slot 1 x999.pksm`
-- `items/TM&HM slot 1 x999.pksm`
-- `items/Pokeballs slot 1 x999.pksm`
-- `items/Give all Apricorns x255.pksm`
-- `dex/Language entries.pksm`
-- `dex/Johto seen.pksm`
-- `dex/Johto owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
+- `daycare/Set 1,000,000 Exp gained.pksm`
+- `daycare/Set 1,640,000 Exp gained.pksm`
+- `daycare/Set 10,000 Exp gained.pksm`
+- `daycare/Set 100,000 Exp gained.pksm`
+- `daycare/Set 50,000 Exp gained.pksm`
+- `daycare/Set 500,000 Exp gained.pksm`
 - `dex/Complete.pksm`
-- `frontier/Battle Castle Points Single x9999.pksm`
+- `dex/Johto owned.pksm`
+- `dex/Johto seen.pksm`
+- `dex/Language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `frontier/Battle Arcade Double - 49 Streak.pksm`
+- `frontier/Battle Arcade Multi - 49 Streak.pksm`
+- `frontier/Battle Arcade Single - 14 Streak.pksm`
+- `frontier/Battle Arcade Single - 20 Streak.pksm`
+- `frontier/Battle Arcade Single - 42 Streak.pksm`
+- `frontier/Battle Arcade Single - 48 Streak.pksm`
+- `frontier/Battle Castle Double - 49 Streak.pksm`
+- `frontier/Battle Castle Multi - 49 Streak.pksm`
 - `frontier/Battle Castle Points Double x9999.pksm`
 - `frontier/Battle Castle Points Multi x9999.pksm`
-- `frontier/Battle Tower Single - 14 Streak.pksm`
-- `frontier/Battle Tower Single - 20 Streak.pksm`
-- `frontier/Battle Tower Single - 42 Streak.pksm`
-- `frontier/Battle Tower Single - 48 Streak.pksm`
-- `frontier/Battle Tower Single - 98 Streak.pksm`
-- `frontier/Battle Tower Double - 49 Streak.pksm`
-- `frontier/Battle Tower Multi - 49 Streak.pksm`
-- `frontier/Battle Tower Multi Link - 49 Streak.pksm`
-- `frontier/Battle Tower Wi-Fi - 49 Streak.pksm`
-- `frontier/Battle Factory Single Lv 50 Max Trades.pksm`
-- `frontier/Battle Factory Single Open Max Trades.pksm`
+- `frontier/Battle Castle Points Single x9999.pksm`
+- `frontier/Battle Castle Single - 14 Streak.pksm`
+- `frontier/Battle Castle Single - 20 Streak.pksm`
+- `frontier/Battle Castle Single - 42 Streak.pksm`
+- `frontier/Battle Castle Single - 48 Streak.pksm`
+- `frontier/Battle F-A-C Skip to last battle.pksm`
+- `frontier/Battle Factory Double Lv 50 - 49 Streak.pksm`
 - `frontier/Battle Factory Double Lv 50 Max Trades.pksm`
+- `frontier/Battle Factory Double Open - 49 Streak.pksm`
 - `frontier/Battle Factory Double Open Max Trades.pksm`
+- `frontier/Battle Factory Multi Lv 50 - 49 Streak.pksm`
 - `frontier/Battle Factory Multi Lv 50 Max Trades.pksm`
+- `frontier/Battle Factory Multi Open - 49 Streak.pksm`
 - `frontier/Battle Factory Multi Open Max Trades.pksm`
 - `frontier/Battle Factory Single Lv 50 - 14 Streak.pksm`
 - `frontier/Battle Factory Single Lv 50 - 20 Streak.pksm`
 - `frontier/Battle Factory Single Lv 50 - 42 Streak.pksm`
 - `frontier/Battle Factory Single Lv 50 - 48 Streak.pksm`
+- `frontier/Battle Factory Single Lv 50 Max Trades.pksm`
 - `frontier/Battle Factory Single Open - 14 Streak.pksm`
 - `frontier/Battle Factory Single Open - 20 Streak.pksm`
 - `frontier/Battle Factory Single Open - 42 Streak.pksm`
 - `frontier/Battle Factory Single Open - 48 Streak.pksm`
-- `frontier/Battle Factory Double Lv 50 - 49 Streak.pksm`
-- `frontier/Battle Factory Double Open - 49 Streak.pksm`
-- `frontier/Battle Factory Multi Lv 50 - 49 Streak.pksm`
-- `frontier/Battle Factory Multi Open - 49 Streak.pksm`
-- `frontier/Battle Castle Single - 14 Streak.pksm`
-- `frontier/Battle Castle Single - 20 Streak.pksm`
-- `frontier/Battle Castle Single - 42 Streak.pksm`
-- `frontier/Battle Castle Single - 48 Streak.pksm`
-- `frontier/Battle Castle Double - 49 Streak.pksm`
-- `frontier/Battle Castle Multi - 49 Streak.pksm`
-- `frontier/Battle Arcade Single - 14 Streak.pksm`
-- `frontier/Battle Arcade Single - 20 Streak.pksm`
-- `frontier/Battle Arcade Single - 42 Streak.pksm`
-- `frontier/Battle Arcade Single - 48 Streak.pksm`
-- `frontier/Battle Arcade Double - 49 Streak.pksm`
-- `frontier/Battle Arcade Multi - 49 Streak.pksm`
-- `frontier/Battle Hall Single - 40 Streak.pksm`
-- `frontier/Battle Hall Single - 49 Streak.pksm`
+- `frontier/Battle Factory Single Open Max Trades.pksm`
+- `frontier/Battle Hall - Skip to Last Battle.pksm`
+- `frontier/Battle Hall Double - 160 Streak.pksm`
+- `frontier/Battle Hall Double - 40 Streak.pksm`
+- `frontier/Battle Hall Multi - 160 Streak.pksm`
+- `frontier/Battle Hall Multi - 40 Streak.pksm`
 - `frontier/Battle Hall Single - 160 Streak.pksm`
 - `frontier/Battle Hall Single - 169 Streak.pksm`
-- `frontier/Battle Hall Double - 40 Streak.pksm`
-- `frontier/Battle Hall Double - 160 Streak.pksm`
-- `frontier/Battle Hall Multi - 40 Streak.pksm`
-- `frontier/Battle Hall Multi - 160 Streak.pksm`
+- `frontier/Battle Hall Single - 40 Streak.pksm`
+- `frontier/Battle Hall Single - 49 Streak.pksm`
 - `frontier/Battle Tower - Skip to Last Battle.pksm`
-- `frontier/Battle F-A-C Skip to last battle.pksm`
-- `frontier/Battle Hall - Skip to Last Battle.pksm`
-- `frontier/Use 1st Party PKMN.pksm`
+- `frontier/Battle Tower Double - 49 Streak.pksm`
+- `frontier/Battle Tower Multi - 49 Streak.pksm`
+- `frontier/Battle Tower Multi Link - 49 Streak.pksm`
+- `frontier/Battle Tower Single - 14 Streak.pksm`
+- `frontier/Battle Tower Single - 20 Streak.pksm`
+- `frontier/Battle Tower Single - 42 Streak.pksm`
+- `frontier/Battle Tower Single - 48 Streak.pksm`
+- `frontier/Battle Tower Single - 98 Streak.pksm`
+- `frontier/Battle Tower Wi-Fi - 49 Streak.pksm`
 - `frontier/Use 1st 3 Party PKMN.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
+- `frontier/Use 1st Party PKMN.pksm`
+- `illegal/Give all ball seals 99x.pksm`
+- `illegal/Give all items 99x.pksm`
+- `illegal/Give all pokeballs 99x.pksm`
+- `items/Battle items slot 1 x999.pksm`
+- `items/Berries slot 1 x999.pksm`
+- `items/Give all Apricorns 99x.pksm`
+- `items/Give all Apricorns x255.pksm`
+- `items/Give all battle items 99x.pksm`
+- `items/Give all berries 99x.pksm`
+- `items/Give all items 99x.pksm`
+- `items/Give all medicines 99x.pksm`
+- `items/Give all pokeballs 99x.pksm`
+- `items/Items slot 1 - Heart Scale x999.pksm`
+- `items/Items slot 1 - Max Repel x999.pksm`
+- `items/Items slot 1 x999.pksm`
+- `items/Medicine slot 1 - PP Max x999.pksm`
+- `items/Medicine slot 1 - Rare Candy x999.pksm`
+- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
+- `items/Medicines slot 1 x999.pksm`
+- `items/Pokeballs slot 1 x999.pksm`
+- `items/TM&HM slot 1 x999.pksm`
 - `Rematch All Gym Leaders.pksm`
 - `Rematch All Phone Trainers.pksm`
-- `reset/Legendary Beasts.pksm`
 - `reset/Articuno Moltres and Mewtwo.pksm`
-- `reset/Sinjoh Ruins.pksm`
-- `reset/Spiked-Eared Pichu.pksm`
-- `reset/Red.pksm`
-- `reset/Tyrogue.pksm`
-- `reset/Bill's Eevee.pksm`
-- `reset/Ho-oh and Lugia.pksm`
-- `reset/Legendary Beasts Full.pksm`
-- `reset/Roamer Lati Full.pksm`
-- `reset/Legendary Beasts Safe.pksm`
-- `reset/Roamer Lati Safe.pksm`
 - `reset/Articuno, Moltres, Mewtwo.pksm`
-- `reset/Zapdos.pksm`
-- `reset/Enigma Lati.pksm`
-- `reset/Kanto Starters, Kyogre or Groudon, Rayquaza.pksm`
-- `reset/Red Gyarados.pksm`
-- `reset/Sudowoodo.pksm`
-- `reset/Snorlax.pksm`
-- `reset/ExtremeSpeed Dratini.pksm`
-- `reset/Primo Eggs.pksm`
-- `reset/Hoenn Starters.pksm`
-- `reset/Giovanni.pksm`
 - `reset/Battle Hall BP.pksm`
+- `reset/Bill's Eevee.pksm`
 - `reset/Burned Tower Suicune.pksm`
+- `reset/Enigma Lati.pksm`
+- `reset/ExtremeSpeed Dratini.pksm`
+- `reset/Giovanni.pksm`
+- `reset/Ho-oh and Lugia.pksm`
+- `reset/Hoenn Starters.pksm`
+- `reset/Kanto Starters, Kyogre or Groudon, Rayquaza.pksm`
+- `reset/Legendary Beasts Full.pksm`
+- `reset/Legendary Beasts Safe.pksm`
+- `reset/Legendary Beasts.pksm`
+- `reset/Primo Eggs.pksm`
+- `reset/Red Gyarados.pksm`
+- `reset/Red.pksm`
+- `reset/Roamer Lati Full.pksm`
+- `reset/Roamer Lati Safe.pksm`
 - `reset/Shuckle.pksm`
+- `reset/Sinjoh Ruins.pksm`
+- `reset/Snorlax.pksm`
+- `reset/Spiked-Eared Pichu.pksm`
+- `reset/Sudowoodo.pksm`
+- `reset/Tyrogue.pksm`
+- `reset/Zapdos.pksm`
+- `Berry Pots Harvestable - 101.pksm`
+- `Berry Pots Harvestable - 255.pksm`
+- `Berry Pots Harvestable - 51.pksm`
+- `Clear Mystery Gift data.pksm`
+- `Fill Fashion Case.pksm`
+- `Give all ball seals 99x.pksm`
+- `Lotto ID Number - 37460.pksm`
+- `Max all Safari Zone object levels.pksm`
+- `Max money held by mother.pksm`
+- `Max Pokeathlon Points.pksm`
+- `Set max Battle Points.pksm`
+- `Set max Game Corner coins.pksm`
+- `Set max money.pksm`
+- `Unlock all Pokewalker Courses.pksm`
+- `Unlock Pokeathelon Hall of Fame.pksm`
+- `Water All Berries.pksm`
 </details>
 </details>
 
@@ -483,309 +483,309 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 <details>
 <summary>Black/White (B/W)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Season - Winter.pksm`
-- `Season - Spring.pksm`
-- `Season - Summer.pksm`
-- `Season - Autumn.pksm`
-- `Give All Musical Props.pksm`
-- `Empty Black City White Forest.pksm`
-- `Max Entree Level.pksm`
+- `daycare/Set 1,000,000 Exp gained.pksm`
+- `daycare/Set 1,640,000 Exp gained.pksm`
+- `daycare/Set 10,000 Exp gained.pksm`
+- `daycare/Set 100,000 Exp gained.pksm`
+- `daycare/Set 50,000 Exp gained.pksm`
+- `daycare/Set 500,000 Exp gained.pksm`
+- `dex/Complete.pksm`
+- `dex/Language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `dex/Unova owned.pksm`
+- `dex/Unova seen.pksm`
+- `illegal/Fill Dex - Complete.pksm`
+- `illegal/Give all berries 99x.pksm`
 - `illegal/Give all items 99x.pksm`
+- `items/Berries slot 1 x999.pksm`
+- `items/Give all berries 99x.pksm`
 - `items/Give all items 99x.pksm`
 - `items/Give all medicine 99x.pksm`
-- `illegal/Give all berries 99x.pksm`
-- `items/Give all berries 99x.pksm`
 - `items/Items slot 1 - Heart Scale x999.pksm`
 - `items/Items slot 1 - Max Repel x999.pksm`
 - `items/Items slot 1 - Pass Orb x999.pksm`
-- `powers/Items slot 1 - Pass Orb x65535.pksm`
+- `items/Items slot 1 x999.pksm`
 - `items/Medicine slot 1 - PP Max x999.pksm`
 - `items/Medicine slot 1 - Rare Candy x999.pksm`
-- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
-- `items/Items slot 1 x999.pksm`
 - `items/Medicine slot 1 x999.pksm`
-- `items/Berries slot 1 x999.pksm`
-- `dex/Language entries.pksm`
-- `dex/Unova seen.pksm`
-- `dex/Unova owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
-- `dex/Complete.pksm`
-- `illegal/Fill Dex - Complete.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `subway/Singles - 14.pksm`
+- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
+- `powers/Items slot 1 - Pass Orb x65535.pksm`
+- `reset/Cobalion Virizion Terrakion.pksm`
+- `reset/Darmanitan.pksm`
+- `reset/Dragonspiral Legend.pksm`
+- `reset/Elemental Monkey v2.pksm`
+- `reset/Elemental Monkey.pksm`
+- `reset/Final Riches Battle.pksm`
+- `reset/Fossil Choice.pksm`
+- `reset/Genesect Drives.pksm`
+- `reset/Geonet.pksm`
+- `reset/Initial Cynthia battle.pksm`
+- `reset/Kyurem.pksm`
+- `reset/Landorus.pksm`
+- `reset/Larvesta Egg.pksm`
+- `reset/Magikarp.pksm`
+- `reset/Relic Song Cutscene.pksm`
+- `reset/Starter.pksm`
+- `reset/Tornadus or Thundurus.pksm`
+- `reset/Victini.pksm`
+- `reset/Volcarona.pksm`
+- `reset/Zoroark.pksm`
+- `reset/Zorua.pksm`
 - `subway/Doubles - 14.pksm`
 - `subway/Multi - 14.pksm`
 - `subway/Multi Link - 14.pksm`
-- `subway/Super Singles - 42.pksm`
+- `subway/Singles - 14.pksm`
+- `subway/Skip to Last Battle.pksm`
+- `subway/Super Doubles - 196.pksm`
 - `subway/Super Doubles - 42.pksm`
-- `subway/Super Multi - 42.pksm`
-- `subway/Super Multi L - 42.pksm`
-- `subway/Super Singles - 98.pksm`
 - `subway/Super Doubles - 98.pksm`
+- `subway/Super Multi - 196.pksm`
+- `subway/Super Multi - 42.pksm`
 - `subway/Super Multi - 98.pksm`
+- `subway/Super Multi L - 196.pksm`
+- `subway/Super Multi L - 42.pksm`
 - `subway/Super Multi L - 98.pksm`
 - `subway/Super Singles - 196.pksm`
-- `subway/Super Doubles - 196.pksm`
-- `subway/Super Multi - 196.pksm`
-- `subway/Super Multi L - 196.pksm`
-- `subway/Skip to Last Battle.pksm`
+- `subway/Super Singles - 42.pksm`
+- `subway/Super Singles - 98.pksm`
 - `subway/Use 1st 3 Party PKMN.pksm`
 - `subway/Use Battle Box PKMN.pksm`
-- `reset/Geonet.pksm`
-- `reset/Victini.pksm`
-- `reset/Darmanitan.pksm`
-- `reset/Fossil Choice.pksm`
-- `reset/Starter.pksm`
-- `reset/Elemental Monkey.pksm`
-- `reset/Final Riches Battle.pksm`
-- `reset/Initial Cynthia battle.pksm`
-- `reset/Dragonspiral Legend.pksm`
-- `reset/Relic Song Cutscene.pksm`
-- `reset/Zorua.pksm`
-- `reset/Zoroark.pksm`
-- `reset/Tornadus or Thundurus.pksm`
-- `reset/Kyurem.pksm`
-- `reset/Larvesta Egg.pksm`
-- `reset/Magikarp.pksm`
-- `reset/Cobalion Virizion Terrakion.pksm`
-- `reset/Volcarona.pksm`
-- `reset/Landorus.pksm`
-- `reset/Genesect Drives.pksm`
-- `reset/Elemental Monkey v2.pksm`
 - `black-city-white-forest.c`
+- `Clear Mystery Gift data.pksm`
+- `Empty Black City White Forest.pksm`
+- `Give All Musical Props.pksm`
+- `Max Entree Level.pksm`
+- `Season - Autumn.pksm`
+- `Season - Spring.pksm`
+- `Season - Summer.pksm`
+- `Season - Winter.pksm`
+- `Set max Battle Points.pksm`
+- `Set max money.pksm`
 </details>
 
 <details>
 <summary>Black 2/White 2 (B2/W2)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Season - Winter.pksm`
-- `Season - Spring.pksm`
-- `Season - Summer.pksm`
-- `Season - Autumn.pksm`
-- `Join Avenue - Restock All Shops.pksm`
-- `Join Avenue - Lv9 All Shops.pksm`
-- `Join Avenue - 7 Day Promotion.pksm`
-- `Max Entree Level.pksm`
-- `Complete Pokestar Films.pksm`
-- `Unlock Champion Tournament.pksm`
-- `Unlock All PWT Tournaments.pksm`
+- `daycare/Set 1,000,000 Exp gained.pksm`
+- `daycare/Set 1,640,000 Exp gained.pksm`
+- `daycare/Set 10,000 Exp gained.pksm`
+- `daycare/Set 100,000 Exp gained.pksm`
+- `daycare/Set 50,000 Exp gained.pksm`
+- `daycare/Set 500,000 Exp gained.pksm`
+- `dex/Complete.pksm`
+- `dex/Language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `dex/Unova owned.pksm`
+- `dex/Unova seen.pksm`
+- `grotto/Abundant Field/Amoonguss - F.pksm`
+- `grotto/Abundant Field/Amoonguss - M.pksm`
+- `grotto/Abundant Field/Bronzor.pksm`
+- `grotto/Abundant Field/Vulpix - F.pksm`
+- `grotto/Abundant Field/Vulpix - M.pksm`
+- `grotto/Abundant Pond/Amoonguss - F.pksm`
+- `grotto/Abundant Pond/Amoonguss - M.pksm`
+- `grotto/Abundant Pond/Golduck - F.pksm`
+- `grotto/Abundant Pond/Golduck - M.pksm`
+- `grotto/Abundant Pond/Swablu - F.pksm`
+- `grotto/Abundant Pond/Swablu - M.pksm`
+- `grotto/Floccesy/Dunsparce - F.pksm`
+- `grotto/Floccesy/Dunsparce - M.pksm`
+- `grotto/Floccesy/Herdier - F.pksm`
+- `grotto/Floccesy/Herdier - M.pksm`
+- `grotto/Floccesy/Marill - F.pksm`
+- `grotto/Floccesy/Marill - M.pksm`
+- `grotto/Giant Chasm/Clefairy - F.pksm`
+- `grotto/Giant Chasm/Clefairy - M.pksm`
+- `grotto/Giant Chasm/Ditto.pksm`
+- `grotto/Giant Chasm/Metang.pksm`
+- `grotto/Giant Chasm/Sneasel - F.pksm`
+- `grotto/Giant Chasm/Sneasel - M.pksm`
+- `grotto/Lostlorn Forest/Combee - F.pksm`
+- `grotto/Lostlorn Forest/Combee - M.pksm`
+- `grotto/Lostlorn Forest/Heracross - F.pksm`
+- `grotto/Lostlorn Forest/Heracross - M.pksm`
+- `grotto/Lostlorn Forest/Leavanny - F.pksm`
+- `grotto/Lostlorn Forest/Leavanny - M.pksm`
+- `grotto/Lostlorn Forest/Pinsir - F.pksm`
+- `grotto/Lostlorn Forest/Pinsir - M.pksm`
+- `grotto/Pinwheel Ext/Bagon - F.pksm`
+- `grotto/Pinwheel Ext/Bagon - M.pksm`
+- `grotto/Pinwheel Ext/Hariyama - F.pksm`
+- `grotto/Pinwheel Ext/Hariyama - M.pksm`
+- `grotto/Pinwheel Ext/Medicham - F.pksm`
+- `grotto/Pinwheel Ext/Medicham - M.pksm`
+- `grotto/Pinwheel Ext/Poliwhirl - F.pksm`
+- `grotto/Pinwheel Ext/Poliwhirl - M.pksm`
+- `grotto/Pinwheel Int/Amoonguss - F.pksm`
+- `grotto/Pinwheel Int/Amoonguss - M.pksm`
+- `grotto/Pinwheel Int/Beedrill Butterfree - F.pksm`
+- `grotto/Pinwheel Int/Beedrill Butterfree - M.pksm`
+- `grotto/Pinwheel Int/Breloom - F.pksm`
+- `grotto/Pinwheel Int/Breloom - M.pksm`
+- `grotto/Pinwheel Int/Murkrow - F.pksm`
+- `grotto/Pinwheel Int/Murkrow - M.pksm`
+- `grotto/Route 13 NE/Drifloon - F.pksm`
+- `grotto/Route 13 NE/Drifloon - M.pksm`
+- `grotto/Route 13 NE/Foongus - F.pksm`
+- `grotto/Route 13 NE/Foongus - M.pksm`
+- `grotto/Route 13 NE/Spheal - F.pksm`
+- `grotto/Route 13 NE/Spheal - M.pksm`
+- `grotto/Route 13 W/Foongus - F.pksm`
+- `grotto/Route 13 W/Foongus - M.pksm`
+- `grotto/Route 13 W/Skorupi - F.pksm`
+- `grotto/Route 13 W/Skorupi - M.pksm`
+- `grotto/Route 13 W/Tangela - F.pksm`
+- `grotto/Route 13 W/Tangela - M.pksm`
+- `grotto/Route 18/Chatot - F.pksm`
+- `grotto/Route 18/Chatot - M.pksm`
+- `grotto/Route 18/Corsola - F.pksm`
+- `grotto/Route 18/Corsola - M.pksm`
+- `grotto/Route 18/Dragonite - F.pksm`
+- `grotto/Route 18/Dragonite - M.pksm`
+- `grotto/Route 18/Kingler - F.pksm`
+- `grotto/Route 18/Kingler - M.pksm`
+- `grotto/Route 2/Granbull - F.pksm`
+- `grotto/Route 2/Granbull - M.pksm`
+- `grotto/Route 2/Nidoran - F.pksm`
+- `grotto/Route 2/Nidoran - M.pksm`
+- `grotto/Route 2/Watchog - F.pksm`
+- `grotto/Route 2/Watchog - M.pksm`
+- `grotto/Route 22/Amoonguss - F.pksm`
+- `grotto/Route 22/Amoonguss - M.pksm`
+- `grotto/Route 22/Mienfoo - F.pksm`
+- `grotto/Route 22/Mienfoo - M.pksm`
+- `grotto/Route 22/Pelipper - F.pksm`
+- `grotto/Route 22/Pelipper - M.pksm`
+- `grotto/Route 23/Absol - F.pksm`
+- `grotto/Route 23/Absol - M.pksm`
+- `grotto/Route 23/Gligar - F.pksm`
+- `grotto/Route 23/Gligar - M.pksm`
+- `grotto/Route 23/Golduck - F.pksm`
+- `grotto/Route 23/Golduck - M.pksm`
+- `grotto/Route 23/Seviper - F.pksm`
+- `grotto/Route 23/Seviper - M.pksm`
+- `grotto/Route 23/Zangoose - F.pksm`
+- `grotto/Route 23/Zangoose - M.pksm`
+- `grotto/Route 3 Daycare/Manectric - F.pksm`
+- `grotto/Route 3 Daycare/Manectric - M.pksm`
+- `grotto/Route 3 Daycare/Pachirisu - F.pksm`
+- `grotto/Route 3 Daycare/Pachirisu - M.pksm`
+- `grotto/Route 3 Daycare/Zebstrika - F.pksm`
+- `grotto/Route 3 Daycare/Zebstrika - M.pksm`
+- `grotto/Route 3 Pond/Bibarel - F.pksm`
+- `grotto/Route 3 Pond/Bibarel - M.pksm`
+- `grotto/Route 3 Pond/Lombre - F.pksm`
+- `grotto/Route 3 Pond/Lombre - M.pksm`
+- `grotto/Route 3 Pond/Venonat - F.pksm`
+- `grotto/Route 3 Pond/Venonat - M.pksm`
+- `grotto/Route 5/Foongus - F.pksm`
+- `grotto/Route 5/Foongus - M.pksm`
+- `grotto/Route 5/Liepard - F.pksm`
+- `grotto/Route 5/Liepard - M.pksm`
+- `grotto/Route 5/Minccino - F.pksm`
+- `grotto/Route 5/Minccino - M.pksm`
+- `grotto/Route 6 North/Foongus - F.pksm`
+- `grotto/Route 6 North/Foongus - M.pksm`
+- `grotto/Route 6 North/Nosepass - F.pksm`
+- `grotto/Route 6 North/Nosepass - M.pksm`
+- `grotto/Route 6 North/Woobat - F.pksm`
+- `grotto/Route 6 North/Woobat - M.pksm`
+- `grotto/Route 6 South/Dunsparce - F.pksm`
+- `grotto/Route 6 South/Dunsparce - M.pksm`
+- `grotto/Route 6 South/Foongus - F.pksm`
+- `grotto/Route 6 South/Foongus - M.pksm`
+- `grotto/Route 6 South/Woobat - F.pksm`
+- `grotto/Route 6 South/Woobat - M.pksm`
+- `grotto/Route 7/Cubchoo - F.pksm`
+- `grotto/Route 7/Cubchoo - M.pksm`
+- `grotto/Route 7/Seviper - F.pksm`
+- `grotto/Route 7/Seviper - M.pksm`
+- `grotto/Route 7/Watchog - F.pksm`
+- `grotto/Route 7/Watchog - M.pksm`
+- `grotto/Route 7/Zangoose - F.pksm`
+- `grotto/Route 7/Zangoose - M.pksm`
+- `grotto/Route 9/Bouffalant - F.pksm`
+- `grotto/Route 9/Bouffalant - M.pksm`
+- `grotto/Route 9/Garbodor - F.pksm`
+- `grotto/Route 9/Garbodor - M.pksm`
+- `grotto/Route 9/Liepard - F.pksm`
+- `grotto/Route 9/Liepard - M.pksm`
+- `grotto/Route 9/Muk - F.pksm`
+- `grotto/Route 9/Muk - M.pksm`
+- `illegal/Fill Dex - Complete.pksm`
+- `illegal/Give all berries 99x.pksm`
 - `illegal/Give all items 99x.pksm`
+- `items/Berries slot 1 x99.pksm`
+- `items/Give all berries 99x.pksm`
 - `items/Give all items 99x.pksm`
 - `items/Give all medicine 99x.pksm`
-- `illegal/Give all berries 99x.pksm`
-- `items/Give all berries 99x.pksm`
-- `items/Items slot 1 x999.pksm`
 - `items/Items slot 1 - Heart Scale x999.pksm`
 - `items/Items slot 1 - Max Repel x999.pksm`
 - `items/Items slot 1 - Pass Orb x999.pksm`
-- `powers/Items slot 1 - Pass Orb x65535.pksm`
+- `items/Items slot 1 x999.pksm`
 - `items/Items slots 1-4 - Shards x999.pksm`
-- `items/Medicine slot 1 x999.pksm`
 - `items/Medicine slot 1 - PP Max x999.pksm`
 - `items/Medicine slot 1 - Rare Candy x999.pksm`
+- `items/Medicine slot 1 x999.pksm`
 - `items/Medicine slots 1-6 - stat vitamins x999.pksm`
-- `items/Berries slot 1 x99.pksm`
-- `reset/Shiny Haxorus.pksm`
-- `reset/All Legendaries.pksm`
-- `dex/Language entries.pksm`
-- `dex/Unova seen.pksm`
-- `dex/Unova owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
-- `dex/Complete.pksm`
-- `illegal/Fill Dex - Complete.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `subway/Singles streak - 14.pksm`
-- `subway/Doubles streak - 14.pksm`
-- `subway/Multi streak - 14.pksm`
-- `subway/Multi Link streak - 14.pksm`
-- `subway/Super Singles streak - 42.pksm`
-- `subway/Super Doubles streak - 42.pksm`
-- `subway/Super Multi streak - 42.pksm`
-- `subway/Super Multi L streak - 42.pksm`
-- `subway/Super Singles streak - 98.pksm`
-- `subway/Super Doubles streak - 98.pksm`
-- `subway/Super Multi streak - 98.pksm`
-- `subway/Super Multi L streak - 98.pksm`
-- `subway/Super Singles streak - 196.pksm`
-- `subway/Super Doubles streak - 196.pksm`
-- `subway/Super Multi streak - 196.pksm`
-- `subway/Super Multi L streak - 196.pksm`
-- `subway/Skip to Last Battle.pksm`
-- `subway/Use 1st 3 Party PKMN.pksm`
-- `subway/Use Battle Box PKMN.pksm`
-- `grotto/Floccesy/Dunsparce - M.pksm`
-- `grotto/Floccesy/Dunsparce - F.pksm`
-- `grotto/Floccesy/Herdier - M.pksm`
-- `grotto/Floccesy/Herdier - F.pksm`
-- `grotto/Floccesy/Marill - M.pksm`
-- `grotto/Floccesy/Marill - F.pksm`
-- `grotto/Route 5/Minccino - M.pksm`
-- `grotto/Route 5/Minccino - F.pksm`
-- `grotto/Route 5/Liepard - M.pksm`
-- `grotto/Route 5/Liepard - F.pksm`
-- `grotto/Route 5/Foongus - M.pksm`
-- `grotto/Route 5/Foongus - F.pksm`
-- `grotto/Lostlorn Forest/Pinsir - M.pksm`
-- `grotto/Lostlorn Forest/Pinsir - F.pksm`
-- `grotto/Lostlorn Forest/Heracross - M.pksm`
-- `grotto/Lostlorn Forest/Heracross - F.pksm`
-- `grotto/Lostlorn Forest/Leavanny - M.pksm`
-- `grotto/Lostlorn Forest/Leavanny - F.pksm`
-- `grotto/Lostlorn Forest/Combee - M.pksm`
-- `grotto/Lostlorn Forest/Combee - F.pksm`
-- `grotto/Route 6 South/Dunsparce - M.pksm`
-- `grotto/Route 6 South/Dunsparce - F.pksm`
-- `grotto/Route 6 South/Woobat - M.pksm`
-- `grotto/Route 6 South/Woobat - F.pksm`
-- `grotto/Route 6 South/Foongus - M.pksm`
-- `grotto/Route 6 South/Foongus - F.pksm`
-- `grotto/Route 6 North/Nosepass - M.pksm`
-- `grotto/Route 6 North/Nosepass - F.pksm`
-- `grotto/Route 6 North/Woobat - M.pksm`
-- `grotto/Route 6 North/Woobat - F.pksm`
-- `grotto/Route 6 North/Foongus - M.pksm`
-- `grotto/Route 6 North/Foongus - F.pksm`
-- `grotto/Route 7/Cubchoo - M.pksm`
-- `grotto/Route 7/Cubchoo - F.pksm`
-- `grotto/Route 7/Watchog - M.pksm`
-- `grotto/Route 7/Watchog - F.pksm`
-- `grotto/Route 7/Zangoose - M.pksm`
-- `grotto/Route 7/Zangoose - F.pksm`
-- `grotto/Route 7/Seviper - M.pksm`
-- `grotto/Route 7/Seviper - F.pksm`
-- `grotto/Route 13 W/Skorupi - M.pksm`
-- `grotto/Route 13 W/Skorupi - F.pksm`
-- `grotto/Route 13 W/Tangela - M.pksm`
-- `grotto/Route 13 W/Tangela - F.pksm`
-- `grotto/Route 13 W/Foongus - M.pksm`
-- `grotto/Route 13 W/Foongus - F.pksm`
-- `grotto/Route 13 NE/Spheal - M.pksm`
-- `grotto/Route 13 NE/Spheal - F.pksm`
-- `grotto/Route 13 NE/Drifloon - M.pksm`
-- `grotto/Route 13 NE/Drifloon - F.pksm`
-- `grotto/Route 13 NE/Foongus - M.pksm`
-- `grotto/Route 13 NE/Foongus - F.pksm`
-- `grotto/Route 9/Bouffalant - M.pksm`
-- `grotto/Route 9/Bouffalant - F.pksm`
-- `grotto/Route 9/Muk - M.pksm`
-- `grotto/Route 9/Muk - F.pksm`
-- `grotto/Route 9/Garbodor - M.pksm`
-- `grotto/Route 9/Garbodor - F.pksm`
-- `grotto/Route 9/Liepard - M.pksm`
-- `grotto/Route 9/Liepard - F.pksm`
-- `grotto/Giant Chasm/Ditto.pksm`
-- `grotto/Giant Chasm/Metang.pksm`
-- `grotto/Giant Chasm/Sneasel - M.pksm`
-- `grotto/Giant Chasm/Sneasel - F.pksm`
-- `grotto/Giant Chasm/Clefairy - M.pksm`
-- `grotto/Giant Chasm/Clefairy - F.pksm`
-- `grotto/Route 22/Mienfoo - M.pksm`
-- `grotto/Route 22/Mienfoo - F.pksm`
-- `grotto/Route 22/Pelipper - M.pksm`
-- `grotto/Route 22/Pelipper - F.pksm`
-- `grotto/Route 22/Amoonguss - M.pksm`
-- `grotto/Route 22/Amoonguss - F.pksm`
-- `grotto/Route 23/Gligar - M.pksm`
-- `grotto/Route 23/Gligar - F.pksm`
-- `grotto/Route 23/Golduck - M.pksm`
-- `grotto/Route 23/Golduck - F.pksm`
-- `grotto/Route 23/Absol - M.pksm`
-- `grotto/Route 23/Absol - F.pksm`
-- `grotto/Route 23/Zangoose - M.pksm`
-- `grotto/Route 23/Zangoose - F.pksm`
-- `grotto/Route 23/Seviper - M.pksm`
-- `grotto/Route 23/Seviper - F.pksm`
-- `grotto/Abundant Field/Vulpix - M.pksm`
-- `grotto/Abundant Field/Vulpix - F.pksm`
-- `grotto/Abundant Field/Bronzor.pksm`
-- `grotto/Abundant Field/Amoonguss - M.pksm`
-- `grotto/Abundant Field/Amoonguss - F.pksm`
-- `grotto/Abundant Pond/Swablu - M.pksm`
-- `grotto/Abundant Pond/Swablu - F.pksm`
-- `grotto/Abundant Pond/Golduck - M.pksm`
-- `grotto/Abundant Pond/Golduck - F.pksm`
-- `grotto/Abundant Pond/Amoonguss - M.pksm`
-- `grotto/Abundant Pond/Amoonguss - F.pksm`
-- `grotto/Pinwheel Int/Murkrow - M.pksm`
-- `grotto/Pinwheel Int/Murkrow - F.pksm`
-- `grotto/Pinwheel Int/Beedrill Butterfree - M.pksm`
-- `grotto/Pinwheel Int/Beedrill Butterfree - F.pksm`
-- `grotto/Pinwheel Int/Amoonguss - M.pksm`
-- `grotto/Pinwheel Int/Amoonguss - F.pksm`
-- `grotto/Pinwheel Int/Breloom - M.pksm`
-- `grotto/Pinwheel Int/Breloom - F.pksm`
-- `grotto/Pinwheel Ext/Poliwhirl - M.pksm`
-- `grotto/Pinwheel Ext/Poliwhirl - F.pksm`
-- `grotto/Pinwheel Ext/Bagon - M.pksm`
-- `grotto/Pinwheel Ext/Bagon - F.pksm`
-- `grotto/Pinwheel Ext/Medicham - M.pksm`
-- `grotto/Pinwheel Ext/Medicham - F.pksm`
-- `grotto/Pinwheel Ext/Hariyama - M.pksm`
-- `grotto/Pinwheel Ext/Hariyama - F.pksm`
-- `grotto/Route 3 Daycare/Zebstrika - M.pksm`
-- `grotto/Route 3 Daycare/Zebstrika - F.pksm`
-- `grotto/Route 3 Daycare/Manectric - M.pksm`
-- `grotto/Route 3 Daycare/Manectric - F.pksm`
-- `grotto/Route 3 Daycare/Pachirisu - M.pksm`
-- `grotto/Route 3 Daycare/Pachirisu - F.pksm`
-- `grotto/Route 3 Pond/Lombre - M.pksm`
-- `grotto/Route 3 Pond/Lombre - F.pksm`
-- `grotto/Route 3 Pond/Venonat - M.pksm`
-- `grotto/Route 3 Pond/Venonat - F.pksm`
-- `grotto/Route 3 Pond/Bibarel - M.pksm`
-- `grotto/Route 3 Pond/Bibarel - F.pksm`
-- `grotto/Route 2/Granbull - M.pksm`
-- `grotto/Route 2/Granbull - F.pksm`
-- `grotto/Route 2/Nidoran - M.pksm`
-- `grotto/Route 2/Nidoran - F.pksm`
-- `grotto/Route 2/Watchog - M.pksm`
-- `grotto/Route 2/Watchog - F.pksm`
-- `grotto/Route 18/Dragonite - M.pksm`
-- `grotto/Route 18/Dragonite - F.pksm`
-- `grotto/Route 18/Chatot - M.pksm`
-- `grotto/Route 18/Chatot - F.pksm`
-- `grotto/Route 18/Kingler - M.pksm`
-- `grotto/Route 18/Kingler - F.pksm`
-- `grotto/Route 18/Corsola - M.pksm`
-- `grotto/Route 18/Corsola - F.pksm`
-- `reset/N and Shadow Triad battles.pksm`
-- `reset/Geonet.pksm`
+- `powers/Items slot 1 - Pass Orb x65535.pksm`
 - `reset/Alder Battle v2.pksm`
+- `reset/All Legendaries.pksm`
+- `reset/Benga's Dragon.pksm`
 - `reset/Bianca Battle.pksm`
 - `reset/Cheren Battle.pksm`
-- `reset/Most Memory Link Cutscenes.pksm`
-- `reset/Reshiram or Zekrom.pksm`
-- `reset/Kyurem.pksm`
 - `reset/Cobalion, Virizion, Terrakion.pksm`
-- `reset/Dreamyard Lati.pksm`
-- `reset/Lake Guardians, Regis.pksm`
 - `reset/Cresselia & Heatran.pksm`
-- `reset/Volcarona.pksm`
-- `reset/Benga's Dragon.pksm`
-- `reset/Relic Song.pksm`
-- `reset/Genesect Drives.pksm`
+- `reset/Dreamyard Lati.pksm`
 - `reset/Eevee.pksm`
 - `reset/Fossil Choice.pksm`
+- `reset/Genesect Drives.pksm`
+- `reset/Geonet.pksm`
+- `reset/Kyurem.pksm`
+- `reset/Lake Guardians, Regis.pksm`
+- `reset/Most Memory Link Cutscenes.pksm`
+- `reset/N and Shadow Triad battles.pksm`
+- `reset/Relic Song.pksm`
+- `reset/Reshiram or Zekrom.pksm`
+- `reset/Shiny Haxorus.pksm`
+- `reset/Volcarona.pksm`
+- `subway/Doubles streak - 14.pksm`
+- `subway/Multi Link streak - 14.pksm`
+- `subway/Multi streak - 14.pksm`
+- `subway/Singles streak - 14.pksm`
+- `subway/Skip to Last Battle.pksm`
+- `subway/Super Doubles streak - 196.pksm`
+- `subway/Super Doubles streak - 42.pksm`
+- `subway/Super Doubles streak - 98.pksm`
+- `subway/Super Multi L streak - 196.pksm`
+- `subway/Super Multi L streak - 42.pksm`
+- `subway/Super Multi L streak - 98.pksm`
+- `subway/Super Multi streak - 196.pksm`
+- `subway/Super Multi streak - 42.pksm`
+- `subway/Super Multi streak - 98.pksm`
+- `subway/Super Singles streak - 196.pksm`
+- `subway/Super Singles streak - 42.pksm`
+- `subway/Super Singles streak - 98.pksm`
+- `subway/Use 1st 3 Party PKMN.pksm`
+- `subway/Use Battle Box PKMN.pksm`
+- `Clear Mystery Gift data.pksm`
+- `Complete Pokestar Films.pksm`
 - `dream-radar-redirect.c`
+- `Join Avenue - 7 Day Promotion.pksm`
+- `Join Avenue - Lv9 All Shops.pksm`
+- `Join Avenue - Restock All Shops.pksm`
 - `key-system.c`
+- `Max Entree Level.pksm`
+- `Season - Autumn.pksm`
+- `Season - Spring.pksm`
+- `Season - Summer.pksm`
+- `Season - Winter.pksm`
+- `Set max Battle Points.pksm`
+- `Set max money.pksm`
+- `Unlock All PWT Tournaments.pksm`
+- `Unlock Champion Tournament.pksm`
 - `World Tournament Injector.c`
 </details>
 </details>
@@ -796,183 +796,183 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 <details>
 <summary>X/Y</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Style Points.pksm`
-- `Set max Battle Points.pksm`
-- `Set max current Pokemiles.pksm`
-- `Refill O-Power energy.pksm`
-- `Unlock all lv1-3 O-Powers.pksm`
+- `daycare/Set 1,000,000 Exp gained.pksm`
+- `daycare/Set 1,640,000 Exp gained.pksm`
+- `daycare/Set 10,000 Exp gained.pksm`
+- `daycare/Set 100,000 Exp gained.pksm`
+- `daycare/Set 50,000 Exp gained.pksm`
+- `daycare/Set 500,000 Exp gained.pksm`
+- `dex/Complete.pksm`
+- `dex/Kalos owned.pksm`
+- `dex/Kalos seen.pksm`
+- `dex/Language entries.pksm`
+- `dex/National owned - migrated.pksm`
+- `dex/National owned - native.pksm`
+- `dex/National seen.pksm`
+- `illegal/Fill Dex - Complete.pksm`
+- `illegal/Give all items 99x.pksm`
 - `illegal/Unlock all O-Powers.pksm`
-- `Unlock all Player Clothing.pksm`
-- `Supreme Honor Pokepuffs.pksm`
-- `Battle Chateau - become Grand Duke or Dutchess.pksm`
-- `Pokemon Link enabled.pksm`
-- `Pokemon Link - Bank Celebi.pksm`
-- `Pokemon Link - HA Johto Starters.pksm`
-- `Pokemon Link - HA Regi Trio.pksm`
-- `Pokemon Link - Demo Glalie.pksm`
-- `Pokemon Link - Demo Steelix.pksm`
-- `Pokemon Link - BP & Pokemiles.pksm`
-- `Set Kanto bird - Articuno.pksm`
-- `Set Kanto bird - Zapdos.pksm`
-- `Set Kanto bird - Moltres.pksm`
-- `Set Kanto bird - 10 Encounters.pksm`
-- `inject/ITA rBreedingDitto.pksm`
-- `inject/SPA rBreedingDitto.pksm`
 - `inject/10th Anniversary.pksm`
 - `inject/Colosseum.pksm`
 - `inject/Dream Radar.pksm`
 - `inject/Entree Forest.pksm`
+- `inject/ITA rBreedingDitto.pksm`
 - `inject/KOR events.pksm`
 - `inject/N's Pokemon.pksm`
 - `inject/Oblivia Deoxys.pksm`
+- `inject/SPA rBreedingDitto.pksm`
 - `inject/XD.pksm`
+- `items/Berry Pouch slot 1 x999.pksm`
 - `items/Give all berries 99x.pksm`
 - `items/Give all items 99x.pksm`
-- `illegal/Give all items 99x.pksm`
 - `items/Give all medicines 99x.pksm`
+- `items/Item Pouch slot 1 x999.pksm`
 - `items/Items slot 1 - Heart Scale x999.pksm`
 - `items/Items slot 1 - Max Repel x999.pksm`
+- `items/Medicine Pouch slot 1 x999.pksm`
 - `items/Medicine slot 1 - PP Max x999.pksm`
 - `items/Medicine slot 1 - Rare Candy x999.pksm`
 - `items/Medicine slots 1-6 - stat vitamins x999.pksm`
-- `items/Item Pouch slot 1 x999.pksm`
-- `items/Medicine Pouch slot 1 x999.pksm`
-- `items/Berry Pouch slot 1 x999.pksm`
-- `dex/Language entries.pksm`
-- `dex/Kalos seen.pksm`
-- `dex/Kalos owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned - migrated.pksm`
-- `dex/National owned - native.pksm`
-- `dex/Complete.pksm`
-- `illegal/Fill Dex - Complete.pksm`
-- `maison/Singles - 19.pksm`
 - `maison/Doubles - 19.pksm`
-- `maison/Triples - 19.pksm`
-- `maison/Rotation - 19.pksm`
 - `maison/Multi - 19.pksm`
-- `maison/Super Singles - 49.pksm`
-- `maison/Super Doubles - 49.pksm`
-- `maison/Super Triples - 49.pksm`
-- `maison/Super Rotation - 49.pksm`
-- `maison/Super Multi - 49.pksm`
-- `maison/Super Singles - 99.pksm`
-- `maison/Super Doubles - 99.pksm`
-- `maison/Super Triples - 99.pksm`
-- `maison/Super Rotation - 99.pksm`
-- `maison/Super Multi - 99.pksm`
-- `maison/Super Singles - 199.pksm`
+- `maison/Rotation - 19.pksm`
+- `maison/Singles - 19.pksm`
 - `maison/Super Doubles - 199.pksm`
-- `maison/Super Triples - 199.pksm`
-- `maison/Super Rotation - 199.pksm`
+- `maison/Super Doubles - 49.pksm`
+- `maison/Super Doubles - 99.pksm`
 - `maison/Super Multi - 199.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `reset/Mewtwo and Zygarde.pksm`
-- `reset/Legendary birds.pksm`
+- `maison/Super Multi - 49.pksm`
+- `maison/Super Multi - 99.pksm`
+- `maison/Super Rotation - 199.pksm`
+- `maison/Super Rotation - 49.pksm`
+- `maison/Super Rotation - 99.pksm`
+- `maison/Super Singles - 199.pksm`
+- `maison/Super Singles - 49.pksm`
+- `maison/Super Singles - 99.pksm`
+- `maison/Super Triples - 199.pksm`
+- `maison/Super Triples - 49.pksm`
+- `maison/Super Triples - 99.pksm`
+- `maison/Triples - 19.pksm`
 - `reset/Berry Shop.pksm`
-- `reset/Snorlax.pksm`
-- `reset/Lucario.pksm`
 - `reset/Lapras.pksm`
+- `reset/Legendary birds.pksm`
+- `reset/Lucario.pksm`
+- `reset/Mewtwo and Zygarde.pksm`
+- `reset/Snorlax.pksm`
+- `Battle Chateau - become Grand Duke or Dutchess.pksm`
+- `Clear Mystery Gift data.pksm`
 - `friend-safari.c`
+- `Pokemon Link - Bank Celebi.pksm`
+- `Pokemon Link - BP & Pokemiles.pksm`
+- `Pokemon Link - Demo Glalie.pksm`
+- `Pokemon Link - Demo Steelix.pksm`
+- `Pokemon Link - HA Johto Starters.pksm`
+- `Pokemon Link - HA Regi Trio.pksm`
+- `Pokemon Link enabled.pksm`
+- `Refill O-Power energy.pksm`
+- `Set Kanto bird - 10 Encounters.pksm`
+- `Set Kanto bird - Articuno.pksm`
+- `Set Kanto bird - Moltres.pksm`
+- `Set Kanto bird - Zapdos.pksm`
+- `Set max Battle Points.pksm`
+- `Set max current Pokemiles.pksm`
+- `Set max money.pksm`
+- `Set max Style Points.pksm`
+- `Supreme Honor Pokepuffs.pksm`
+- `Unlock all lv1-3 O-Powers.pksm`
+- `Unlock all Player Clothing.pksm`
 </details>
 
 <details>
 <summary>Omega Ruby/Alpha Sapphire (OR/AS)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Set max Current Pokemiles.pksm`
-- `Refill O-Power energy.pksm`
-- `Unlock all lv1-3 O-Powers.pksm`
+- `daycare/Set 1,000,000 Exp gained.pksm`
+- `daycare/Set 1,640,000 Exp gained.pksm`
+- `daycare/Set 10,000 Exp gained.pksm`
+- `daycare/Set 100,000 Exp gained.pksm`
+- `daycare/Set 50,000 Exp gained.pksm`
+- `daycare/Set 500,000 Exp gained.pksm`
+- `dex/Complete.pksm`
+- `dex/Hoenn owned.pksm`
+- `dex/Hoenn seen.pksm`
+- `dex/Language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `illegal/Fill Dex - Complete.pksm`
+- `illegal/Give all items 99x.pksm`
+- `illegal/Max DexNav levels - Complete.pksm`
 - `illegal/Unlock all O-Powers.pksm`
-- `All Mirage Forests.pksm`
-- `All Mirage Caves.pksm`
-- `All Mirage Islands.pksm`
-- `All Mirage Mountains.pksm`
-- `Supreme Honor Pokepuffs.pksm`
-- `Pokemon Link enabled.pksm`
-- `Pokemon Link - Bank Celebi.pksm`
-- `Pokemon Link - HA Johto Starters.pksm`
-- `Pokemon Link - HA Regi Trio.pksm`
-- `Pokemon Link - Demo Glalie.pksm`
-- `Pokemon Link - Demo Steelix.pksm`
-- `Pokemon Link - 9999 BP & 9999 Pokemiles.pksm`
-- `Unlock Battle Resort Fly Location.pksm`
-- `Max Volcanic Ash.pksm`
-- `inject/ITA rBreedingDitto.pksm`
-- `inject/SPA rBreedingDitto.pksm`
 - `inject/10th Anniversary.pksm`
 - `inject/Colosseum.pksm`
 - `inject/Dream Radar.pksm`
 - `inject/Entree Forest.pksm`
+- `inject/ITA rBreedingDitto.pksm`
 - `inject/KOR events.pksm`
 - `inject/N's Pokemon.pksm`
 - `inject/Oblivia Deoxys.pksm`
+- `inject/SPA rBreedingDitto.pksm`
 - `inject/XD.pksm`
-- `reset/All legendaries.pksm`
-- `reset/Delta Episode.pksm`
+- `items/Berries slot 1 x999.pksm`
 - `items/Give all berries 99x.pksm`
 - `items/Give all items 99x.pksm`
-- `illegal/Give all items 99x.pksm`
 - `items/Give all medicines 99x.pksm`
 - `items/Items slot 1 - Heart Scale x999.pksm`
 - `items/Items slot 1 - Max Repel x999.pksm`
 - `items/Items slot 1 x999.pksm`
 - `items/Medicine slot 1 - PP Max x999.pksm`
 - `items/Medicine slot 1 - Rare Candy x999.pksm`
-- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
 - `items/Medicine slot 1 x999.pksm`
-- `items/Berries slot 1 x999.pksm`
-- `dex/Language entries.pksm`
-- `dex/Hoenn seen.pksm`
-- `dex/Hoenn owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
-- `dex/Complete.pksm`
-- `illegal/Fill Dex - Complete.pksm`
-- `illegal/Max DexNav levels - Complete.pksm`
-- `maison/Singles streak - 19.pksm`
+- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
 - `maison/Doubles streak - 19.pksm`
-- `maison/Triples streak - 19.pksm`
-- `maison/Rotation streak - 19.pksm`
 - `maison/Multi streak - 19.pksm`
-- `maison/Super Singles streak - 49.pksm`
-- `maison/Super Singles streak - 99.pksm`
-- `maison/Super Singles streak - 199.pksm`
+- `maison/Rotation streak - 19.pksm`
+- `maison/Singles streak - 19.pksm`
+- `maison/Super Doubles streak - 199.pksm`
 - `maison/Super Doubles streak - 49.pksm`
 - `maison/Super Doubles streak - 99.pksm`
-- `maison/Super Doubles streak - 199.pksm`
-- `maison/Super Triples streak - 49.pksm`
-- `maison/Super Triples streak - 99.pksm`
-- `maison/Super Triples streak - 199.pksm`
+- `maison/Super Multi streak - 199.pksm`
+- `maison/Super Multi streak - 49.pksm`
+- `maison/Super Multi streak - 99.pksm`
+- `maison/Super Rotation streak - 199.pksm`
 - `maison/Super Rotation streak - 49.pksm`
 - `maison/Super Rotation streak - 99.pksm`
-- `maison/Super Rotation streak - 199.pksm`
-- `maison/Super Multi streak - 99.pksm`
-- `maison/Super Multi streak - 49.pksm`
-- `maison/Super Multi streak - 199.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `reset/Spiritomb.pksm`
+- `maison/Super Singles streak - 199.pksm`
+- `maison/Super Singles streak - 49.pksm`
+- `maison/Super Singles streak - 99.pksm`
+- `maison/Super Triples streak - 199.pksm`
+- `maison/Super Triples streak - 49.pksm`
+- `maison/Super Triples streak - 99.pksm`
+- `maison/Triples streak - 19.pksm`
+- `reset/All legendaries.pksm`
 - `reset/Beldum.pksm`
+- `reset/Berry Master's Wife's Berries.pksm`
 - `reset/Castform.pksm`
 - `reset/Cosplay Pikachu.pksm`
-- `reset/Fossil Choice.pksm`
-- `reset/Berry Master's Wife's Berries.pksm`
-- `reset/Lavaridge Eggs.pksm`
+- `reset/Delta Episode.pksm`
 - `reset/Demo Glalie & Steelix.pksm`
+- `reset/Fossil Choice.pksm`
+- `reset/Lavaridge Eggs.pksm`
+- `reset/Spiritomb.pksm`
+- `All Mirage Caves.pksm`
+- `All Mirage Forests.pksm`
+- `All Mirage Islands.pksm`
+- `All Mirage Mountains.pksm`
+- `Clear Mystery Gift data.pksm`
+- `Max Volcanic Ash.pksm`
+- `Pokemon Link - 9999 BP & 9999 Pokemiles.pksm`
+- `Pokemon Link - Bank Celebi.pksm`
+- `Pokemon Link - Demo Glalie.pksm`
+- `Pokemon Link - Demo Steelix.pksm`
+- `Pokemon Link - HA Johto Starters.pksm`
+- `Pokemon Link - HA Regi Trio.pksm`
+- `Pokemon Link enabled.pksm`
+- `Refill O-Power energy.pksm`
+- `Set max Battle Points.pksm`
+- `Set max Current Pokemiles.pksm`
+- `Set max money.pksm`
+- `Supreme Honor Pokepuffs.pksm`
+- `Unlock all lv1-3 O-Powers.pksm`
+- `Unlock Battle Resort Fly Location.pksm`
 </details>
 </details>
 
@@ -984,38 +984,31 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 <details>
 <summary>Sun/Moon (S/M)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Set max Festival Coins.pksm`
-- `Set max Camera Shots.pksm`
-- `Set max Thumbs Up.pksm`
-- `Set max Camera Version.pksm`
-- `Set all Zygarde Cells (cores not included).pksm`
-- `Set All Zygarde Core Moves.pksm`
-- `10 Zygarde Cells.pksm`
-- `50 Zygarde Cells.pksm`
-- `100 Zygarde Cells.pksm`
-- `999 Zygarde Cells.pksm`
-- `All Pokebeans.pksm`
-- `Battle Royal - Master.pksm`
-- `inject/ITA rBreedingDitto.pksm`
-- `inject/SPA rBreedingDitto.pksm`
+- `dex/Alola owned.pksm`
+- `dex/Alola seen.pksm`
+- `dex/Complete.pksm`
+- `dex/language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `illegal/All Berries 99x.pksm`
+- `illegal/All Items 99x.pksm`
+- `illegal/All Medicine 99x.pksm`
+- `illegal/Fill Dex - Complete.pksm`
 - `inject/10th Anniversary.pksm`
 - `inject/Colosseum.pksm`
 - `inject/Dream Radar.pksm`
 - `inject/Entree Forest.pksm`
+- `inject/ITA rBreedingDitto.pksm`
 - `inject/KOR events.pksm`
 - `inject/N's Pokemon.pksm`
 - `inject/Oblivia Deoxys.pksm`
+- `inject/SPA rBreedingDitto.pksm`
 - `inject/XD.pksm`
-- `items/All Items 99x.pksm`
-- `illegal/All Items 99x.pksm`
-- `items/All Medicine 99x.pksm`
-- `illegal/All Medicine 99x.pksm`
 - `items/All Berries 99x.pksm`
-- `illegal/All Berries 99x.pksm`
+- `items/All Items 99x.pksm`
+- `items/All Medicine 99x.pksm`
 - `items/All Z-Crystals Owned.pksm`
+- `items/Berries slot 1 x897-960.pksm`
 - `items/Items slot 1 - Beast Ball x999.pksm`
 - `items/Items slot 1 - Bottle Cap x999.pksm`
 - `items/Items slot 1 - Fast Ball x999.pksm`
@@ -1035,14 +1028,6 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `items/Medicine slot 1 - Rare Candy x999.pksm`
 - `items/Medicine slots 1-6 - stat vitamins x999.pksm`
 - `items/Medicines slot 1 x897-960.pksm`
-- `items/Berries slot 1 x897-960.pksm`
-- `dex/language entries.pksm`
-- `dex/Alola owned.pksm`
-- `dex/Alola seen.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
-- `dex/Complete.pksm`
-- `illegal/Fill Dex - Complete.pksm`
 - `plaza/Restock Items & Services.pksm`
 - `plaza/Shop 6 Tent Bonus 1 +++GTS.pksm`
 - `plaza/Shop 6 Tent Bonus 2 +++Wonder Trade.pksm`
@@ -1051,67 +1036,80 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `plaza/Shop 6 Tent Bonus 5 +++Missions.pksm`
 - `plaza/Shop 6 Tent Bonus 6 +++Lottery Shops.pksm`
 - `plaza/Shop 6 Tent Bonus 7 +++Haunted House.pksm`
-- `tree/Singles streak - 19.pksm`
-- `tree/Doubles streak - 19.pksm`
-- `tree/Multi streak - 19.pksm`
-- `tree/Super Singles streak - 49.pksm`
-- `tree/Super Doubles streak - 49.pksm`
-- `tree/Super Multi streak - 49.pksm`
-- `tree/Receive all prizes.pksm`
-- `reset/Type Null.pksm`
-- `reset/Red and Blue.pksm`
-- `reset/Gamefreak Battle.pksm`
-- `reset/Cosmog.pksm`
-- `reset/Magearna.pksm`
 - `reset/Aerodactyl.pksm`
+- `reset/Cosmog.pksm`
+- `reset/Daycare Eevee Egg.pksm`
+- `reset/Gamefreak Battle.pksm`
+- `reset/Magearna.pksm`
 - `reset/Porygon.pksm`
-- `reset/Tapu Koko.pksm`
+- `reset/Red and Blue.pksm`
 - `reset/Tapu Bulu.pksm`
 - `reset/Tapu Fini.pksm`
+- `reset/Tapu Koko.pksm`
 - `reset/Tapu Lele.pksm`
-- `reset/Daycare Eevee Egg.pksm`
+- `reset/Type Null.pksm`
+- `tree/Doubles streak - 19.pksm`
+- `tree/Multi streak - 19.pksm`
+- `tree/Receive all prizes.pksm`
+- `tree/Singles streak - 19.pksm`
+- `tree/Super Doubles streak - 49.pksm`
+- `tree/Super Multi streak - 49.pksm`
+- `tree/Super Singles streak - 49.pksm`
+- `10 Zygarde Cells.pksm`
+- `100 Zygarde Cells.pksm`
+- `50 Zygarde Cells.pksm`
+- `999 Zygarde Cells.pksm`
+- `All Pokebeans.pksm`
+- `Battle Royal - Master.pksm`
+- `Clear Mystery Gift data.pksm`
+- `Set all Zygarde Cells (cores not included).pksm`
+- `Set All Zygarde Core Moves.pksm`
+- `Set max Battle Points.pksm`
+- `Set max Camera Shots.pksm`
+- `Set max Camera Version.pksm`
+- `Set max Festival Coins.pksm`
+- `Set max money.pksm`
+- `Set max Thumbs Up.pksm`
 </details>
 
 <details>
 <summary>Ultra Sun/Ultra Moon (US/UM)</summary>
 
-- `Clear Mystery Gift data.pksm`
-- `Set max money.pksm`
-- `Set max Battle Points.pksm`
-- `Set max Festival Coins.pksm`
-- `Set Island Points to 100.pksm`
-- `Set max Mantine Surf Scores.pksm`
-- `Set 100 hatched eggs.pksm`
-- `Set max Camera Shots.pksm`
-- `Set max Thumbs Up.pksm`
-- `Set max Camera Version.pksm`
-- `Set Moon time.pksm`
-- `Set Sun time.pksm`
-- `All Pokebeans.pksm`
-- `10 Zygarde Cells.pksm`
-- `50 Zygarde Cells.pksm`
-- `100 Zygarde Cells.pksm`
-- `999 Zygarde Cells.pksm`
-- `Battle Royal - Master.pksm`
-- `inject/ITA rBreedingDitto.pksm`
-- `inject/SPA rBreedingDitto.pksm`
+- `agency/0 Battles.pksm`
+- `agency/12 Battles.pksm`
+- `agency/14 Battles.pksm`
+- `agency/3 Battles.pksm`
+- `agency/6 Battles.pksm`
+- `agency/9 Battles.pksm`
+- `agency/Rank 49.pksm`
+- `agency/Rank 50.pksm`
+- `dex/Alola owned.pksm`
+- `dex/Alola seen.pksm`
+- `dex/Complete.pksm`
+- `dex/Language entries.pksm`
+- `dex/National owned.pksm`
+- `dex/National seen.pksm`
+- `illegal/All Berries 99x.pksm`
+- `illegal/All Items 99x.pksm`
+- `illegal/All Medicine 99x.pksm`
+- `illegal/Fill Dex - Complete.pksm`
 - `inject/10th Anniversary.pksm`
 - `inject/Colosseum.pksm`
 - `inject/Dream Radar.pksm`
 - `inject/Entree Forest.pksm`
+- `inject/ITA rBreedingDitto.pksm`
 - `inject/KOR events.pksm`
 - `inject/N's Pokemon.pksm`
 - `inject/Oblivia Deoxys.pksm`
+- `inject/SPA rBreedingDitto.pksm`
 - `inject/XD.pksm`
-- `items/All Items 99x.pksm`
-- `illegal/All Items 99x.pksm`
-- `items/All Medicine 99x.pksm`
-- `illegal/All Medicine 99x.pksm`
 - `items/All Berries 99x.pksm`
-- `illegal/All Berries 99x.pksm`
-- `items/All Rotom Powers 99x.pksm`
+- `items/All Items 99x.pksm`
+- `items/All Medicine 99x.pksm`
 - `items/All Rotom Powers 999x.pksm`
+- `items/All Rotom Powers 99x.pksm`
 - `items/All Z-Crystals Owned.pksm`
+- `items/Berries slot 1 x897-960.pksm`
 - `items/Items slot 1 - Beast Ball x999.pksm`
 - `items/Items slot 1 - Bottle Cap x999.pksm`
 - `items/Items slot 1 - Fast Ball x999.pksm`
@@ -1129,17 +1127,43 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `items/Items slot 1 x897-960.pksm`
 - `items/Medicine slot 1 - PP Max x999.pksm`
 - `items/Medicine slot 1 - Rare Candy x999.pksm`
-- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
 - `items/Medicine slot 1 x897-960.pksm`
-- `items/Berries slot 1 x897-960.pksm`
+- `items/Medicine slots 1-6 - stat vitamins x999.pksm`
 - `items/Rotom Powers slot 1 x897-960.pksm`
-- `dex/Language entries.pksm`
-- `dex/Alola seen.pksm`
-- `dex/Alola owned.pksm`
-- `dex/National seen.pksm`
-- `dex/National owned.pksm`
-- `dex/Complete.pksm`
-- `illegal/Fill Dex - Complete.pksm`
+- `plaza/1stShop/Ball Store 5 - Blue.pksm`
+- `plaza/1stShop/Battle Store 3 - Red.pksm`
+- `plaza/1stShop/Battle Table 5 - Red.pksm`
+- `plaza/1stShop/Big Dreams 5.pksm`
+- `plaza/1stShop/Blue Dyes 5.pksm`
+- `plaza/1stShop/Click-Clunk Land 5 - Yellow.pksm`
+- `plaza/1stShop/Confuse Ray 5 - Blue.pksm`
+- `plaza/1stShop/Friendship Cafe 5 - Green.pksm`
+- `plaza/1stShop/Friendship Parlor 5 - Brown.pksm`
+- `plaza/1stShop/General Store 5 - Black.pksm`
+- `plaza/1stShop/Ghosts Den 5 - Black.pksm`
+- `plaza/1stShop/Gold Rush 5.pksm`
+- `plaza/1stShop/Green Dyes 5.pksm`
+- `plaza/1stShop/Hoenn Tent 5 Gold.pksm`
+- `plaza/1stShop/Johto Tent 5 - Blue.pksm`
+- `plaza/1stShop/Kalos Tent 5 - Blue.pksm`
+- `plaza/1stShop/Kanto Tent 5 - Red.pksm`
+- `plaza/1stShop/Navy Dyes 5.pksm`
+- `plaza/1stShop/Orange Dyes 5.pksm`
+- `plaza/1stShop/Pharmacy 3 - Blue.pksm`
+- `plaza/1stShop/Pink Dyes 5.pksm`
+- `plaza/1stShop/Pokemon Fortune Tent 5 - Gold.pksm`
+- `plaza/1stShop/Purple Dyes 5.pksm`
+- `plaza/1stShop/Rare Kitchen 5 - Black.pksm`
+- `plaza/1stShop/Red Dyes 5.pksm`
+- `plaza/1stShop/Sinnoh Tent 5 - Black.pksm`
+- `plaza/1stShop/Soft Drink 3 - Yellow.pksm`
+- `plaza/1stShop/Stomp-Stomp House 5 - Black.pksm`
+- `plaza/1stShop/Switcheroo - Black.pksm`
+- `plaza/1stShop/Thump-Bump Park 5 - Blue.pksm`
+- `plaza/1stShop/Treasure Hunt 5.pksm`
+- `plaza/1stShop/Trick Room 5 - Red.pksm`
+- `plaza/1stShop/Unova Tent 5 - Red.pksm`
+- `plaza/1stShop/Yellow Dyes 5.pksm`
 - `plaza/Restock Items & Services.pksm`
 - `plaza/Shop 6 Tent Bonus 1 +++GTS.pksm`
 - `plaza/Shop 6 Tent Bonus 2 +++Wonder Trade.pksm`
@@ -1148,91 +1172,67 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `plaza/Shop 6 Tent Bonus 5 +++Missions.pksm`
 - `plaza/Shop 6 Tent Bonus 6 +++Lottery Shops.pksm`
 - `plaza/Shop 6 Tent Bonus 7 +++Haunted House.pksm`
-- `plaza/1stShop/Big Dreams 5.pksm`
-- `plaza/1stShop/Gold Rush 5.pksm`
-- `plaza/1stShop/Treasure Hunt 5.pksm`
-- `plaza/1stShop/Ghosts Den 5 - Black.pksm`
-- `plaza/1stShop/Trick Room 5 - Red.pksm`
-- `plaza/1stShop/Confuse Ray 5 - Blue.pksm`
-- `plaza/1stShop/Thump-Bump Park 5 - Blue.pksm`
-- `plaza/1stShop/Click-Clunk Land 5 - Yellow.pksm`
-- `plaza/1stShop/Stomp-Stomp House 5 - Black.pksm`
-- `plaza/1stShop/Rare Kitchen 5 - Black.pksm`
-- `plaza/1stShop/Battle Table 5 - Red.pksm`
-- `plaza/1stShop/Friendship Cafe 5 - Green.pksm`
-- `plaza/1stShop/Friendship Parlor 5 - Brown.pksm`
-- `plaza/1stShop/Ball Store 5 - Blue.pksm`
-- `plaza/1stShop/General Store 5 - Black.pksm`
-- `plaza/1stShop/Battle Store 3 - Red.pksm`
-- `plaza/1stShop/Soft Drink 3 - Yellow.pksm`
-- `plaza/1stShop/Pharmacy 3 - Blue.pksm`
-- `plaza/1stShop/Kanto Tent 5 - Red.pksm`
-- `plaza/1stShop/Johto Tent 5 - Blue.pksm`
-- `plaza/1stShop/Hoenn Tent 5 Gold.pksm`
-- `plaza/1stShop/Sinnoh Tent 5 - Black.pksm`
-- `plaza/1stShop/Unova Tent 5 - Red.pksm`
-- `plaza/1stShop/Kalos Tent 5 - Blue.pksm`
-- `plaza/1stShop/Pokemon Fortune Tent 5 - Gold.pksm`
-- `plaza/1stShop/Red Dyes 5.pksm`
-- `plaza/1stShop/Yellow Dyes 5.pksm`
-- `plaza/1stShop/Green Dyes 5.pksm`
-- `plaza/1stShop/Blue Dyes 5.pksm`
-- `plaza/1stShop/Orange Dyes 5.pksm`
-- `plaza/1stShop/Navy Dyes 5.pksm`
-- `plaza/1stShop/Purple Dyes 5.pksm`
-- `plaza/1stShop/Pink Dyes 5.pksm`
-- `plaza/1stShop/Switcheroo - Black.pksm`
-- `agency/Rank 49.pksm`
-- `agency/Rank 50.pksm`
-- `agency/0 Battles.pksm`
-- `agency/3 Battles.pksm`
-- `agency/6 Battles.pksm`
-- `agency/9 Battles.pksm`
-- `agency/12 Battles.pksm`
-- `agency/14 Battles.pksm`
-- `Singles streak 19.pksm`
-- `Doubles streak 19.pksm`
-- `Multi streak 19.pksm`
-- `Super Singles streak 49.pksm`
-- `Super Doubles streak 49.pksm`
-- `Super Multi streak 49.pksm`
 - `Receive all prizes.pksm`
-- `reset/Cosmog.pksm`
 - `reset/Aerodactyl.pksm`
-- `reset/Porygon.pksm`
-- `reset/Partner Cap Pikachu.pksm`
-- `reset/Surfing Pikachu.pksm`
-- `reset/Type Null.pksm`
-- `reset/Poipole.pksm`
-- `reset/Solgaleo and Lunala.pksm`
-- `reset/Necrozma.pksm`
-- `reset/Tapu Koko.pksm`
-- `reset/Tapu Bulu.pksm`
-- `reset/Tapu Fini.pksm`
-- `reset/Tapu Lele.pksm`
-- `reset/Zygarde.pksm`
-- `reset/Groudon Kyogre and Rayquaza.pksm`
-- `reset/Xerneas and Yveltal.pksm`
-- `reset/Giratina Cresselia Cobalion Terrakion Virizion Tornadus Thundurus and Reshiram.pksm`
 - `reset/Articuno Zapdos Moltres and Mewtwo.pksm`
+- `reset/Blacephalon.pksm`
+- `reset/Cosmog.pksm`
+- `reset/Day-care Eevee Egg.pksm`
+- `reset/Gift Totems.pksm`
+- `reset/Giratina Cresselia Cobalion Terrakion Virizion Tornadus Thundurus and Reshiram.pksm`
+- `reset/Groudon Kyogre and Rayquaza.pksm`
 - `reset/Ho-Oh Uxie Mesprit Azelf Dialga Palkia Heatran and Regigigas.pksm`
-- `reset/Zekrom Landorus Kyurem Latias Latios Regirock Regice and Registeel.pksm`
-- `reset/Raikou Entei Suicune and Lugia.pksm`
+- `reset/Janitor Event.pksm`
 - `reset/Magearna.pksm`
 - `reset/Main Conflict.pksm`
-- `reset/Postgame.pksm`
-- `reset/Stakataka.pksm`
-- `reset/Blacephalon.pksm`
-- `reset/Remove Stakataka and Blacephalon.pksm`
-- `reset/Po Town Nuggets.pksm`
 - `reset/Nanu Event.pksm`
-- `reset/Team Skull Pose Event.pksm`
-- `reset/Janitor Event.pksm`
-- `reset/Shiny Exeggcute Battle.pksm`
-- `reset/Gift Totems.pksm`
-- `reset/Day-care Eevee Egg.pksm`
+- `reset/Necrozma.pksm`
+- `reset/Partner Cap Pikachu.pksm`
+- `reset/Po Town Nuggets.pksm`
+- `reset/Poipole.pksm`
+- `reset/Porygon.pksm`
+- `reset/Postgame.pksm`
+- `reset/Raikou Entei Suicune and Lugia.pksm`
 - `reset/Red and Blue.pksm`
+- `reset/Remove Stakataka and Blacephalon.pksm`
+- `reset/Shiny Exeggcute Battle.pksm`
+- `reset/Solgaleo and Lunala.pksm`
+- `reset/Stakataka.pksm`
+- `reset/Surfing Pikachu.pksm`
+- `reset/Tapu Bulu.pksm`
+- `reset/Tapu Fini.pksm`
+- `reset/Tapu Koko.pksm`
+- `reset/Tapu Lele.pksm`
+- `reset/Team Skull Pose Event.pksm`
+- `reset/Type Null.pksm`
+- `reset/Xerneas and Yveltal.pksm`
+- `reset/Zekrom Landorus Kyurem Latias Latios Regirock Regice and Registeel.pksm`
+- `reset/Zygarde.pksm`
+- `10 Zygarde Cells.pksm`
+- `100 Zygarde Cells.pksm`
+- `50 Zygarde Cells.pksm`
+- `999 Zygarde Cells.pksm`
+- `All Pokebeans.pksm`
+- `Battle Royal - Master.pksm`
+- `Clear Mystery Gift data.pksm`
+- `Doubles streak 19.pksm`
+- `Multi streak 19.pksm`
+- `Set 100 hatched eggs.pksm`
+- `Set Island Points to 100.pksm`
+- `Set max Battle Points.pksm`
+- `Set max Camera Shots.pksm`
+- `Set max Camera Version.pksm`
+- `Set max Festival Coins.pksm`
+- `Set max Mantine Surf Scores.pksm`
+- `Set max money.pksm`
+- `Set max Thumbs Up.pksm`
+- `Set Moon time.pksm`
+- `Set Sun time.pksm`
 - `Set_Battle_Style.c`
+- `Singles streak 19.pksm`
+- `Super Doubles streak 49.pksm`
+- `Super Multi streak 49.pksm`
+- `Super Singles streak 49.pksm`
 </details>
 </details>
 
