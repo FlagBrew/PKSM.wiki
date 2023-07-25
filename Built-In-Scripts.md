@@ -1,6 +1,6 @@
 This page lists all scripts built-in to PKSM as of v10.0.0.
 
-Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts screen. All of these scripts are designed to work on multiple games.
+Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts screen. All such scripts are designed to work on multiple games.
 
 > NOTE: PKSM will list *all* Universal scripts at all times, but only the scripts in the list for your version below will be usable.
 
@@ -478,6 +478,7 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - *(Universal)* `BWB2W2 - Musical Injector.c`
 - *(Universal)* `BWB2W2 - Pass Powers.c`
 - *(Universal)* `BWB2W2 - Pokedex Skin Changer.c`
+- *(Universal)* `poke-transporter-redirect.c`
 
 <details>
 <summary>Black/White (B/W)</summary>
