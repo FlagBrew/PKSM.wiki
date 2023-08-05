@@ -1,16 +1,16 @@
-This page lists all scripts built-in to PKSM as of v10.0.0.
+This page lists all scripts built-in to PKSM as of v10.0.0 along with any notes about their functionality, supported games, and any warnings about using them.
 
-Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts screen. All such scripts are designed to work on multiple games.
+Any script in the **Universal** section or labelled *(Universal)* can be found by pressing `Y` on the Scripts screen. All such scripts are designed to work on multiple games.
 
-> NOTE: PKSM will list *all* Universal scripts at all times, but only the scripts in the list for your version below will be usable.
+> NOTE: When viewing the universal scripts list in PKSM, it will list *all* universal scripts at all times. Scripts that are usable on your loaded save are either under Universal below and marked as supporting your game or are listed under the appropriate generation.
 
 <details>
 <summary>Universal</summary>
 
 - `All Clothing.c`
     - Unlocks all available clothing
-    - Includes "Illegal" option for S/M/US/UM (contains unreleased clothes)
     - Supported games: X/Y, S/M, US/UM
+    - Includes "Illegal" option for S/M/US/UM, which unlocks unreleased clothes
 - `All Clothing - Switch.c`
     - Unlocks all available clothing
     - Supported games: Sw/Sh
@@ -26,6 +26,7 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `batch-edit.c`
     - Mass edit a selection of details of every Pokémon in the save or chosen bank.
     - Supported games: Generations 3 through 8
+    - **WARNING:** All changes made by this script are applied to *EVERYTHING* in the chosen storage location (save boxes or PKSM bank).
 - `clear-dex-owned.c`
     - Clears the "Owned" flag for everything in the Pokédex (for when you want to re-catch stuff)
     - Supported games: Generations 3 through Gen 7, LGPE
@@ -35,8 +36,9 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
         - Trainer ID
         - Secret ID
         - Shiny Value (TSV)
-    - Supported games: Generations 3 through 7
+    - Supported games: Generations 3 through 7 (S/M/US/UM)
     - **NOTE:** Gender is not and will not be supported. There are too many undocumented interactions between it and other values to edit this safely.
+    - **WARNING:** Use at your own risk -- editing trainer info of a save that has been online *may* result in the save becoming banned from further online play.
 - `generate-random-pkmn.c`
     - Creates multiple completely random Pokémon in either the party or save boxes, with some minor customization options.
     - Supported games: everything *except* Generation 8 (Sw/Sh)
@@ -73,14 +75,14 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `legal-living-dex.c`
     - Injects one of every species into your save's boxes, starting from Box 1 slot 1.
     - Supported games: everything
-    - **WARNING**: This will overwrite anything already in those slots! If you have anything in those slots you want to keep, move them to Storage before running this script.
+    - **WARNING:** This will overwrite anything already in those slots! If you have anything in those slots you want to keep, move them to Storage before running this script.
     - Everything being injected is pre-made, fetched from the FlagBrew website in the form of base64 encoded files of PKX data.
     - Everything injected by this script is legal as-is but may become illegal if you try to change any of their details after injection.
 - `living-dex.c`
     - Generates and injects one of every species into your save's boxes, starting from Box 1 slot 1.
     - Supported games: everything
-    - **WARNING**: This will overwrite anything already in those slots! If you have anything in those slots you want to keep, move them to Storage before running this script.
-    - **Note**: Nothing generated from this script is guaranteed to be legal.
+    - **WARNING:** This will overwrite anything already in those slots! If you have anything in those slots you want to keep, move them to Storage before running this script.
+    - **Note:** Nothing generated from this script is guaranteed to be legal.
 - `quick-hatch.c`
     - Makes all eggs in your save's party and boxes hatch in as few steps as possible
     - Supported games: everything that has Eggs
@@ -145,19 +147,63 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 <summary>Generation 3 (R/S/E/FR/LG)</summary>
 
 - *(Universal)* `RSE-RTC.c`
+    - Allows user to change the clock.
+    - Supported games: R/S/E
 - *(Universal)* `RSEFrLg - Inject Tickets.c`
+    - Allows injection of the event items Aurora Ticket, Mystic Ticket, Old Sea Map, and Eon Ticket.
+    - Supported games: R/S/E/FR/LG
 - *(Universal)* `RSEFrLg - Set Money.c`
+    - Allows setting held money to anything up to 999,999
+    - Supported games: R/S/E/FR/LG
+
+<!--
+<details>
+<summary>Ruby/Sapphire (R/S)</summary>
+
+</details>
+
+<details>
+<summary>Emerald (E)</summary>
+
+</details>
+
+<details>
+<summary>FireRed/LeafGreen (FR/LG)</summary>
+
+</details>
+-->
 </details>
 
 <details>
 <summary>Generation 4 (D/P/Pt/HG/SS)</summary>
 
 - *(Universal)* `DPPt - Feebas Tile Finder.c`
+    - Determines which 4 tiles on the lake under Mt. Coronet can contain Feebas.
+    - Supported games: D/P/Pt
+    - **Note:** The tiles change whenever the date changes so this script can only tell you what the tiles were for the date the save was made. If you next play the save on a different day, the Feebas tiles will be different.
 - *(Universal)* `DPPt - Honey Tree Manipulator.c`
+    - Enables editing the Pokémon currently encounterable at each Honey Tree around Sinnoh.
+    - Supported games: D/P/Pt
+    - Also reveals which trees can have Munchlax, something that is different for every save file. Such "Munchlax trees" are marked with `*` in front of the tree name.
+            - Note: does *not* allow setting Munchlax to a tree it cannot legitimately appear on.
+    - **D/P**: Due to Diamond and Pearl save files being indistinguishable by their content alone, any appearance of the version exclusive Silcoon (D) or Cascoon (P) will display Silcoon's sprite and list the names of both species.
+    - Reference: [Honey Tree (Bulbapedia)](https://bulbapedia.bulbagarden.net/wiki/Honey_Tree)
 - *(Universal)* `DPPt - Munchlax Trees Checker.c`
+    - Determines which of the 21 Honey Trees around Sinnoh can contain Munchlax.
+    - Supported games: D/P/Pt
+    - Reference: [Munchlax Trees (Bulbapedia)](https://bulbapedia.bulbagarden.net/wiki/Honey_Tree#Munchlax_trees)
 - *(Universal)* `dppt-great-marsh.c`
+    - Allows viewing and editing the daily Pokémon found in Sinnoh's Great Marsh.
+    - Supported games: D/P/Pt
+    - Each of the 6 areas of the Great Marsh has 1 Pokémon that changes daily.
+    - **Note:** The Pokémon available differ based on whether you have the National Pokédex or not. This script only shows what should appear if you have the National Pokédex.
 - *(Universal)* `dppt-trophy-garden.c`
+    - Allows viewing and editing the 2 Pokémon Mr. Backlot reported seeing in his garden.
+    - Supported games: D/P/Pt
 - *(Universal)* `DPPt_Spiritomb.c`
+    - Fulfills requirements for Spiritomb to appear on Route 209.
+    - Supported games: D/P/Pt
+    - Automatically places an Odd Keystone into the Broken Tower on Route 209 and credits you with the 32 Underground greetings needed to force Spiritomb to appear.
 
 <details>
 <summary>Diamond/Pearl (D/P)</summary>
@@ -526,10 +572,29 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 <summary>Generation 5 (B/W/B2/W2)</summary>
 
 - *(Universal)* `BWB2W2 - C-Gear Skin Changer.c`
+    - Applies a custom skin from a `.cgb` or `.psk` file to the C-Gear.
+    - Supported games: B/W/B2/W2
+    - Skin files need to be placed in `/3ds/PKSM/C-Gear` in order for the script to find them. You may need to make any folders that do not exist on your SD card.
+    - Injectable copies of official DLC skins can be found here: [EventsGallery (GitHub)](https://github.com/projectpokemon/EventsGallery/tree/master/Released/Gen%205/C-Gear%20Backgrounds)
 - *(Universal)* `BWB2W2 - Musical Injector.c`
+    - Injects a custom Musical from a `.pms` file.
+    - Supported games: B/W/B2/W2
+    - Musical files need to be placed in `/3ds/PKSM/Musicals` in order for the script to find them. You may need to make any folders that do not exist on your SD card.
+    - Injectable copies of official DLC Musicals can be found here: [EventsGallery (GitHub)](https://github.com/projectpokemon/EventsGallery/tree/master/Released/Gen%205/Musicals)
 - *(Universal)* `BWB2W2 - Pass Powers.c`
+    - Enables editing currently selected Pass Power(s).
+    - Supported games: B/W/B2/W2
 - *(Universal)* `BWB2W2 - Pokedex Skin Changer.c`
+    - Applies a custom skin from a `.pds` file to the in-game Pokédex.
+    - Supported games: B/W/B2/W2
+    - Skin files need to be placed in `/3ds/PKSM/PokedexSkins` in order for the script to find them. You may need to make any folders that do not exist on your SD card.
+    - Injectable copies of official DLC skins can be found here: [EventsGallery (GitHub)](https://github.com/projectpokemon/EventsGallery/tree/master/Released/Gen%205/Pokedex%20Skins)
 - *(Universal)* `poke-transporter-redirect.c`
+    - Patches *Pokémon Transporter* to make it read from the SD card.
+    - Supported games: B/W/B2/W2
+    - Creates a IPS patch file that points to the currently loaded save file.
+    - **Note:** Requires `Enable game patching` in Luma3DS's configuration to be enabled for *Transporter* to use the patch.
+    - To make *Transporter* read from a game cart again, delete `/luma/titles/00040000000C9C00/code.ips`
 
 <details>
 <summary>Black/White (B/W)</summary>
@@ -603,6 +668,9 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `subway/Use 1st 3 Party PKMN.pksm`
 - `subway/Use Battle Box PKMN.pksm`
 - `black-city-white-forest.c`
+    - Enables editing NPCs visiting the Black CIty/White Forest.
+    - **Note:** A slot can be emptied by scrolling to the `none` option on the second page of the NPC selection.
+    - Reference: [Black City (Bulbapedia)](https://bulbapedia.bulbagarden.net/wiki/Black_City) and [White Forest (Bulbapedia)](https://bulbapedia.bulbagarden.net/wiki/White_Forest)
 - `Clear Mystery Gift data.pksm`
 - `Empty Black City White Forest.pksm`
 - `Give All Musical Props.pksm`
@@ -824,10 +892,16 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `Clear Mystery Gift data.pksm`
 - `Complete Pokestar Films.pksm`
 - `dream-radar-redirect.c`
+    - Patches *Pokémon Dream Radar* to make it read from the SD card.
+    - Creates a IPS patch file that points to the currently loaded save file.
+    - **Note:** Requires `Enable game patching` in Luma3DS's configuration to be enabled for *Dream Radar* to use the patch.
+    - To make *Dream Radar* read from a game cart again, delete `/luma/titles/00040000000AE100/code.ips`
 - `Join Avenue - 7 Day Promotion.pksm`
 - `Join Avenue - Lv9 All Shops.pksm`
 - `Join Avenue - Restock All Shops.pksm`
 - `key-system.c`
+    - Edits obtained Keys and unlocked features.
+    - **Note:** Using this script to obtain a key will *not* unlock the associated mode/location.
 - `Max Entree Level.pksm`
 - `Season - Autumn.pksm`
 - `Season - Spring.pksm`
@@ -838,6 +912,9 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `Unlock All PWT Tournaments.pksm`
 - `Unlock Champion Tournament.pksm`
 - `World Tournament Injector.c`
+    - Applies a custom skin from a `.pwt` file to the in-game Pokédex.
+    - Tournament files need to be placed in `/3ds/PKSM/PWT` in order for the script to find them. You may need to make any folders that do not exist on your SD card.
+    - Injectable copies of official DLC tournaments can be found here: [EventsGallery (GitHub)](https://github.com/projectpokemon/EventsGallery/tree/master/Released/Gen%205/World%20Tournaments)
 </details>
 </details>
 
@@ -913,6 +990,7 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `Battle Chateau - become Grand Duke or Dutchess.pksm`
 - `Clear Mystery Gift data.pksm`
 - `friend-safari.c`
+    - Fully unlocks the contents of the Friend Safari for each registered friend. This includes the third slot as well as Hidden Abilities, which normally require both players to be online together in-game with a post-Elite Four save file.
 - `Pokemon Link - Bank Celebi.pksm`
 - `Pokemon Link - BP & Pokemiles.pksm`
 - `Pokemon Link - Demo Glalie.pksm`
@@ -1005,9 +1083,17 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `reset/Lavaridge Eggs.pksm`
 - `reset/Spiritomb.pksm`
 - `All Mirage Caves.pksm`
+    - Sets the 9 daily passerby Mirage Spots to the 9 Mirage Caves plus Crescent Isle.
+    - **Note:** The daily passerby Mirage Spots will be erased when the date changes and may be overwritten if you go online with the PSS.
 - `All Mirage Forests.pksm`
+    - Sets the 9 daily passerby Mirage Spots to the 9 Mirage Forests plus Crescent Isle.
+    - **Note:** The daily passerby Mirage Spots will be erased when the date changes and may be overwritten if you go online with the PSS.
 - `All Mirage Islands.pksm`
+    - Sets the 9 daily passerby Mirage Spots to the 9 Mirage Islands plus Crescent Isle.
+    - **Note:** The daily passerby Mirage Spots will be erased when the date changes and may be overwritten if you go online with the PSS.
 - `All Mirage Mountains.pksm`
+    - Sets the 9 daily passerby Mirage Spots to the 9 Mirage Mountains plus Crescent Isle.
+    - **Note:** The daily passerby Mirage Spots will be erased when the date changes and may be overwritten if you go online with the PSS.
 - `Clear Mystery Gift data.pksm`
 - `Max Volcanic Ash.pksm`
 - `Pokemon Link - 9999 BP & 9999 Pokemiles.pksm`
@@ -1031,6 +1117,8 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 <summary>Generation 7 (S/M/US/UM)</summary>
 
 - *(Universal)* `SMUSUM - Toggle Mega Evolution.c`
+    - Toggles the ability to use Mega Evolution.
+    - Supported games: S/M/US/UM
 
 <details>
 <summary>Sun/Moon (S/M)</summary>
@@ -1280,6 +1368,7 @@ Any script labelled *(Universal)* can be found by pressing `Y` on the Scripts sc
 - `Set Moon time.pksm`
 - `Set Sun time.pksm`
 - `Set_Battle_Style.c`
+    - Allows editing chosen Battle Style.
 - `Singles streak 19.pksm`
 - `Super Doubles streak 49.pksm`
 - `Super Multi streak 49.pksm`
