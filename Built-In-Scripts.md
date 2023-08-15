@@ -204,22 +204,37 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Fulfills requirements for Spiritomb to appear on Route 209.
     - Supported games: D/P/Pt
     - Automatically places an Odd Keystone into the Broken Tower on Route 209 and credits you with the 32 Underground greetings needed to force Spiritomb to appear.
+- `daycare/Set # Exp gained.pksm`
+    - When any currently deposited Pokémon are withdrawn from the Daycare, they will gain the amount of EXP in the script's name.
+    - Supported games: D/P/Pt/HG/SS
+    - EXP is not applied until the Pokémon is withdrawn from the Daycare in-game.
+    - Any walking done between using these scripts and withdrawing the Pokémon will increase the EXP gained by the number of steps walked.
+    - These scripts do not stack with each other. Only the last one used will be effective.
+- `dex/Complete.pksm`
+    - Completely fills the Pokédex.
+    - Supported games: D/P/Pt/HG/SS
+    - Fills Pokédex enough to receive National Pokédex diploma.
+- `dex/Language entries.pksm`
+    - Unlocks all available alternate language Pokédex entries.
+    - Supported games: D/P/Pt/HG/SS
+- `dex/National owned.pksm`
+    - Marks all non-Mythical species as owned.
+    - Supported games: D/P/Pt/HG/SS
+    - Fills Pokédex enough to receive Regional and National Pokédex diplomas.
+    - Species not marked as owned: Mew, Celebi, Jirachi, Deoxys, Manaphy, Phione, Darkrai, Shaymin, Arceus
+- `dex/National seen.pksm`
+    - Marks all non-Mythical species as seen.
+    - Supported games: D/P/Pt/HG/SS
+    - Species not marked as seen: Mew, Celebi, Jirachi, Deoxys, Manaphy, Phione, Darkrai, Shaymin, Arceus
+    - **D/P/Pt**: Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
 
 <details>
 <summary>Diamond/Pearl (D/P)</summary>
 
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `dex/Complete.pksm`
-- `dex/Language entries.pksm`
-- `dex/National owned.pksm`
-- `dex/National seen.pksm`
 - `dex/Sinnoh owned.pksm`
+    - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
 - `dex/Sinnoh seen.pksm`
+    - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
 - `illegal/Give all ball seals 99x.pksm`
 - `illegal/Give all items 99x.pksm`
 - `illegal/Give all pokeballs 99x.pksm`
@@ -292,18 +307,10 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 <details>
 <summary>Platinum (Pt)</summary>
 
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `dex/Complete.pksm`
-- `dex/language entries.pksm`
-- `dex/National owned.pksm`
-- `dex/National seen.pksm`
 - `dex/Sinnoh owned.pksm`
+    - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
 - `dex/Sinnoh seen.pksm`
+    - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
 - `frontier/Battle Arcade Double - 49 Streak.pksm`
 - `frontier/Battle Arcade Multi - 49 Streak.pksm`
 - `frontier/Battle Arcade Single - 14 Streak.pksm`
@@ -433,18 +440,9 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 <details>
 <summary>HeartGold/SoulSilver (HG/SS)</summary>
 
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `dex/Complete.pksm`
 - `dex/Johto owned.pksm`
+    - Fills Pokédex enough to receive Regional Pokédex diploma
 - `dex/Johto seen.pksm`
-- `dex/Language entries.pksm`
-- `dex/National owned.pksm`
-- `dex/National seen.pksm`
 - `frontier/Battle Arcade Double - 49 Streak.pksm`
 - `frontier/Battle Arcade Multi - 49 Streak.pksm`
 - `frontier/Battle Arcade Single - 14 Streak.pksm`
@@ -595,22 +593,41 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Creates a IPS patch file that points to the currently loaded save file.
     - **Note:** Requires `Enable game patching` in Luma3DS's configuration to be enabled for *Transporter* to use the patch.
     - To make *Transporter* read from a game cart again, delete `/luma/titles/00040000000C9C00/code.ips`
+- `daycare/Set # Exp gained.pksm`
+    - When any currently deposited Pokémon are withdrawn from the Daycare, they will gain the amount of EXP in the script's name.
+    - Supported games: B/W/B2/W2
+    - EXP is not applied until the Pokémon is withdrawn from the Daycare in-game.
+    - Any walking done between using these scripts and withdrawing the Pokémon will increase the EXP gained by the number of steps walked.
+    - These scripts do not stack with each other. Only the last one used will be effective.
+- `dex/Complete.pksm`
+    - Fills Pokédex enough to receive:
+        - Regional Pokédex diploma
+        - National Pokédex diploma
+        - (B2/W2 only) Permit to access Nature Preserve
+        - (B2/W2 only) Oval Charm
+        - (B2/W2 only) Shiny Charm
+    - Includes unreleased forms and shiny sprites.
+- `dex/Language entries.pksm`
+    - Unlocks all available alternate language Pokédex entries.
+- `dex/National owned.pksm`
+    - Fills Pokédex enough to receive:
+        - Regional Pokédex diploma
+        - National Pokédex diploma
+        - (B2/W2 only) Permit to access Nature Preserve
+        - (B2/W2 only) Oval Charm
+        - (B2/W2 only) Shiny Charm
+- `dex/National seen.pksm`
+- `dex/Unova owned.pksm`
+    - Fills Pokédex enough to receive:
+        - Regional Pokédex diploma
+        - (B2/W2 only) Permit to access Nature Preserve
+        - (B2/W2 only) Oval Charm
+- `dex/Unova seen.pksm`
+    - (B2/W2 only) Fills Pokédex enough to receive the Permit to access Nature Preserve
 
 <details>
 <summary>Black/White (B/W)</summary>
 
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `dex/Complete.pksm`
-- `dex/Language entries.pksm`
-- `dex/National owned.pksm`
-- `dex/National seen.pksm`
-- `dex/Unova owned.pksm`
-- `dex/Unova seen.pksm`
 - `illegal/Fill Dex - Complete.pksm`
 - `illegal/Give all berries 99x.pksm`
 - `illegal/Give all items 99x.pksm`
@@ -686,18 +703,6 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 <details>
 <summary>Black 2/White 2 (B2/W2)</summary>
 
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `dex/Complete.pksm`
-- `dex/Language entries.pksm`
-- `dex/National owned.pksm`
-- `dex/National seen.pksm`
-- `dex/Unova owned.pksm`
-- `dex/Unova seen.pksm`
 - `grotto/Abundant Field/Amoonguss - F.pksm`
 - `grotto/Abundant Field/Amoonguss - M.pksm`
 - `grotto/Abundant Field/Bronzor.pksm`
@@ -921,23 +926,54 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 <details>
 <summary>Generation 6 (X/Y/OR/AS)</summary>
 
+- `daycare/Set # Exp gained.pksm`
+    - When any currently deposited Pokémon are withdrawn from the Daycare, they will gain the amount of EXP in the script's name.
+    - Supported games: X/Y/OR/AS
+    - EXP is not applied until the Pokémon is withdrawn from the Daycare in-game.
+    - Any walking done between using these scripts and withdrawing the Pokémon will increase the EXP gained by the number of steps walked.
+    - These scripts do not stack with each other. Only the last one used will be effective.
+    - OR/AS: EXP is applied to all 4 Daycare slots (2 Mauville + 2 Battle Resort)
+- `dex/Complete.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diploma(s)
+        - National Pokédex diploma
+        - Shiny Charm
+    - Includes unreleased forms and shiny sprites.
+- `dex/Language entries.pksm`
+    - Unlocks all available alternate language Pokédex entries.
+- `dex/National seen.pksm`
+
 <details>
 <summary>X/Y</summary>
 
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `dex/Complete.pksm`
 - `dex/Kalos owned.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diplomas
 - `dex/Kalos seen.pksm`
-- `dex/Language entries.pksm`
+    - Fills Pokédex enough to receive Oval Charm
 - `dex/National owned - migrated.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diplomas
+        - National Pokédex diploma
+        - Shiny Charm
+    - Species not native to Kalos will have a Poké Ball "owned" icon while native Kalos species will have the Kalos pentagon "owned" icon.
 - `dex/National owned - native.pksm`
-- `dex/National seen.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diplomas
+        - National Pokédex diploma
+        - Shiny Charm
+    - Every species will have the Kalos pentagon "owned" icon.
 - `illegal/Fill Dex - Complete.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diploma
+        - National Pokédex diploma
+        - Shiny Charm
+    - Includes unreleased forms and shiny sprites.
 - `illegal/Give all items 99x.pksm`
 - `illegal/Unlock all O-Powers.pksm`
 - `inject/10th Anniversary.pksm`
@@ -1015,19 +1051,26 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 <details>
 <summary>Omega Ruby/Alpha Sapphire (OR/AS)</summary>
 
-- `daycare/Set 1,000,000 Exp gained.pksm`
-- `daycare/Set 1,640,000 Exp gained.pksm`
-- `daycare/Set 10,000 Exp gained.pksm`
-- `daycare/Set 100,000 Exp gained.pksm`
-- `daycare/Set 50,000 Exp gained.pksm`
-- `daycare/Set 500,000 Exp gained.pksm`
-- `dex/Complete.pksm`
 - `dex/Hoenn owned.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diploma
 - `dex/Hoenn seen.pksm`
-- `dex/Language entries.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
 - `dex/National owned.pksm`
-- `dex/National seen.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diploma
+        - National Pokédex diploma
+        - Shiny Charm
 - `illegal/Fill Dex - Complete.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diploma
+        - National Pokédex diploma
+        - Shiny Charm
+    - Includes unreleased forms and shiny sprites.
 - `illegal/Give all items 99x.pksm`
 - `illegal/Max DexNav levels - Complete.pksm`
 - `illegal/Unlock all O-Powers.pksm`
@@ -1119,16 +1162,21 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 - *(Universal)* `SMUSUM - Toggle Mega Evolution.c`
     - Toggles the ability to use Mega Evolution.
     - Supported games: S/M/US/UM
+- `dex/Alola owned.pksm`
+    - Fills Pokédex enough to receive Shiny Charm
+- `dex/Alola seen.pksm`
+- `dex/Complete.pksm`
+    - Fills Pokédex enough to receive Shiny Charm
+    - Includes unreleased forms and shiny sprites.
+- `dex/language entries.pksm`
+    - Unlocks all available alternate language Pokédex entries.
+- `dex/National owned.pksm`
+    - Fills Pokédex enough to receive Shiny Charm
+- `dex/National seen.pksm`
 
 <details>
 <summary>Sun/Moon (S/M)</summary>
 
-- `dex/Alola owned.pksm`
-- `dex/Alola seen.pksm`
-- `dex/Complete.pksm`
-- `dex/language entries.pksm`
-- `dex/National owned.pksm`
-- `dex/National seen.pksm`
 - `illegal/All Berries 99x.pksm`
 - `illegal/All Items 99x.pksm`
 - `illegal/All Medicine 99x.pksm`
@@ -1222,12 +1270,6 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 - `agency/9 Battles.pksm`
 - `agency/Rank 49.pksm`
 - `agency/Rank 50.pksm`
-- `dex/Alola owned.pksm`
-- `dex/Alola seen.pksm`
-- `dex/Complete.pksm`
-- `dex/Language entries.pksm`
-- `dex/National owned.pksm`
-- `dex/National seen.pksm`
 - `illegal/All Berries 99x.pksm`
 - `illegal/All Items 99x.pksm`
 - `illegal/All Medicine 99x.pksm`

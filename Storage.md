@@ -62,6 +62,7 @@ The `Storage Group` option opens a new screen where you can manage your banks.
 <p align="center"><img src="./screenshots/storage-manage-bank.png" /></p>
 
 - **Create new storage group**: Scroll down to `New Bank #` and press `A`. The new bank will still be named `New Bank #` and only be 1 box, but those can be changed.
+    - The maximum number of banks you can create is about 90.
 - **Delete storage group**: Scroll to the bank you want to delete and press `Start`. A confirmation prompt will pop up asking if you're sure you want to delete the bank.
 - **Rename storage group**: Scroll to the bank you want to rename and press `X`. A keyboard will pop up allowing you to type in a new name of 10 characters or less.
 - **Resize storage group**: Scroll to the bank you want to resize and press `Y`. A number pad will pop up allowing you to change the number of boxes in the bank to a number from 1 to 500.
