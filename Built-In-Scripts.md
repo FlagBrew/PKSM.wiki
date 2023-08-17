@@ -44,7 +44,7 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Supported games: everything *except* Generation 8 (Sw/Sh)
     - Customizations:
         - Location: Party (overwrite party with 6 Pokémon) or Boxes (choice of how many to create)
-        - Egg -- can choose to make everything and egg (for EggLocke runs)
+        - Egg -- can choose to make everything an egg (for EggLocke runs)
         - Max Level
         - Shiny
         - Nickname -- combines the names of 2 random species
@@ -76,7 +76,7 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Injects one of every species into your save's boxes, starting from Box 1 slot 1.
     - Supported games: everything
     - **WARNING:** This will overwrite anything already in those slots! If you have anything in those slots you want to keep, move them to Storage before running this script.
-    - Everything being injected is pre-made, fetched from the FlagBrew website in the form of base64 encoded files of PKX data.
+    - Everything being injected is pre-made, fetched from the FlagBrew website in the form of text files of base64 encoded PKX data.
     - Everything injected by this script is legal as-is but may become illegal if you try to change any of their details after injection.
 - `living-dex.c`
     - Generates and injects one of every species into your save's boxes, starting from Box 1 slot 1.
@@ -233,8 +233,10 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 
 - `dex/Sinnoh owned.pksm`
     - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
+    - **Note:** May cause the loss of registration of non-Sinnoh species.
 - `dex/Sinnoh seen.pksm`
     - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
+    - **Note:** May cause the loss of registration of non-Sinnoh species.
 - `illegal/Give all ball seals 99x.pksm`
 - `illegal/Give all items 99x.pksm`
 - `illegal/Give all pokeballs 99x.pksm`
@@ -309,8 +311,10 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 
 - `dex/Sinnoh owned.pksm`
     - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
+    - **Note:** May cause the loss of registration of non-Sinnoh species.
 - `dex/Sinnoh seen.pksm`
     - Fills Pokédex enough to receive Regional Pokédex diploma and National Pokédex upgrade.
+    - **Note:** May cause the loss of registration of non-Sinnoh species.
 - `frontier/Battle Arcade Double - 49 Streak.pksm`
 - `frontier/Battle Arcade Multi - 49 Streak.pksm`
 - `frontier/Battle Arcade Single - 14 Streak.pksm`
@@ -442,7 +446,9 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 
 - `dex/Johto owned.pksm`
     - Fills Pokédex enough to receive Regional Pokédex diploma
+    - **Note:** May cause the loss of registration of non-Johto species.
 - `dex/Johto seen.pksm`
+    - **Note:** May cause the loss of registration of non-Johto species.
 - `frontier/Battle Arcade Double - 49 Streak.pksm`
 - `frontier/Battle Arcade Multi - 49 Streak.pksm`
 - `frontier/Battle Arcade Single - 14 Streak.pksm`
@@ -606,9 +612,10 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
         - (B2/W2 only) Permit to access Nature Preserve
         - (B2/W2 only) Oval Charm
         - (B2/W2 only) Shiny Charm
-    - Includes unreleased forms and shiny sprites.
+    - Supported games: B/W/B2/W2
 - `dex/Language entries.pksm`
     - Unlocks all available alternate language Pokédex entries.
+    - Supported games: B/W/B2/W2
 - `dex/National owned.pksm`
     - Fills Pokédex enough to receive:
         - Regional Pokédex diploma
@@ -616,19 +623,34 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
         - (B2/W2 only) Permit to access Nature Preserve
         - (B2/W2 only) Oval Charm
         - (B2/W2 only) Shiny Charm
+    - Supported games: B/W/B2/W2
 - `dex/National seen.pksm`
+    - Supported games: B/W/B2/W2
+    - (B2/W2 only) Fills Pokédex enough to receive the Permit to access Nature Preserve
 - `dex/Unova owned.pksm`
     - Fills Pokédex enough to receive:
         - Regional Pokédex diploma
         - (B2/W2 only) Permit to access Nature Preserve
         - (B2/W2 only) Oval Charm
+    - Supported games: B/W/B2/W2
+    - **Note:** May cause the loss of registration of non-Unova species.
 - `dex/Unova seen.pksm`
+    - Supported games: B/W/B2/W2
+    - **Note:** May cause the loss of registration of non-Unova species.
     - (B2/W2 only) Fills Pokédex enough to receive the Permit to access Nature Preserve
+- `illegal/Fill Dex - Complete.pksm`
+    - Fills Pokédex enough to receive:
+        - Regional Pokédex diploma
+        - National Pokédex diploma
+        - (B2/W2 only) Permit to access Nature Preserve
+        - (B2/W2 only) Oval Charm
+        - (B2/W2 only) Shiny Charm
+    - Supported games: B/W/B2/W2
+    - Includes unreleased forms and shiny sprites.
 
 <details>
 <summary>Black/White (B/W)</summary>
 
-- `illegal/Fill Dex - Complete.pksm`
 - `illegal/Give all berries 99x.pksm`
 - `illegal/Give all items 99x.pksm`
 - `items/Berries slot 1 x999.pksm`
@@ -939,10 +961,20 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
         - Regional Pokédex diploma(s)
         - National Pokédex diploma
         - Shiny Charm
-    - Includes unreleased forms and shiny sprites.
+    - Supported games: X/Y/OR/AS
 - `dex/Language entries.pksm`
     - Unlocks all available alternate language Pokédex entries.
+    - Supported games: X/Y/OR/AS
 - `dex/National seen.pksm`
+    - Supported games: X/Y/OR/AS
+- `illegal/Fill Dex - Complete.pksm`
+    - Fills Pokédex enough to receive:
+        - Oval Charm
+        - Regional Pokédex diploma(s)
+        - National Pokédex diploma
+        - Shiny Charm
+    - Supported games: X/Y/OR/AS
+    - Includes unreleased forms and shiny sprites.
 
 <details>
 <summary>X/Y</summary>
@@ -951,8 +983,10 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Fills Pokédex enough to receive:
         - Oval Charm
         - Regional Pokédex diplomas
+    - **Note:** May cause the loss of registration of non-Kalos species.
 - `dex/Kalos seen.pksm`
     - Fills Pokédex enough to receive Oval Charm
+    - **Note:** May cause the loss of registration of non-Kalos species.
 - `dex/National owned - migrated.pksm`
     - Fills Pokédex enough to receive:
         - Oval Charm
@@ -967,13 +1001,6 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
         - National Pokédex diploma
         - Shiny Charm
     - Every species will have the Kalos pentagon "owned" icon.
-- `illegal/Fill Dex - Complete.pksm`
-    - Fills Pokédex enough to receive:
-        - Oval Charm
-        - Regional Pokédex diploma
-        - National Pokédex diploma
-        - Shiny Charm
-    - Includes unreleased forms and shiny sprites.
 - `illegal/Give all items 99x.pksm`
 - `illegal/Unlock all O-Powers.pksm`
 - `inject/10th Anniversary.pksm`
@@ -1055,22 +1082,17 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Fills Pokédex enough to receive:
         - Oval Charm
         - Regional Pokédex diploma
+    - **Note:** May cause the loss of registration of non-Hoenn species.
 - `dex/Hoenn seen.pksm`
     - Fills Pokédex enough to receive:
         - Oval Charm
+    - **Note:** May cause the loss of registration of non-Hoenn species.
 - `dex/National owned.pksm`
     - Fills Pokédex enough to receive:
         - Oval Charm
         - Regional Pokédex diploma
         - National Pokédex diploma
         - Shiny Charm
-- `illegal/Fill Dex - Complete.pksm`
-    - Fills Pokédex enough to receive:
-        - Oval Charm
-        - Regional Pokédex diploma
-        - National Pokédex diploma
-        - Shiny Charm
-    - Includes unreleased forms and shiny sprites.
 - `illegal/Give all items 99x.pksm`
 - `illegal/Max DexNav levels - Complete.pksm`
 - `illegal/Unlock all O-Powers.pksm`
@@ -1164,15 +1186,26 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Supported games: S/M/US/UM
 - `dex/Alola owned.pksm`
     - Fills Pokédex enough to receive Shiny Charm
+    - Supported games: S/M/US/UM
+    - **Note:** May cause the loss of registration of non-Alola species.
 - `dex/Alola seen.pksm`
+    - Supported games: S/M/US/UM
+    - **Note:** May cause the loss of registration of non-Alola species.
 - `dex/Complete.pksm`
     - Fills Pokédex enough to receive Shiny Charm
-    - Includes unreleased forms and shiny sprites.
+    - Supported games: S/M/US/UM
 - `dex/language entries.pksm`
     - Unlocks all available alternate language Pokédex entries.
+    - Supported games: S/M/US/UM
 - `dex/National owned.pksm`
     - Fills Pokédex enough to receive Shiny Charm
+    - Supported games: S/M/US/UM
 - `dex/National seen.pksm`
+    - Supported games: S/M/US/UM
+- `illegal/Fill Dex - Complete.pksm`
+    - Fills Pokédex enough to receive Shiny Charm
+    - Supported games: S/M/US/UM
+    - Includes unreleased forms and shiny sprites.
 
 <details>
 <summary>Sun/Moon (S/M)</summary>
@@ -1180,7 +1213,6 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 - `illegal/All Berries 99x.pksm`
 - `illegal/All Items 99x.pksm`
 - `illegal/All Medicine 99x.pksm`
-- `illegal/Fill Dex - Complete.pksm`
 - `inject/10th Anniversary.pksm`
 - `inject/Colosseum.pksm`
 - `inject/Dream Radar.pksm`
@@ -1273,7 +1305,6 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
 - `illegal/All Berries 99x.pksm`
 - `illegal/All Items 99x.pksm`
 - `illegal/All Medicine 99x.pksm`
-- `illegal/Fill Dex - Complete.pksm`
 - `inject/10th Anniversary.pksm`
 - `inject/Colosseum.pksm`
 - `inject/Dream Radar.pksm`
