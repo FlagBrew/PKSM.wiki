@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Cloud GPSS is now discontinued, you will need to run local-gpss to use GPSS, see the [guide here](https://github.com/FlagBrew/local-gpss/wiki/Server-Setup-Guide)
+
 Back in v7.0.0 we introduced a new feature -- the **Global PKSM Sharing Service**, or **GPSS**. It's an online service where users can upload their Pokémon to share with others or browse the shared Pokémon for something they'd like to download.
 
 Some notes about the GPSS:
