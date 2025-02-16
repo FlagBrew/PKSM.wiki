@@ -175,3 +175,6 @@ And that's it! So our backup folder for "FireRed" with the title ID `0xABCDEFGHI
 > | Emerald   | 0x00003 |
 > | FireRed   | 0x00004 |
 > | LeafGreen | 0x00005 |
+
+## It says I need to enter an API Url, what's that and where do I get it?
+As of PKSM 10.1.2, GPSS was discontinued, and replaced with local-gpss, this means you need to run your own instance of it. To get started follow [this guide](https://github.com/FlagBrew/local-gpss/wiki/Server-Setup-Guide)
