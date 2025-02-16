@@ -112,7 +112,9 @@ The bottom screen allows you to change the following:
 
 Tapping the wireless symbol in the bottom-left, or pressing `Y`, will trigger a legality check on your Pokémon.
 
-> **This legality check *requires* an active internet connection!**
+> [!IMPORTANT]  
+> Legality checking/Auto legality requires an active internet connection and for you to be running local-gpss, [see the guide here](https://github.com/FlagBrew/local-gpss/wiki/Server-Setup-Guide)
+
 
 When the check completes, a message will pop up on the bottom screen. If nothing could be found wrong with your Pokémon, the message will simply be `Legal!`. If your Pokémon fails the legality check, the response will tell you what is wrong. It will also include an extra button in the bottom-left that will send your Pokémon back to the server to ask it to try fixing the errors. Due to restrictions, legality fixing requires you to *manually* make sure the following are legal:
 
@@ -126,6 +128,9 @@ When the check completes, a message will pop up on the bottom screen. If nothing
 > **Note**: the legality checking uses PKHeX's checking method. If PKHeX and PKSM's legality analyses differ, report it on the FlagBrew Discord so that we can fix it.
 
 ### GPSS Mobile Integration
+> [!IMPORTANT]  
+> GPSS Mobile was discontinued as of February 2025 and removed in PKSM 10.1.2
+
 Starting with v9.0.0 it is possible to connect PKSM on your 3DS to GPSS Mobile running on your Android device.
 
 <p align="center"><img src="./screenshots/editor-gpss-mobile.png" /></p>
