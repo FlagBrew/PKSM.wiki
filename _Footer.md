@@ -1,1 +1,1 @@
-Enjoy using PKSM? Consider supporting FlagBrew on [Patreon](https://www.patreon.com/FlagBrew)
+Looking for more support? Join our [Discord](https://discord.gg/bGKEyfY)
