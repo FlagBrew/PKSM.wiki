@@ -1,3 +1,124 @@
+## 10.1.3
+- Added curl timeouts to GPSS pages
+
+## 10.1.2
+- New settings page tab introduced
+   - Titled `API`, it allows you to enter the server URL of Local GPSS.
+- Updated GPSS to require setting the Local GPSS server URL before it can be accessed.
+- Updated Legality Check & Auto Legality to require GPSS server URL to be set before it can be used.
+   - Added timeout value (10 seconds for legality check, 120 seconds for auto legalization) to ensure you don't lock your console up if you input a bad URL or forget to start the server
+- Removed GPSS Mobile button
+- French Ribbons Labels fixed (thank you @Zanguu)
+- Removed Random GPSS Pokemon script from PKSM-Scripts
+   - Perhaps someone could open a PR and add the functionality into Local GPSS so that it could be added again?
+- Disabled patreon builds.
+   - Build action on GitHub now publishes the builds
+
+## 10.1.1
+This release fixes the bag editor item list bug, as well as the commit hash missing from the version in the top right corner of the screen.
+
+## 10.1.0
+- Fixed #1372
+- Fixed #1373
+- Fixed #1374
+- Fixed #1381
+- Fixed #1384
+- Fixed #1391
+- Fixed #1392
+- Fixed #1394
+- Fixed GPSS download codes not working.
+
+## 10.0.0
+- Gen 1 & 2 support!
+  - Huge thank you to @SNBeast for his work on this!
+- GPSS Upgrades
+   - GPSS now works with the current version of the [FlagBrew website upgrades](https://flagbrew.org)
+- Language updates
+   - The way we structured our language files has changed to hopefully make translators' lives easier
+- Storage
+  - Adds dumping selected groups from within the bank storage screen
+- View of Pokémon will color stats according to nature increase/decrease
+  - Hyper Trained stats and hidden abilities will also be colored
+- Add many G8 sprites; now they won't all be eggs
+- Adds a "save and launch" button to allow immediately launching games with changes
+- G3 bag item counts now don't go insane on every change
+- Cloning now works properly in blue-cursor mode
+- Many miscellaneous bug fixes
+
+## 9.2.0
+- The Generation 3 and 8 hex editors are now filled in.
+- The QR scanner framerate is now much higher and supports Generation 3 QRs
+  - This should not affect scanning time
+- Fix a few Pokémon form names
+- Add valid size for SWSH v1.0->1.2, not just 1.1->1.2
+- Fix Platinum (and possibly HGSS) unsaved box data
+- Actually create defaults folder if it's not already
+- Fix Archive::init failure with error 0xC92044E6
+  - Note: this fixes the underlying issue. People that currently have this issue should seek help in [our Discord server](https://discord.gg/bGKEyfY) if they care about the Pokémon in their PKSM bank.
+- Fixed defaults not saving changes between application restarts
+- Fix an issue with the Ranger Manaphy Wonder Card
+- Fix G3 nickname case when generating
+
+## 9.1.0
+- **SWSH v1.2 support**: The Sword and Shield DLC, Isle of Armor, is now supported. Note that saves that are not updated to version 1.2 are not supported due to technical reasons.
+- Generation 3 scripting that changes raw data is now possible.
+- When injecting into Generation 4 games, the mystery gift main menu option is now activated.
+- Fixed Generation 4 text being written unpredictably
+- Fixed QR scanner crashing
+- Fixed Spanish Generation 3 item text encoding
+- Fixed Generation 3 and 4 nature setting
+- Fixed some Pokémon editor submenus crashing when used without a save loaded
+- Fixed SWSH pouches having strange items available
+- Re-add strcasecmp and strncasecmp for scripts
+- Add sav_get_bit and sav_set_bit for scripts
+- Fix problems with the network bridge functionality
+- Fix problems with SWSH cryptography
+- General system stability improvements to enhance the user's experience.
+
+## 9.0.1
+This is a recovery release. It fixes several crash-inducing bugs, along with a Gen 3 party display/editing issue.
+
+## 9.0.0
+- **Generation 3** (Ruby, Sapphire, Emerald, Fire Red, and Leaf Green) support has been added. These games are accessible through normal Extra Saves configuration and direct GBA VC save edits.
+  - All features should be available for these games except for Mystery Gifts
+  - Most generation 3 Mystery Gifts are distributed as PK3 files, which you can inject via the script `injector.c`
+  - ~~**A VERY IMPORTANT NOTE**: Generation 3 saves *must* have the Pokédex before you can edit them in any sane way. We are looking into a way to handle this in the future, but for now avoid editing Generation 3 saves without the Pokédex.~~ This was a red herring found in testing. Please disregard it.
+- **Pokemon Templates**: Taking inspiration from PKHeX's method of trainer defaults, there is now one Pokémon per generation that you can set to be your "template". All values from this template will be taken except for the following:
+  - Species
+  - Nickname
+  - Form
+  - Ability
+  - PID
+  - Additionally, if you have the "use save data" option set, the following will be ignored as well:
+    - TID
+    - SID
+    - OT Name
+    - OT Gender
+    - Origin game
+    - Met location (will be set to route 1 of the current game)
+- **Compatibility with [GPSS Mobile](https://play.google.com/store/apps/details?id=com.flagbrew.gpss_mobile)**: Legalization can now be done through the GPSS Mobile application, either via QR code or over the network
+- **Legal Living Dex**: There is now a legal living dex script. Do note that it requires an Internet connection to work properly.
+  - Other new scripts have also been added, including a random team that pulls from the GPSS and a batch editor
+- **Unreleased Wonder Cards**: Unreleased wonder cards, such as the Azure Flute, are now included in PKSM.
+  - When entering the injection menu, a warning will pop up if the category includes unreleased wonder cards.
+- Fix DS writes being reported as far larger than they actually are
+- Make sure that the save is in a consistent state after scripts run
+- Make the sound playing a lot more efficient and a lot less error-prone
+- Fix cloning while in blue-cursor mode acting oddly
+- Make green-cursor mode cloning clone the entire selected group
+- Fix bank names being reset on every load
+- Fix setting party Pokémon not updating level and stats
+- Locations displayed in misc editor are now based on the origin game of the Pokémon instead of the current save
+- Change "release" to work in a more predictable way
+  - Now releases the currently held Pokémon if they exist, otherwise the Pokémon under the cursor or, in the case of green-cursor mode, currently selected
+- Fix networking code sometimes fully locking up
+- Fix possible issues with mystery gift updates
+- Fix error code 0xE0E046BE on Archive::init
+- Fix HM07 and HM08 in item selection areas
+- Fix JSON exceptions on accessing the GPSS screen without an internet connection
+- Fix Wonder Card packing non-identical cards together in some cases
+- General code cleanup and optimization
+
 ## 8.0.3
 Issues were brought up with functions that interfaced with [our website](https://flagbrew.org). Changes server-side to address these fixes have also resulted in client-side changes needing to be made, so this release makes them.
 
