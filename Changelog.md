@@ -1,3 +1,21 @@
+## 10.2.0
+- **Improve startup times by 63%**
+  - Start time went down from ~27s to ~11s on average
+  - This has been achieved by:
+    - removing spritesheet decompression calls at startup
+    - lazy loading system fonts at startup
+- Fix local gpss api url keyboard not allowing symbols
+- All submodules and build dependancies updated to latest release
+- Boot splash screen look has been slightly improved
+- Fix and remove unused localization strings
+- Removed mystery gifts update at boot time
+- Removed deprecated alpha channel update feature
+- Removed deprecated Patreon features code
+- Removed leftover code from past functionalities that have been removed or replaced
+- Removed unused configuration variables
+- Removed FlagBrew Patreon's links from the project and wiki
+- General system stability improvements to enhance the user's experience.
+
 ## 10.1.3
 - Added curl timeouts to GPSS pages
 
