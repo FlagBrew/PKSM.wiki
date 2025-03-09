@@ -1,3 +1,8 @@
+## 10.2.1
+
+- Fix bag editor search feature
+- Allow partial item name search in the bag editor screen
+
 ## 10.2.0
 - **Improve startup times by 63%**
   - Start time went down from ~27s to ~11s on average
