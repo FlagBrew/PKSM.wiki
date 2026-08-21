@@ -155,14 +155,15 @@ Use of newlines is not advised in the arguments of these functions.
 
 ```c
 int gui_menu_6x5(char* question, int options, char** labels, struct pkx* pokemon, enum Generation generation);
-int gui_menu_20x2(char* question, int options, char** labels);
+int gui_menu_10x2(char* question, int options, char** labels);
 ```
-![gui_menu_6x5](https://i.imgur.com/YuisnjQ.png) ![gui_menu_20x2](https://i.imgur.com/XrLOjRo.png)
+![gui_menu_6x5](https://i.imgur.com/YuisnjQ.png) ![gui_menu_10x2](https://i.imgur.com/XrLOjRo.png)
 - `char* question`: Text shown on the bottom screen
 - `int options`: Total number of options to be displayed to the user
 - `char** labels`: Array of strings to use as text labels for the options
 - `struct pkx* pokemon`: Array of `pkx` structs (see [Enums and Structs](#enums-and-structs) below)
 - `enum Generation generation`: Which generation of species info and sprites should be used in the display (some species have different forms in different generations, like Pikachu)
+- `gui_menu_10x2` was previously called `gui_menu_20x2`. Its rows were made taller for legibility, so a page now holds 20 entries instead of 40. The old name still works, but new scripts should use `gui_menu_10x2`.
 
 ```c
 void gui_numpad(unsigned int* out, char* hint, int maxDigits);
