@@ -103,9 +103,8 @@ These scripts appear in the `romfs:/scripts/<game>` lists, sometimes multiple.
 - `XY` **Set Kanto Bird - 10 encounters**: Beat the Elite Four, encounter the roaming Kanto bird (Articuno, Zapdos, Moltres) once, and it will go to Sea Spirit's Den
 
 ### Generation 5
-- `B2W2, BW` **Item slot 1 - Pass Orb x65535**: this was only added because the MAX level Pass Powers require 9999 to use, which is more than existing scripts give
 - `B2W2, BW` **Reset Geonet**: allows you to change the location you registered on the Geonet
-- `B2W2, BW` **Pass Power MAX**: changes your currently equipped Pass Power. These MAX versions are as powerful as Lv3 and last for 1 full hour, but cost 9999 Pass Orbs to activate so you will need to use these along with the **Items slot 1 - Pass Orb x65535** script
+- `B2W2, BW` **BWB2W2 - Pass Powers**: changes your currently equipped Pass Power, and can also set how many Pass Orbs you're carrying. The MAX versions are as powerful as Lv3 and last for 1 full hour, but cost 9999 Pass Orbs to activate, which is more than the game itself lets you hold -- use the script's **Pass Orbs** entry to stock up (the Bag editor's Items pocket can do the same thing). This script replaced the old **Pass Power MAX** and **Item slot 1 - Pass Orb x65535** scripts.
 - `B2W2, BW` **Season**: changes the current season of the save -- Note that changing area (leaving a building/cave, changing route, etc.) will update the season to match the system's current date
 - `B2W2` **Reset Bianca/Cheren Battle**: You will need to have used Memory Link at least once
 - `B2W2` **Reset most Memory Link cutscenes**: You will need to have used Memory Link at least once. The only the Pokémon Musical scene is not reset.

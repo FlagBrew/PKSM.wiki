@@ -660,8 +660,9 @@ Any script in the **Universal** section or labelled *(Universal)* can be found b
     - Musical files need to be placed in `/3ds/PKSM/Musicals` in order for the script to find them. You may need to make any folders that do not exist on your SD card.
     - Injectable copies of official DLC Musicals can be found here: [EventsGallery (GitHub)](https://github.com/projectpokemon/EventsGallery/tree/master/Released/Gen%205/Musicals)
 - *(Universal)* `BWB2W2 - Pass Powers.c`
-    - Enables editing currently selected Pass Power(s).
+    - Enables editing currently selected Pass Power(s), and setting how many Pass Orbs you carry.
     - Supported games: B/W/B2/W2
+    - The MAX Pass Powers cost 9999 Pass Orbs to activate, which is more than the game lets you hold normally, so use the **Pass Orbs** entry to stock up first.
 - *(Universal)* `BWB2W2 - Pokedex Skin Changer.c`
     - Applies a custom skin from a `.pds` file to the in-game Pokédex.
     - Supported games: B/W/B2/W2
