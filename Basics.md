@@ -106,39 +106,23 @@ As of v10.0.0 PKSM supports Virtual Console (VC) versions of all games from Gene
 If you press `R` while on the normal game select screen then the displayed games will change from 3DS Games to VC Games. Pressing `L` will switch the game select screen back to 3DS Games.
 
 #### Loading a Save Over a Network
-You can additionally receive a save file wirelessly by tapping the button on the bottom screen.
+You can receive a save through Checkpoint's wireless-transfer protocol by tapping the **Wireless** button on the bottom screen. PKSM displays its `IP:port` and a one-time four-digit PIN, then waits for a compatible sender.
 
-After a further confirmation, this will put your 3DS in a receiving state, which you can not exit until you receive a save file. Any client that is able to send through TCP on port `34567` is capable to send a save file to PKSM.
-
-For example, using `netcat` (make sure to close the connection with `CTRL+C` on your terminal when you think netcat is done sending the save file, this is not automatic on netcat's side)
+In Checkpoint, select the backup and press **Send**, then enter PKSM's address and PIN. The same transfer can be made directly from a computer with Checkpoint's `chlink` tool:
 
 ```
-cat path/to/savefile | nc <console ip address> 34567
+chlink send path/to/save-or-backup --to <console-ip>:8000 --pin <PKSM-PIN>
 ```
 
-> ### Checkpoint
-> A client that is already setup to communicate with PKSM is [Checkpoint for Switch](https://github.com/FlagBrew/Checkpoint). The following list of instructions will walk you through using the bridge function between 3DS PKSM and Switch Checkpoint. An app's name `like this` at the start of a step indicates the need to swap over to the other app for the next step(s)
->
-> 1. `Checkpoint` In configuration, change *PKSM bridge* to `true`
-> 2. restart Checkpoint
-> 3. move cursor over any of the following games:
->     - **Pokémon: Let's Go, Pikachu!**
->     - **Pokémon: Let's Go, Eevee!**
->     - **Pokémon Sword**
->     - **Pokémon Shield**
-> 4. hold `L + R` to change to bridge mode
->     - You will know the mode changed when the *Backup* and *Restore* buttons change to *Send* and *Receive*
-> 5. `PKSM` press the **Wireless** button and note the IP address PKSM reports
-> 6. `Checkpoint` move the cursor over the save you want to edit and hit **Send**
-> 7. `PKSM` Press `A` to enable the bridge on PKSM's end
-> 8. `Checkpoint` Enter the IP
->     - Pressing `A` in PKSM at about the same time you press the enter key on Checkpoint seems to work better
-> 9. `PKSM` Make your edits
-> 10. When you are done editing, tap the *save* button in the bottom-right of the touch screen. Wait on the confirmation that pop's up
-> 11. `Checkpoint` hit **Receive**
-> 12. `PKSM` Press `A` on the confirmation prompt to send the edited save back to Checkpoint
+PKSM accepts raw save files and the store-only ZIP packages produced by Checkpoint and `chlink`. Once the save loads, edit it normally.
 
-**Note**: in case PKSM loses connection with your client when sending the save back, the modified save file will be saved in `sdmc:/3ds/PKSM/backups/bridge` in case you still want to restore it manually.
+To send the edited save back, tap the save button and confirm the wireless transfer. Start **Receive** in Checkpoint, or run `chlink receive`, then enter the receiver's address and PIN in PKSM. Checkpoint stores the result as a backup; restore it from Checkpoint when you are ready.
+
+```
+chlink receive --pin 1234 --out path/to/backups --once
+```
+
+**Note**: if sending the edited save fails or is cancelled, PKSM keeps a recovery copy in `sdmc:/3ds/PKSM/backups/wireless`.
 
 > ### Sword and Shield Limitations
 > PKSM works with Sword and Shield (SWSH) saves, but only on saves from version 1.3 of SWSH (*Crown Tundra* DLC).  If you are still on an older version of SWSH and want to edit your save, you either need to update your game or you have to transfer your save to a PC and edit it with [PKHeX](https://projectpokemon.org/home/files/file/1-pkhex/).

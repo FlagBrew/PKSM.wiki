@@ -31,13 +31,13 @@ As of v10.0.0 the following games are supported
 
 Gen 3 games work either through emulators (via [Extra Saves](./Settings#extra-saves)) or through [VC injects](./GBA-Injection) (via [custom Title IDs](./Settings#title-ids)).
 
-LGPE saves can be accessed by bridging PKSM on 3DS to Checkpoint on Switch. SWSH saves can be accessed through the same bridging function, but PKSM's support may be unstable due to SWSH version updates changing the sizes of save files.
+LGPE saves can be sent to PKSM from Checkpoint on Switch using wireless transfer. SWSH saves can be accessed through the same transfer feature, but PKSM's support may be unstable due to SWSH version updates changing the sizes of save files.
 
 ## Is PKSM available for the Switch?
 PKSM Switch development is in progress, but a large roadblock is the lack of a team UI/Asset Designer.
 You can track development progress by looking at [this project board](https://github.com/FlagBrew/PKSM/projects/7). If you would like to help with the development, please go to `#pksm-switch-dev` on our Discord server.
 
-Alternatively, for LGPE and SWSH, you can [bridge their saves](https://github.com/FlagBrew/PKSM/wiki/Basics#loading-a-save-over-a-network) from Checkpoint on Switch. Please note that SWSH support is unstable. SWSH, BDSP, and PLA all have trouble due to variablity in the save sizes for these games. There are currently no plans for SCVI support.
+Alternatively, for LGPE and SWSH, you can [transfer their saves wirelessly](https://github.com/FlagBrew/PKSM/wiki/Basics#loading-a-save-over-a-network) from Checkpoint on Switch. Please note that SWSH support is unstable. SWSH, BDSP, and PLA all have trouble due to variablity in the save sizes for these games. There are currently no plans for SCVI support.
 
 ## Why does PKSM require CFW? Can't you make a version that works on *hax?
 PKSM has a requirement of custom firmware (CFW) for a few reasons:
@@ -151,7 +151,7 @@ For DS and 3DS games (Generations 4 through 7), this table summarizes which back
 
 where `X` for DS games (Diamond/Pearl through Black 2/White 2) is one of `E`, `S`, `K`, `J`, `I`, `D`, `F`, or `O`.
 
-For backups of saves sent through the bridge function (i.e. from Switch Checkpoint to 3DS PKSM), you'll find the backups in `/3ds/PKSM/backups/bridge`.
+Recovery copies created after a failed wireless send are stored in `/3ds/PKSM/backups/wireless`.
 
 For titles configured through the `Title IDs` option in Settings, it is based on the title ID you configured for the game. This is better explained with an example:
 
